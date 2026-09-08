@@ -1,5 +1,5 @@
 id,name,weeks,alias_count
-a-the-mysterians,? & The Mysterians,2,1
+a-mysterians,? & The Mysterians,2,1
 a-38-special,.38 Special,78,1
 a-m,'M',20,2
 a-til-tuesday,'Til Tuesday,19,3
@@ -8,13 +8,13 @@ a-100-proof-aged-in-soul,100 Proof Aged In Soul,10,1
 a-10cc,10cc,27,1
 a-112,112,18,1
 a-2-in-a-room,2 In A Room,4,1
-a-2-pac-featuring-dr-dre,2 Pac featuring Dr. Dre,5,1
+a-2-pac-dr-dre,2 Pac featuring Dr. Dre,5,1
 a-2-unlimited,2 Unlimited,18,1
 a-2pac,2Pac,10,1
 a-3-doors-down,3 Doors Down,113,2
 a-311,311,8,1
 a-3lw,3LW,21,1
-a-3lw-featuring-p-diddy-loon,3LW Featuring P. Diddy & Loon,10,2
+a-3lw-p-diddy-loon,3LW Featuring P. Diddy & Loon,10,2
 a-3rd-party,3rd Party,9,1
 a-3t,3T,18,1
 a-4-non-blondes,4 Non Blondes,15,1
@@ -22,7 +22,7 @@ a-4-pm,4 P.M.,24,2
 a-40-if-i-could-turn-back-the-hands-of-time,40 - If I Could Turn Back The Hands Of Time,1,1
 a-5-000-volts,"5,000 Volts",5,1
 a-50-cent,50 Cent,42,1
-a-50-cent-featuring-nate-dogg,50 Cent Featuring Nate Dogg,13,1
+a-50-cent-nate-dogg,50 Cent Featuring Nate Dogg,13,1
 a-702,702,23,1
 a-8th-day,8th Day,4,1
 a-98-degrees,98 Degrees,121,2
@@ -77,8 +77,8 @@ a-alanos-morissette,Alanos Morissette,1,1
 a-albert-hammond,Albert Hammond,15,1
 a-aldo-nova,Aldo Nova,7,1
 a-alexander-oneal,Alexander O'Neal,10,1
-a-alexander-oneal-featuring-cherelle,Alexander O'Neal featuring Cherelle,3,1
-a-alexander-oneal-featuring-cherrelle,Alexander O'Neal featuring Cherrelle,2,1
+a-alexander-oneal-cherelle,Alexander O'Neal featuring Cherelle,3,1
+a-alexander-oneal-cherrelle,Alexander O'Neal featuring Cherrelle,2,1
 a-ali-thomson,Ali Thomson,9,1
 a-alias,Alias,27,1
 a-alice-cooper,Alice Cooper,91,1
@@ -93,11 +93,10 @@ a-all-saints,All Saints,41,2
 a-all-siants,All Siants,1,1
 a-all-star-tribute,All Star Tribute,6,2
 a-all-4-one,All-4-One,71,2
-a-all-american-rejects,All-American Rejects,18,2
 a-allman-brothers,Allman Brothers,2,1
 a-allman-brothers-band,Allman Brothers Band,18,1
 a-allure,Allure,25,1
-a-allure-featuring-112,Allure Featuring 112,1,1
+a-allure-112,Allure Featuring 112,1,1
 a-alma-gluck,Alma Gluck,1,1
 a-alton-mcclain-destiny,Alton McClain & Destiny,4,1
 a-amanda,Amanda,11,1
@@ -125,7 +124,7 @@ a-andy-taylor,Andy Taylor,7,1
 a-andy-williams,Andy Williams,19,1
 a-angels,Angels,1,1
 a-angie-martinez,Angie Martinez,6,1
-a-angie-martinez-featuring-lil-mo-sacario,Angie Martinez Featuring Lil' Mo & Sacario,14,2
+a-angie-martinez-lil-mo-sacario,Angie Martinez Featuring Lil' Mo & Sacario,14,2
 a-animals,Animals,2,1
 a-animotion,Animotion,27,1
 a-anita-baker,Anita Baker,29,1
@@ -161,10 +160,9 @@ a-arrested-development,Arrested Development,37,1
 a-art-dottty-todd,Art & Dottty Todd,1,1
 a-art-dotty-todd,Art & Dotty Todd,1,1
 a-art-garfunkel,Art Garfunkel,23,1
-a-art-garfunkel-with-james-taylor-paul-simon,Art Garfunkel with James Taylor & Paul Simon,6,1
-a-art-garfunkel-james-taylor-paul-simon,"Art Garfunkel, James Taylor & Paul Simon",1,1
-a-art-of-noise-with-max-headroom,Art Of Noise with Max Headroom,3,1
-a-art-of-noise-with-max-headroon,Art Of Noise with Max Headroon,1,1
+a-art-garfunkel-james-taylor-paul-simon,Art Garfunkel with James Taylor & Paul Simon,7,2
+a-art-of-noise-max-headroom,Art Of Noise with Max Headroom,3,1
+a-art-of-noise-max-headroon,Art Of Noise with Max Headroon,1,1
 a-artists-against-apartheid,Artists Against Apartheid,2,1
 a-artists-united-against-apartheid,Artists United Against Apartheid,1,1
 a-ashanti,Ashanti,50,1
@@ -174,7 +172,6 @@ a-asia,Asia,42,1
 a-assembled-multitude,Assembled Multitude,7,1
 a-association,Association,6,1
 a-atairs,Atairs,1,1
-a-ataris,Ataris,13,1
 a-atc,ATC,14,1
 a-atlanta-rhythm-section,Atlanta Rhythm Section,60,1
 a-atlantic-star,Atlantic Star,1,1
@@ -194,9 +191,9 @@ a-bt-express,B.T. Express,27,1
 a-bw-stevenson,B.W. Stevenson,11,1
 a-b-witched,B*Witched,13,1
 a-b2k,B2K,13,2
-a-b2k-featuring-p-diddy,B2K Featuring P. Diddy,20,3
+a-b2k-p-diddy,B2K Featuring P. Diddy,20,3
 a-baby-bash,Baby Bash,14,1
-a-baby-bash-featuring-frankie-j,Baby Bash Featuring Frankie J.,1,1
+a-baby-bash-frankie-j,Baby Bash Featuring Frankie J.,1,1
 a-babyface,Babyface,131,1
 a-babyface-toni-braxton,Babyface & Toni Braxton,1,1
 a-babys,Babys,25,1
@@ -212,7 +209,6 @@ a-baha-men,Baha Men,17,1
 a-balance,Balance,10,1
 a-baltimora,Baltimora,11,1
 a-bananarama,Bananarama,38,1
-a-band,Band,1,1
 a-band-english,Band English,1,1
 a-band-aid,Band-Aid,5,2
 a-bandaid,BandAid,1,1
@@ -229,7 +225,6 @@ a-barbra-streisand-bryan-adams,Barbra Streisand & Bryan Adams,7,1
 a-barbra-streisand-donna-summer,Barbra Streisand & Donna Summer,13,1
 a-barbra-streisand-neil-diamond,Barbra Streisand & Neil Diamond,10,1
 a-barbusters,Barbusters,1,1
-a-barbusters-joan-jett-the-blackhearts-with-michael-j-fox,Barbusters (Joan Jett & The Blackhearts with Michael J. Fox),3,1
 a-bardeaux,Bardeaux,1,1
 a-bardeux,Bardeux,2,1
 a-barenaked-ladies,Barenaked Ladies,58,1
@@ -247,14 +242,12 @@ a-bay-city-rollers,Bay City Rollers,60,1
 a-baz-luhrmann,Baz Luhrmann,7,1
 a-bazuka,Bazuka,2,1
 a-bbmak,BBMak,56,2
-a-beach-boys,Beach Boys,69,1
 a-beach-boys-chuck-berry-beatles,"Beach Boys, Chuck Berry, Beatles",1,1
 a-beastie-boys,Beastie Boys,16,1
 a-beatie-boys,Beatie Boys,1,1
-a-beatles,Beatles,116,1
 a-beck,Beck,13,1
 a-bee-gees,Bee Gees,228,1
-a-beenie-man-featuring-janet,Beenie Man Featuring Janet,9,2
+a-beenie-man-janet,Beenie Man Featuring Janet,9,2
 a-before-the-night-is-over,Before The Night Is Over,1,1
 a-beginning-of-the-end,Beginning Of The End,10,1
 a-belinda-carlisle,Belinda Carlisle,66,1
@@ -280,9 +273,9 @@ a-betty-wright,Betty Wright,10,1
 a-beverl-bremers,Beverl Bremers,1,1
 a-beverly-bremers,Beverly Bremers,11,1
 a-beyonce,Beyonce,2,1
-a-beyonce-featuring-jay-z,Beyonce Featuring Jay-Z,22,1
-a-beyonce-featuring-madonna,Beyonce Featuring Madonna,1,1
-a-beyonce-featuring-sean-paul,Beyonce Featuring Sean Paul,17,2
+a-beyonce-jay-z,Beyonce Featuring Jay-Z,22,1
+a-beyonce-madonna,Beyonce Featuring Madonna,1,1
+a-beyonce-sean-paul,Beyonce Featuring Sean Paul,17,2
 a-big-audio,Big Audio,1,1
 a-big-audio-dynamite-ii,Big Audio Dynamite II,2,1
 a-big-country,Big Country,8,1
@@ -335,9 +328,9 @@ a-black-box,Black Box,21,1
 a-black-country,Black Country,1,1
 a-black-crowes,Black Crowes,23,1
 a-black-eyed-peas,Black Eyed Peas,9,1
-a-black-eyed-peas-featuring-justin-timberlake,Black Eyed Peas Featuring Justin Timberlake,27,1
-a-black-eyed-peas-featuring-justin-tuimberlake,Black Eyed Peas Featuring Justin Tuimberlake,1,1
-a-black-eyed-peas-featuring-macy-gray,Black Eyed Peas Featuring Macy Gray,3,1
+a-black-eyed-peas-justin-timberlake,Black Eyed Peas Featuring Justin Timberlake,27,1
+a-black-eyed-peas-justin-tuimberlake,Black Eyed Peas Featuring Justin Tuimberlake,1,1
+a-black-eyed-peas-macy-gray,Black Eyed Peas Featuring Macy Gray,3,1
 a-black-lab,Black Lab,8,1
 a-black-oak-arkansas,Black Oak Arkansas,6,1
 a-blackbyrds,Blackbyrds,18,1
@@ -347,10 +340,10 @@ a-blackout-all-stars,Blackout All Stars,1,1
 a-blackout-allstars,Blackout Allstars,9,1
 a-blackstreet,Blackstreet,38,1
 a-blackstreet-mya-featureing-mase,Blackstreet & Mya Featureing Mase,1,1
-a-blackstreet-mya-featuring-mase,Blackstreet & Mya Featuring Mase,15,1
+a-blackstreet-mya-mase,Blackstreet & Mya Featuring Mase,15,1
 a-blair,Blair,6,1
 a-blaque,Blaque,28,1
-a-blaque-with-n-sync,Blaque With N Sync,1,1
+a-blaque-n-sync,Blaque With N Sync,1,1
 a-blaquee,Blaquee,1,1
 a-blessed-union-of-souls,Blessed Union Of Souls,83,1
 a-blessed-union-souls,Blessed Union Souls,1,1
@@ -360,7 +353,6 @@ a-blind-melon,Blind Melon,14,1
 a-blink-182,Blink 182,45,1
 a-blondie,Blondie,78,1
 a-blood-sweat-tears,"Blood, Sweat & Tears",21,1
-a-bloodhound-gang,Bloodhound Gang,12,1
 a-bloodrock,Bloodrock,2,1
 a-bloodstone,Bloodstone,13,1
 a-blow-monkeys,Blow Monkeys,10,1
@@ -428,7 +420,6 @@ a-box-tops,Box Tops,4,1
 a-boy-george,Boy George,12,1
 a-boy-krazy,Boy Krazy,23,1
 a-boy-meets-girl,Boy Meets Girl,4,1
-a-boys,Boys,7,1
 a-boys-club,Boys Club,3,1
 a-boys-dont-cry,Boys Don't Cry,10,1
 a-boyz-ii-men,Boyz II Men,200,2
@@ -453,11 +444,11 @@ a-breathing,Breathing,1,1
 a-breeders,Breeders,6,1
 a-brenda-the-tabluations,Brenda & The Tabluations,3,1
 a-brenda-the-tabulations,Brenda & The Tabulations,6,1
-a-brenda-k-russell-featuring-joe-esposito,Brenda K. Russell featuring Joe Esposito,1,1
+a-brenda-k-russell-joe-esposito,Brenda K. Russell featuring Joe Esposito,1,1
 a-brenda-k-starr,Brenda K. Starr,12,1
 a-brenda-lee,Brenda Lee,9,1
 a-brenda-russell,Brenda Russell,6,1
-a-brenda-russell-featuring-joe-esposito,Brenda Russell featuring Joe Esposito,12,2
+a-brenda-russell-joe-esposito,Brenda Russell featuring Joe Esposito,12,2
 a-brent-bourgeois,Brent Bourgeois,7,1
 a-brewer-shipley,Brewer & Shipley,8,1
 a-brian-hyland,Brian Hyland,13,1
@@ -469,7 +460,7 @@ a-brick,Brick,25,1
 a-bright-lights,Bright Lights,2,1
 a-brighter-side-of-darkness,Brighter Side Of Darkness,8,2
 a-britney-spears,Britney Spears,146,2
-a-britney-spears-featuring-madonna,Britney Spears Featuring Madonna,8,1
+a-britney-spears-madonna,Britney Spears Featuring Madonna,8,1
 a-brook-benton,Brook Benton,3,1
 a-brooke-benton,Brooke Benton,1,1
 a-brother-beyond,Brother Beyond,8,1
@@ -512,17 +503,16 @@ a-burt-reynolds,Burt Reynolds,1,1
 a-burton-cummings,Burton Cummings,16,1
 a-bush,Bush,10,1
 a-busta-rhymes,Busta Rhymes,1,1
-a-busta-rhymes-mariah-carey-featuring-the-flipmode-squad,Busta Rhymes & Mariah Carey Featuring The Flipmode Squad,1,1
-a-busta-rhymes-featuring-mariah-carey-the-flipmode-squad,Busta Rhymes Featuring Mariah Carey & The Flipmode Squad,17,1
-a-busta-rhymes-featuring-p-diddy-pharrell,Busta Rhymes Featuring P. Diddy & Pharrell,1,1
+a-busta-rhymes-mariah-carey-the-flipmode-squad,Busta Rhymes Featuring Mariah Carey & The Flipmode Squad,18,2
+a-busta-rhymes-p-diddy-pharrell,Busta Rhymes Featuring P. Diddy & Pharrell,1,1
 a-butterfly,Butterfly,1,1
 a-buzz-clifford,Buzz Clifford,2,1
 a-byrds,Byrds,5,1
 a-byron-macgregor,Byron MacGregor,7,1
 a-byron-mcgregor,Byron McGregor,2,1
 a-c-c-music-factory,C & C Music Factory,37,2
-a-c-c-music-factory-featuring-freedom-williams,C & C Music Factory featuring Freedom Williams,3,1
-a-c-company-featuring-terry-nelson,C Company featuring Terry Nelson,3,1
+a-c-c-music-factory-freedom-williams,C & C Music Factory featuring Freedom Williams,3,1
+a-c-company-terry-nelson,C Company featuring Terry Nelson,3,1
 a-c-note,C Note,6,1
 a-cj-co,C.J. & Co,1,1
 a-cj-company,C.J. & Company,1,1
@@ -532,8 +522,8 @@ a-cadets,Cadets,2,1
 a-callaway,Callaway,1,1
 a-calloway,Calloway,14,1
 a-camron,Cam'ron,26,1
-a-camron-featuring-julez-santana-frekey-toya,"Cam'ron Featuring Julez Santana, Frekey & Toya",1,1
-a-camron-featuring-julez-santana-frekey-zekey-toya,"Cam'ron Featuring Julez Santana, Frekey Zekey & Toya",2,1
+a-camron-julez-santana-frekey-toya,"Cam'ron Featuring Julez Santana, Frekey & Toya",1,1
+a-camron-julez-santana-frekey-zekey-toya,"Cam'ron Featuring Julez Santana, Frekey Zekey & Toya",2,1
 a-cameo,Cameo,22,1
 a-candi-staton,Candi Staton,20,1
 a-candlebox,Candlebox,19,1
@@ -578,7 +568,7 @@ a-celine-dion-peabo-bryson,Celine Dion & Peabo Bryson,12,1
 a-celine-dion-r-kelly,Celine Dion & R Kelly,2,2
 a-celone-dion,Celone Dion,1,1
 a-cerrone,Cerrone,3,1
-a-chad-kroeger-featuring-josey-scott,Chad Kroeger Featuring Josey Scott,22,1
+a-chad-kroeger-josey-scott,Chad Kroeger Featuring Josey Scott,22,1
 a-chairmen-of-the-board,Chairmen Of The Board,10,1
 a-chaka-khan,Chaka Khan,26,1
 a-chakachas,Chakachas,10,1
@@ -602,15 +592,15 @@ a-charlie-sexton,Charlie Sexton,10,1
 a-chase,Chase,8,1
 a-cheap-trick,Cheap Trick,51,1
 a-cheech-chong,Cheech & Chong,11,1
-a-cheech-chong-featuring-alice-bowie,Cheech & Chong Featuring Alice Bowie,7,1
+a-cheech-chong-alice-bowie,Cheech & Chong Featuring Alice Bowie,7,1
 a-cher,Cher,179,1
 a-cher-beavis-butthead,Cher & Beavis & Butthead,1,1
 a-cher-peter-cetera,Cher & Peter Cetera,10,2
-a-cher-with-beavis-butt-head,Cher with Beavis & Butt-Head,1,1
+a-cher-beavis-butt-head,Cher with Beavis & Butt-Head,1,1
 a-cherchez-la-femme-se-si-bon-dr-buzzards,Cherchez La Femme - Se Si Bon - Dr. Buzzard's,1,1
-a-cherelle-with-alexander-oneal,Cherelle with Alexander O'Neal,1,1
+a-cherelle-alexander-oneal,Cherelle with Alexander O'Neal,1,1
 a-cheri,Cheri,2,1
-a-cherrelle-with-alexander-oneal,Cherrelle with Alexander O'Neal,5,1
+a-cherrelle-alexander-oneal,Cherrelle with Alexander O'Neal,5,1
 a-cherry-poppin-daddies,Cherry Poppin' Daddies,9,1
 a-chery-lynn,Chery Lynn,1,1
 a-cheryl-ladd,Cheryl Ladd,4,1
@@ -626,7 +616,7 @@ a-chillawack,Chillawack,1,1
 a-chilliwack,Chilliwack,12,1
 a-ching,Ching,1,1
 a-chingy,Chingy,18,1
-a-chingy-featuring-snoop-dogg-ludacris,Chingy Featuring Snoop Dogg & Ludacris,6,1
+a-chingy-snoop-dogg-ludacris,Chingy Featuring Snoop Dogg & Ludacris,6,1
 a-chipmunks,Chipmunks,1,1
 a-chirsinta-aguilera,Chirsinta Aguilera,1,1
 a-chirstopher-cross,Chirstopher Cross,1,1
@@ -643,12 +633,11 @@ a-chris-montez,Chris Montez,2,1
 a-chris-rea,Chris Rea,11,1
 a-chris-thompson,Chris Thompson,10,1
 a-chris-walker,Chris Walker,10,1
-a-christian-aguilera-featuring-lil-kim,Christian Aguilera Featuring Lil' Kim,1,1
+a-christian-aguilera-lil-kim,Christian Aguilera Featuring Lil' Kim,1,1
 a-christie,Christie,8,1
 a-christina-aguilera,Christina Aguilera,136,1
-a-christina-aguilera-lil-kim,Christina Aguilera & Lil' Kim,1,1
-a-christina-aguilera-featuring-lil-kim,Christina Aguilera Featuring Lil' Kim,18,1
-a-christina-aguilera-featuring-redman,Christina Aguilera Featuring Redman,5,1
+a-christina-aguilera-lil-kim,Christina Aguilera & Lil' Kim,19,2
+a-christina-aguilera-redman,Christina Aguilera Featuring Redman,5,1
 a-christina-aguilera-lil-kim-mya-pink,"Christina Aguilera, Lil' Kim, Mya & Pink",21,1
 a-christina-milian,Christina Milian,16,1
 a-christine-mcvie,Christine McVie,18,1
@@ -662,18 +651,16 @@ a-chuck-brown-the-soul-seekers,Chuck Brown & The Soul Seekers,1,1
 a-chuck-mangione,Chuck Mangione,26,1
 a-chuck-willis,Chuck Willis,1,1
 a-chumbawamba,Chumbawamba,30,1
-a-church,Church,1,1
 a-cinderalla,Cinderalla,1,1
 a-cinderella,Cinderella,19,1
 a-cindi-lauper,Cindi Lauper,2,1
 a-citizen-king,Citizen King,21,2
 a-city-boy,City Boy,6,1
 a-city-high,City High,30,1
-a-city-high-featuring-eve,City High Featuring Eve,9,1
+a-city-high-eve,City High Featuring Eve,9,1
 a-clarence-carter,Clarence Carter,14,1
 a-clarence-carter-jackson-browne,Clarence Carter & Jackson Browne,2,1
 a-clarence-clemons-jackson-browne,Clarence Clemons & Jackson Browne,11,1
-a-clash,Clash,20,1
 a-classic-example,Classic Example,7,1
 a-claudine-clark,Claudine Clark,2,1
 a-clay-aiken,Clay Aiken,6,1
@@ -718,7 +705,7 @@ a-corrs,Corrs,18,1
 a-count-five,Count Five,1,1
 a-counting-crowes,Counting Crowes,1,1
 a-counting-crows,Counting Crows,96,1
-a-counting-crows-featuring-vanessa-carlton,Counting Crows Featuring Vanessa Carlton,8,1
+a-counting-crows-vanessa-carlton,Counting Crows Featuring Vanessa Carlton,8,1
 a-course-of-nature,Course Of Nature,8,4
 a-coven,Coven,7,1
 a-cover-girls,Cover Girls,33,1
@@ -749,7 +736,6 @@ a-crystals-waters,Crystals Waters,1,1
 a-cultue-club,Cultue Club,2,1
 a-culture-beat,Culture Beat,14,1
 a-culture-club,Culture Club,100,1
-a-cure,Cure,31,1
 a-curtis-mayfield,Curtis Mayfield,25,1
 a-curtis-stigers,Curtis Stigers,12,1
 a-cutting-crew,Cutting Crew,27,1
@@ -766,7 +752,7 @@ a-dj-jazzy-jeff-the-fresh-prince,D.J. Jazzy Jeff & The Fresh Prince,7,1
 a-drs,D.R.S.,10,1
 a-dmob,D'Mob,3,1
 a-d12,D12,6,1
-a-da-brat-featuring-cherish,Da Brat Featuring Cherish,8,1
+a-da-brat-cherish,Da Brat Featuring Cherish,8,1
 a-da-rude,Da Rude,1,1
 a-daddy-dewdrop,Daddy Dewdrop,14,1
 a-daft-punk,Daft Punk,9,1
@@ -779,9 +765,8 @@ a-dan-fogelberg,Dan Fogelberg,100,1
 a-dan-fogelberg-tim-weisberg,Dan Fogelberg & Tim Weisberg,5,1
 a-dan-hartman,Dan Hartman,32,1
 a-dan-hill,Dan Hill,15,1
-a-dan-hill-vonda-shepard,Dan Hill & Vonda Shepard,1,1
-a-dan-hill-with-vonda-shepard,Dan Hill with Vonda Shepard,12,1
-a-dan-hill-with-vonda-sheppard,Dan Hill with Vonda Sheppard,1,1
+a-dan-hill-vonda-shepard,Dan Hill & Vonda Shepard,13,2
+a-dan-hill-vonda-sheppard,Dan Hill with Vonda Sheppard,1,1
 a-dan-reed-network,Dan Reed Network,2,1
 a-dancer-prancer-nervous,"Dancer, Prancer & Nervous",3,1
 a-daniel-bedingfield,Daniel Bedingfield,48,1
@@ -789,7 +774,7 @@ a-daniel-boone,Daniel Boone,10,1
 a-danny-the-juniors,Danny & The Juniors,2,1
 a-danny-okeefe,Danny O'Keefe,9,1
 a-danny-wilson,Danny Wilson,8,1
-a-dante-thomas-featuring-pras,Dante Thomas Featuring Pras,12,1
+a-dante-thomas-pras,Dante Thomas Featuring Pras,12,1
 a-darlene-love,Darlene Love,3,1
 a-darren-hayes,Darren Hayes,10,2
 a-darude,Darude,9,2
@@ -809,15 +794,13 @@ a-dave-matthews,Dave Matthews,1,1
 a-dave-matthews-band,Dave Matthews Band,101,2
 a-david-david,David & David,3,1
 a-david-a-stewart-candy-duffer,David A. Stewart & Candy Duffer,1,1
-a-david-a-stewart-candy-dulfer,David A. Stewart & Candy Dulfer,2,2
-a-david-a-stewart-featuring-candy-dulfer,David A. Stewart featuring Candy Dulfer,5,1
-a-david-a-stewart-featuring-cathy-dulfer,David A. Stewart featuring Cathy Dulfer,1,1
+a-david-a-stewart-candy-dulfer,David A. Stewart & Candy Dulfer,7,3
+a-david-a-stewart-cathy-dulfer,David A. Stewart featuring Cathy Dulfer,1,1
 a-david-bowie,David Bowie,104,1
 a-david-bowie-pat-metheny,David Bowie & Pat Metheny,2,1
 a-david-bowie-pat-metheny-group,David Bowie & Pat Metheny Group,2,1
 a-david-cassidy,David Cassidy,22,1
-a-david-crosby-phil-collins,David Crosby & Phil Collins,7,1
-a-david-crosby-with-phil-collins,David Crosby with Phil Collins,1,1
+a-david-crosby-phil-collins,David Crosby & Phil Collins,8,2
 a-david-dundas,David Dundas,12,1
 a-david-essex,David Essex,14,1
 a-david-foster,David Foster,10,1
@@ -939,11 +922,11 @@ a-dixie-chicks,Dixie Chicks,15,1
 a-dixie-cups,Dixie Cups,1,1
 a-dj-company,DJ Company,7,1
 a-dj-sammy-yabou,DJ Sammy & Yabou,1,1
-a-dj-sammy-yanoi-featuring-do,Dj Sammy & Yanoi Featuring Do,9,1
+a-dj-sammy-yanoi-do,Dj Sammy & Yanoi Featuring Do,9,1
 a-dj-sammy-yanou,DJ Sammy & Yanou,11,2
-a-dj-sammy-yanou-featuring-do,DJ Sammy & Yanou Featuring Do,7,1
+a-dj-sammy-yanou-do,DJ Sammy & Yanou Featuring Do,7,1
 a-dmx,DMX,17,1
-a-dna-featuring-suzanne-vega,DNA featuring Suzanne Vega,8,2
+a-dna-suzanne-vega,DNA featuring Suzanne Vega,8,2
 a-dobie-gray,Dobie Gray,17,1
 a-dodie-stevens,Dodie Stevens,1,1
 a-dogs-eye-view,Dog's Eye View,26,1
@@ -967,8 +950,7 @@ a-donna-lewis,Donna Lewis,41,1
 a-donna-sumer,Donna Sumer,1,1
 a-donna-summer,Donna Summer,191,2
 a-donna-summer-barbra-streisand,Donna Summer & Barbra Streisand,2,1
-a-donna-summer-brooklyn-dreams,Donna Summer & Brooklyn Dreams,1,1
-a-donna-summer-with-brooklyn-dreams,Donna Summer with Brooklyn Dreams,10,1
+a-donna-summer-brooklyn-dreams,Donna Summer & Brooklyn Dreams,11,2
 a-donnie-elbert,Donnie Elbert,10,1
 a-donnie-iris,Donnie Iris,14,1
 a-donnie-osmond,Donnie Osmond,1,1
@@ -986,14 +968,14 @@ a-dottie-west,Dottie West,12,1
 a-double,Double,9,1
 a-dr-buzzards-original-savannah-band,Dr. Buzzard's Original Savannah Band,6,1
 a-dr-dre,Dr. Dre,22,1
-a-dr-dre-featuring-eminem,Dr. Dre Featuring Eminem,6,1
+a-dr-dre-eminem,Dr. Dre Featuring Eminem,6,1
 a-dr-hook,Dr. Hook,108,1
 a-dr-hook-the-medicine-show,Dr. Hook & The Medicine Show,10,1
 a-dr-john,Dr. John,13,1
 a-dramatics,Dramatics,23,1
 a-dream,Dream,42,1
 a-dream-academy,Dream Academy,16,1
-a-dream-featuring-loon,Dream Featuring Loon,5,1
+a-dream-loon,Dream Featuring Loon,5,1
 a-drifters,Drifters,4,1
 a-dru-hill,Dru Hill,1,1
 a-duane-eddy,Duane Eddy,1,1
@@ -1009,7 +991,7 @@ a-eagle-eye-cherry,Eagle-Eye Cherry,45,1
 a-eagles,Eagles,182,1
 a-eamon,Eamon,3,1
 a-earth-wind-fire,"Earth, Wind & Fire",151,2
-a-earth-wind-fire-with-the-emotions,"Earth, Wind & Fire with The Emotions",6,1
+a-earth-wind-fire-the-emotions,"Earth, Wind & Fire with The Emotions",6,1
 a-eartha-kitt,Eartha Kitt,2,1
 a-eatha-kitt,Eatha Kitt,1,1
 a-ed-bell,Ed Bell,1,1
@@ -1021,15 +1003,13 @@ a-eddie-maresca,Eddie Maresca,1,1
 a-eddie-money,Eddie Money,108,1
 a-eddie-murphy,Eddie Murphy,16,1
 a-eddie-rabbitt,Eddie Rabbitt,78,1
-a-eddie-rabbitt-crystal-gayle,Eddie Rabbitt & Crystal Gayle,2,1
-a-eddie-rabbitt-with-crystal-gayle,Eddie Rabbitt with Crystal Gayle,19,1
+a-eddie-rabbitt-crystal-gayle,Eddie Rabbitt & Crystal Gayle,21,2
 a-eddie-schwartz,Eddie Schwartz,7,1
 a-eddy-arnold,Eddy Arnold,1,1
 a-eddy-grant,Eddy Grant,19,1
 a-edein-mccain,Edein McCain,1,1
 a-edens-crush,Eden's Crush,9,1
 a-edgar-winter,Edgar Winter,2,1
-a-edgar-winter-group,Edgar Winter Group,23,1
 a-edie-brickell,Edie Brickell,4,1
 a-edie-brickell-new-bohemians,Edie Brickell & New Bohemians,8,1
 a-edison-lighthouse,Edison Lighthouse,1,1
@@ -1068,7 +1048,7 @@ a-emf,EMF,19,1
 a-emila,Emila,1,1
 a-emilia,Emilia,6,1
 a-eminem,Eminem,97,1
-a-eminem-featuring-dina-rae,Eminem Featuring Dina Rae,1,1
+a-eminem-dina-rae,Eminem Featuring Dina Rae,1,1
 a-emmylou-harris,Emmylou Harris,2,1
 a-emmylou-harris-dolly-parton-linda-ronstadt,"Emmylou Harris, Dolly Parton & Linda Ronstadt)",1,1
 a-emotions,Emotions,19,1
@@ -1110,8 +1090,8 @@ a-eurythmics-aretha-franklin,Eurythmics & Aretha Franklin,7,1
 a-evan-jaron,Evan And Jaron,44,1
 a-evanescence,Evanescence,28,1
 a-eve-6,Eve 6,48,1
-a-eve-featuring-alicia-keys,Eve Featuring Alicia Keys,20,1
-a-eve-featuring-gwen-stefani,Eve Featuring Gwen Stefani,25,1
+a-eve-alicia-keys,Eve Featuring Alicia Keys,20,1
+a-eve-gwen-stefani,Eve Featuring Gwen Stefani,25,1
 a-evelyn-champagne-king,Evelyn 'Champagne' King,20,2
 a-evelyn-king,Evelyn King,10,1
 a-everclear,Everclear,55,1
@@ -1125,10 +1105,10 @@ a-extreme,Extreme,37,1
 a-eye-to-eye,Eye To Eye,3,1
 a-fabian,Fabian,2,1
 a-fabolous,Fabolous,10,1
-a-fabolous-featuring-lil-mo,Fabolous Featuring Lil' Mo,1,1
-a-fabolous-featuring-mike-shorey-lil-mo,Fabolous Featuring Mike Shorey & Lil' Mo,12,1
-a-fabolous-featuring-nate-dogg,Fabolous Featuring Nate Dogg,6,2
-a-fabolous-featuring-tamia,Fabolous Featuring Tamia,20,1
+a-fabolous-lil-mo,Fabolous Featuring Lil' Mo,1,1
+a-fabolous-mike-shorey-lil-mo,Fabolous Featuring Mike Shorey & Lil' Mo,12,1
+a-fabolous-nate-dogg,Fabolous Featuring Nate Dogg,6,2
+a-fabolous-tamia,Fabolous Featuring Tamia,20,1
 a-fabolus,Fabolus,1,1
 a-fabulous-thunderbirds,Fabulous Thunderbirds,10,1
 a-face-to-face,Face To Face,3,1
@@ -1139,11 +1119,10 @@ a-faith-no-more,Faith No More,9,1
 a-falco,Falco,22,1
 a-fancy,Fancy,13,1
 a-fanny,Fanny,4,1
-a-farm,Farm,4,1
 a-fastball,Fastball,68,1
 a-fat-boys,Fat Boys,7,1
 a-fat-boys-beach-boys,Fat Boys & Beach Boys,9,1
-a-fat-joe-featuring-ashanti,Fat Joe Featuring Ashanti,24,1
+a-fat-joe-ashanti,Fat Joe Featuring Ashanti,24,1
 a-fatboy-slim,Fatboy Slim,25,1
 a-father-mc,Father MC,5,2
 a-fats-domino,Fats Domino,6,1
@@ -1153,7 +1132,7 @@ a-felix-cavaliere,Felix Cavaliere,3,1
 a-fendermen,Fendermen,2,1
 a-ferrante-teicher,Ferrante & Teicher,1,1
 a-field-mob,Field Mob,4,1
-a-field-mob-featuring-torica,Field Mob Featuring Torica,2,1
+a-field-mob-torica,Field Mob Featuring Torica,2,1
 a-fifth-dimension,Fifth Dimension,73,1
 a-filter,Filter,18,1
 a-fine-young-cannibals,Fine Young Cannibals,35,1
@@ -1161,7 +1140,6 @@ a-fiona-apple,Fiona Apple,17,1
 a-fireball,Fireball,1,1
 a-firefall,Firefall,48,1
 a-firehouse,Firehouse,72,1
-a-firm,Firm,5,1
 a-first-choice,First Choice,5,1
 a-first-class,First Class,11,1
 a-fith-dimension,Fith Dimension,1,1
@@ -1199,7 +1177,7 @@ a-four-seasons,Four Seasons,61,1
 a-four-tops,Four Tops,73,1
 a-foxy,Foxy,19,1
 a-france-joli,France Joli,8,1
-a-francis-lai-with-his-orchestra,Francis Lai With His Orchestra,4,1
+a-francis-lai-his-orchestra,Francis Lai With His Orchestra,4,1
 a-frank-moon-zappa,Frank & Moon Zappa,3,1
 a-frank-nancy-sinatra,Frank & Nancy Sinatra,2,1
 a-frank-mills,Frank Mills,13,1
@@ -1266,7 +1244,7 @@ a-gavin-christopher,Gavin Christopher,7,1
 a-gene-autry,Gene Autry,3,1
 a-gene-chandler,Gene Chandler,14,1
 a-gene-cotton,Gene Cotton,11,1
-a-gene-cotton-with-kim-carnes,Gene Cotton with Kim Carnes,4,1
+a-gene-cotton-kim-carnes,Gene Cotton with Kim Carnes,4,1
 a-gene-mcdaniels,Gene McDaniels,1,1
 a-gene-pitney,Gene Pitney,2,1
 a-gene-redding,Gene Redding,4,1
@@ -1316,10 +1294,8 @@ a-glen-campbell,Glen Campbell,69,1
 a-glen-campell,Glen Campell,1,1
 a-glenn-frey,Glenn Frey,64,1
 a-glenn-medeiros,Glenn Medeiros,22,1
-a-glenn-medeiros-bobby-brown,Glenn Medeiros & Bobby Brown,8,1
-a-glenn-medeiros-featuring-bobby-brown,Glenn Medeiros featuring Bobby Brown,5,1
-a-glenn-medeiros-featuring-ray-parker-jr,"Glenn Medeiros featuring Ray Parker, Jr.",2,1
-a-glenn-medeiros-with-bobby-brown,Glenn Medeiros with Bobby Brown,1,1
+a-glenn-medeiros-bobby-brown,Glenn Medeiros & Bobby Brown,14,3
+a-glenn-medeiros-ray-parker-jr,"Glenn Medeiros featuring Ray Parker, Jr.",2,1
 a-glenn-miller-orchestra,Glenn Miller Orchestra,1,1
 a-gloria-estafan,Gloria Estafan,2,1
 a-gloria-estafan-miami-sound-machine,Gloria Estafan & Miami Sound Machine,1,1
@@ -1389,7 +1365,7 @@ a-harold-melvin-the-blue-notes,Harold Melvin & The Blue Notes,24,1
 a-harold-melvin-the-bluenotes,Harold Melvin & The Bluenotes,14,2
 a-harold-melvin-the-bue-notes,Harold Melvin & The Bue Notes,1,1
 a-harriet,Harriet,3,1
-a-harriet-hilliard-with-ozzie-nelson-orchestra,Harriet Hilliard with Ozzie Nelson Orchestra,1,1
+a-harriet-hilliard-ozzie-nelson-orchestra,Harriet Hilliard with Ozzie Nelson Orchestra,1,1
 a-harriett,Harriett,1,1
 a-harry-belafonte,Harry Belafonte,4,1
 a-harry-chapin,Harry Chapin,37,1
@@ -1454,8 +1430,8 @@ a-ian-thomas,Ian Thomas,2,1
 a-icehouse,Icehouse,23,1
 a-icicle-works,Icicle Works,4,1
 a-iggy-pop,Iggy Pop,1,1
-a-iggy-pop-with-kate-pierson,Iggy Pop with Kate Pierson,2,1
-a-iggy-pop-with-katie-pierson,Iggy Pop with Katie Pierson,1,1
+a-iggy-pop-kate-pierson,Iggy Pop with Kate Pierson,2,1
+a-iggy-pop-katie-pierson,Iggy Pop with Katie Pierson,1,1
 a-iio,IIO,10,1
 a-ike-tina-turner,Ike & Tina Turner,25,1
 a-imani-coppola,Imani Coppola,14,1
@@ -1493,7 +1469,7 @@ a-jd-souther,J.D. Souther,12,1
 a-jj-cale,J.J. Cale,8,1
 a-jj-fad,J.J. Fad,4,1
 a-ja-rule,Ja Rule,43,2
-a-ja-rule-featuring-ashanti,Ja Rule Featuring Ashanti,36,1
+a-ja-rule-ashanti,Ja Rule Featuring Ashanti,36,1
 a-jack-scott,Jack Scott,1,1
 a-jack-wagner,Jack Wagner,12,1
 a-jackie-moore,Jackie Moore,7,1
@@ -1505,15 +1481,14 @@ a-jacksons,Jacksons,67,1
 a-jade,Jade,71,1
 a-jaent,Jaent,1,1
 a-jagged-edge,Jagged Edge,5,1
-a-jagged-edge-featuring-nelly,Jagged Edge Featuring Nelly,1,1
-a-jagged-edge-with-nelly,Jagged Edge With Nelly,16,1
+a-jagged-edge-nelly,Jagged Edge With Nelly,17,2
 a-jaggerz,Jaggerz,1,1
 a-jake-holmes,Jake Holmes,1,1
 a-james-brown,James Brown,98,1
 a-james-brown-the-famous-flames,James Brown & The Famous Flames,1,1
 a-james-horner,James Horner,2,1
 a-james-ingram,James Ingram,16,1
-a-james-ingram-with-michael-mcdonald,James Ingram with Michael McDonald,9,1
+a-james-ingram-michael-mcdonald,James Ingram with Michael McDonald,9,1
 a-james-last-band,James Last Band,6,1
 a-james-taylor,James Taylor,98,1
 a-james-taylor-carly-simon,James Taylor & Carly Simon,1,1
@@ -1530,7 +1505,7 @@ a-jane-wiedlin,Jane Wiedlin,9,1
 a-janet,Janet,84,1
 a-janet-jackson,Janet Jackson,307,1
 a-janet-jackson-luther-vandross,Janet Jackson & Luther Vandross,10,1
-a-janet-with-carly-simon-feturing-missy-elliott-p-diddy,Janet With Carly Simon Feturing Missy Elliott & P Diddy,4,1
+a-janet-carly-simon-feturing-missy-elliott-p-diddy,Janet With Carly Simon Feturing Missy Elliott & P Diddy,4,1
 a-janis-ian,Janis Ian,16,1
 a-janis-joplin,Janis Joplin,20,1
 a-jann-arden,Jann Arden,32,1
@@ -1542,9 +1517,9 @@ a-jason-mraz,Jason Mraz,25,1
 a-jay-ferguson,Jay Ferguson,16,1
 a-jay-z,Jay-Z,31,3
 a-jay-z-f-amil-ja,Jay-Z F/Amil  & Ja,2,2
-a-jay-z-featuring-amil-ja,Jay-Z Featuring Amil & Ja,15,3
-a-jay-z-featuring-beyonce,Jay-Z Featuring Beyonce,18,1
-a-jay-z-featuring-boyonce,Jay-Z Featuring Boyonce,1,1
+a-jay-z-amil-ja,Jay-Z Featuring Amil & Ja,15,3
+a-jay-z-beyonce,Jay-Z Featuring Beyonce,18,1
+a-jay-z-boyonce,Jay-Z Featuring Boyonce,1,1
 a-jaynetts,Jaynetts,2,1
 a-jazzy-jeff-the-fresh-prince,Jazzy Jeff & The Fresh Prince,7,1
 a-jean-knight,Jean Knight,14,1
@@ -1552,24 +1527,24 @@ a-jeanne-pruett,Jeanne Pruett,4,1
 a-jeannie-c-riley,Jeannie C. Riley,2,1
 a-jeff-healey-band,Jeff Healey Band,12,1
 a-jeff-healy-band,Jeff Healy Band,1,1
-a-jeff-lober-featuring-karyn-white,Jeff Lober featuring Karyn White,1,1
-a-jeff-lorber-featuring-karyn-white,Jeff Lorber featuring Karyn White,4,1
+a-jeff-lober-karyn-white,Jeff Lober featuring Karyn White,1,1
+a-jeff-lorber-karyn-white,Jeff Lorber featuring Karyn White,4,1
 a-jefferson-airplane,Jefferson Airplane,1,1
 a-jefferson-airplane-starship,Jefferson Airplane / Starship,1,1
 a-jefferson-starship,Jefferson Starship,74,1
 a-jeffrey-osborne,Jeffrey Osborne,34,1
 a-jellybean,Jellybean,16,1
-a-jennfer-lopez-featuring-ja-rule,Jennfer Lopez Featuring Ja Rule,1,1
+a-jennfer-lopez-ja-rule,Jennfer Lopez Featuring Ja Rule,1,1
 a-jennifer-curry,Jennifer Curry,1,1
 a-jennifer-holliday,Jennifer Holliday,7,1
 a-jennifer-lopez,Jennifer Lopez,153,2
-a-jennifer-lopez-featuring-ja-rule,Jennifer Lopez Featuring Ja Rule,15,1
-a-jennifer-lopez-featuring-ll-cool-j,Jennifer Lopez Featuring LL Cool J,21,2
-a-jennifer-lopez-featuring-nas,Jennifer Lopez Featuring Nas,21,1
+a-jennifer-lopez-ja-rule,Jennifer Lopez Featuring Ja Rule,15,1
+a-jennifer-lopez-ll-cool-j,Jennifer Lopez Featuring LL Cool J,21,2
+a-jennifer-lopez-nas,Jennifer Lopez Featuring Nas,21,1
 a-jennifer-lopez-featurng-ja-rule,Jennifer Lopez Featurng Ja Rule,1,1
 a-jennifer-love-hewitt,Jennifer Love Hewitt,15,1
 a-jennifer-paige,Jennifer Paige,27,2
-a-jennifer-rush-with-elton-john,Jennifer Rush with Elton John,3,1
+a-jennifer-rush-elton-john,Jennifer Rush with Elton John,3,1
 a-jennifer-warnes,Jennifer Warnes,23,1
 a-jeremy-jordan,Jeremy Jordan,29,1
 a-jermaine-jackson,Jermaine Jackson,65,1
@@ -1586,12 +1561,10 @@ a-jesse-winchester,Jesse Winchester,5,1
 a-jessi-colter,Jessi Colter,14,1
 a-jessica-ridole,Jessica Ridole,1,1
 a-jessica-simpson,Jessica Simpson,75,1
-a-jessica-simpson-featuring-nick-lachey,Jessica Simpson Featuring Nick Lachey,5,1
-a-jessica-simpson-with-nick-lachey,Jessica Simpson With Nick Lachey,2,1
+a-jessica-simpson-nick-lachey,Jessica Simpson Featuring Nick Lachey,7,2
 a-jesus-christ-superstar-cast,Jesus Christ Superstar Cast,1,1
 a-jesus-jones,Jesus Jones,27,1
 a-jethro-tull,Jethro Tull,18,1
-a-jets,Jets,69,1
 a-jewel,Jewel,162,1
 a-jigsaw,Jigsaw,17,1
 a-jim-capaldi,Jim Capaldi,5,1
@@ -1616,8 +1589,7 @@ a-jimmy-dorsey-his-orchestra,Jimmy Dorsey & His Orchestra,2,1
 a-jimmy-eat-world,Jimmy Eat World,26,1
 a-jimmy-gilmer-the-fireballs,Jimmy Gilmer & The Fireballs,1,1
 a-jimmy-hall,Jimmy Hall,4,1
-a-jimmy-harnen-synch,Jimmy Harnen & Synch,12,1
-a-jimmy-harnen-with-synch,Jimmy Harnen with Synch,1,1
+a-jimmy-harnen-synch,Jimmy Harnen & Synch,13,2
 a-jimmy-osmond,Jimmy Osmond,3,1
 a-jimmy-ray,Jimmy Ray,8,1
 a-jimmy-raye,Jimmy Raye,5,1
@@ -1636,14 +1608,13 @@ a-joan-weber,Joan Weber,2,1
 a-joboxers,JoBoxers,4,1
 a-jodeci,Jodeci,49,1
 a-jody-watley,Jody Watley,82,1
-a-jody-watley-featuring-eric-b-rakim,Jody Watley featuring Eric B. & Rakim,1,1
-a-jody-watley-with-eric-b-rakim,Jody Watley with Eric B. & Rakim,6,1
+a-jody-watley-eric-b-rakim,Jody Watley with Eric B. & Rakim,7,2
 a-joe,Joe,36,1
 a-joe-cocker,Joe Cocker,46,1
 a-joe-cocker-christ-station-band,Joe Cocker & Christ Station Band,4,1
 a-joe-cocker-jennifer-warnes,Joe Cocker & Jennifer Warnes,19,1
 a-joe-dowell,Joe Dowell,2,1
-a-joe-featuring-mystikal,Joe Featuring Mystikal,3,1
+a-joe-mystikal,Joe Featuring Mystikal,3,1
 a-joe-jackson,Joe Jackson,40,1
 a-joe-public,Joe Public,18,1
 a-joe-simon,Joe Simon,33,1
@@ -1673,9 +1644,8 @@ a-john-lennon-plastic-ono-band,John Lennon & Plastic Ono Band,1,1
 a-john-mayer,John Mayer,53,2
 a-john-mellencamp,John Mellencamp,80,2
 a-john-mellencamp-meshall-ndegeocello,John Mellencamp & Meshall Ndegeocello,2,1
-a-john-mellencamp-meshell-ndegeocello,John Mellencamp & Meshell Ndegeocello,21,1
+a-john-mellencamp-meshell-ndegeocello,John Mellencamp & Meshell Ndegeocello,27,2
 a-john-mellencamp-wiith-meshell-ndegeocello,John Mellencamp wiith Meshell Ndegeocello,1,1
-a-john-mellencamp-with-meshell-ndegeocello,John Mellencamp with Meshell Ndegeocello,6,1
 a-john-miles,John Miles,5,1
 a-john-obanion,John O'Banion,7,1
 a-john-obannon,John O'Bannon,1,1
@@ -1713,8 +1683,7 @@ a-johnny-wakelin,Johnny Wakelin,2,1
 a-johnny-wakelin-band,Johnny Wakelin & Band,3,1
 a-johnny-wakelin-the-kimshasa-band,Johnny Wakelin & The Kimshasa Band,1,1
 a-jon-b,Jon B.,9,1
-a-jon-b-babyface,Jon B. & Babyface,1,1
-a-jon-b-with-babyface,Jon B. with Babyface,21,1
+a-jon-b-babyface,Jon B. & Babyface,22,2
 a-jon-bon-jovi,Jon Bon Jovi,24,1
 a-jon-secada,Jon Secada,118,1
 a-jonathan-butler,Jonathan Butler,5,1
@@ -1775,23 +1744,19 @@ a-kelly-osbourne,Kelly Osbourne,7,1
 a-kelly-rowland,Kelly Rowland,23,1
 a-ken-loggins-jim-messina,Ken Loggins & Jim Messina,10,1
 a-kenny-g,Kenny G,37,1
-a-kenny-g-peabo-bryson,Kenny G & Peabo Bryson,10,1
-a-kenny-g-with-lenny-williams,Kenny G with Lenny Williams,1,1
-a-kenny-g-with-peabo-bryson,Kenny G with Peabo Bryson,1,1
+a-kenny-g-peabo-bryson,Kenny G & Peabo Bryson,11,2
+a-kenny-g-lenny-williams,Kenny G with Lenny Williams,1,1
 a-kenny-loggins,Kenny Loggins,130,1
-a-kenny-loggins-steve-perry,Kenny Loggins & Steve Perry,3,1
-a-kenny-loggins-with-steve-perry,Kenny Loggins with Steve Perry,3,1
-a-kenny-loggins-with-stevie-nicks,Kenny Loggins with Stevie Nicks,1,1
+a-kenny-loggins-steve-perry,Kenny Loggins & Steve Perry,6,2
+a-kenny-loggins-stevie-nicks,Kenny Loggins with Stevie Nicks,1,1
 a-kenny-nolan,Kenny Nolan,29,1
-a-kenny-roger-with-kim-carnes-james-ingram,Kenny Roger with Kim Carnes & James Ingram,1,1
+a-kenny-roger-kim-carnes-james-ingram,Kenny Roger with Kim Carnes & James Ingram,1,1
 a-kenny-rogers,Kenny Rogers,172,1
-a-kenny-rogers-dolly-parton,Kenny Rogers & Dolly Parton,16,1
-a-kenny-rogers-kim-carnes,Kenny Rogers & Kim Carnes,12,1
+a-kenny-rogers-dolly-parton,Kenny Rogers & Dolly Parton,20,2
+a-kenny-rogers-kim-carnes,Kenny Rogers & Kim Carnes,15,2
 a-kenny-rogers-sheena-easton,Kenny Rogers & Sheena Easton,16,1
 a-kenny-rogers-the-first-edition,Kenny Rogers & The First Edition,14,1
-a-kenny-rogers-with-dolly-parton,Kenny Rogers with Dolly Parton,4,1
-a-kenny-rogers-with-kim-carnes,Kenny Rogers with Kim Carnes,3,1
-a-kenny-rogers-with-kim-carnes-james-ingram,Kenny Rogers with Kim Carnes & James Ingram,8,1
+a-kenny-rogers-kim-carnes-james-ingram,Kenny Rogers with Kim Carnes & James Ingram,8,1
 a-kermit-jim-henson,Kermit (Jim Henson),7,1
 a-kermit-the-frog,Kermit The Frog,1,1
 a-keth-sweat,Keth Sweat,1,1
@@ -1800,7 +1765,7 @@ a-kevin-paige,Kevin Paige,12,1
 a-khaleel,Khaleel,6,1
 a-khia,Khia,6,1
 a-kid-rock,Kid Rock,28,2
-a-kid-rock-featuring-sheryl-crow,Kid Rock Featuring Sheryl Crow,23,1
+a-kid-rock-sheryl-crow,Kid Rock Featuring Sheryl Crow,23,1
 a-kiki-dee-band,Kiki Dee Band,9,1
 a-kiley-dean,Kiley Dean,1,1
 a-kim-carnes,Kim Carnes,63,1
@@ -1816,7 +1781,7 @@ a-kitty-kallen,Kitty Kallen,1,1
 a-kitty-wells,Kitty Wells,1,1
 a-kix,Kix,11,1
 a-klf,KLF,19,1
-a-klf-with-tammy-wynette,KLF with Tammy Wynette,1,1
+a-klf-tammy-wynette,KLF with Tammy Wynette,1,1
 a-klymaxx,Klymaxx,38,1
 a-knack,Knack,27,1
 a-knickerbockers,Knickerbockers,1,1
@@ -1876,7 +1841,7 @@ a-leon-haywood,Leon Haywood,8,1
 a-leon-russell,Leon Russell,16,1
 a-leroy-anderson,Leroy Anderson,3,1
 a-les-baxter-his-orchestra,Les Baxter & His Orchestra,1,1
-a-les-brown-orchestra-with-doris-day,Les Brown Orchestra with Doris Day,1,1
+a-les-brown-orchestra-doris-day,Les Brown Orchestra with Doris Day,1,1
 a-les-crane,Les Crane,9,1
 a-les-elgart-his-manhattan-swing-orchestra,Les Elgart & His Manhattan Swing Orchestra,2,1
 a-lesley-gore,Lesley Gore,2,1
@@ -1891,12 +1856,11 @@ a-lifehouse,Lifehouse,54,2
 a-lighter-shade-of-brown,Lighter Shade Of Brown,6,1
 a-lighthouse,Lighthouse,12,1
 a-lightning-seeds,Lightning Seeds,5,1
-a-lil-jon-the-east-side-boyz-featuring-ying-yang-twins,Lil Jon & The East Side Boyz Featuring Ying Yang Twins,3,1
+a-lil-jon-the-east-side-boyz-ying-yang-twins,Lil Jon & The East Side Boyz Featuring Ying Yang Twins,3,1
 a-lil-john-the-eastside-boyz,Lil' John & The Eastside Boyz,1,1
-a-lil-jon-the-eastside-boyz,Lil' Jon & The Eastside Boyz,5,1
-a-lil-jon-the-eastside-boyz-featuring-the-ying-yang-twins,Lil' Jon & The Eastside Boyz Featuring The Ying Yang Twins,2,1
-a-lil-jon-featuring-the-eastside-boyz,Lil' Jon Featuring The Eastside Boyz,5,1
-a-lil-kim-featuring-50-cent,Lil' Kim Featuring 50 Cent,18,2
+a-lil-jon-the-eastside-boyz,Lil' Jon & The Eastside Boyz,10,2
+a-lil-jon-the-eastside-boyz-the-ying-yang-twins,Lil' Jon & The Eastside Boyz Featuring The Ying Yang Twins,2,1
+a-lil-kim-50-cent,Lil' Kim Featuring 50 Cent,18,2
 a-lil-kim-featurning-50-cent,Lil' Kim Featurning 50 Cent,1,1
 a-lillix,Lillix,8,1
 a-limahl,Limahl,10,1
@@ -1904,11 +1868,9 @@ a-limp-bizkit,Limp Bizkit,8,2
 a-lina-santiago,Lina Santiago,5,1
 a-linda-clifford,Linda Clifford,2,1
 a-linda-ronstadt,Linda Ronstadt,136,1
-a-linda-ronstadt-aaron-neville,Linda Ronstadt & Aaron Neville,28,1
+a-linda-ronstadt-aaron-neville,Linda Ronstadt & Aaron Neville,37,3
 a-linda-ronstadt-james-ingram,Linda Ronstadt & James Ingram,65,2
 a-linda-ronstadt-the-stone-poneys,Linda Ronstadt & The Stone Poneys,1,1
-a-linda-ronstadt-featuring-aaron-neville,Linda Ronstadt featuring Aaron Neville,4,1
-a-linda-ronstadt-with-aaron-neville,Linda Ronstadt with Aaron Neville,5,1
 a-linda-ronstandt-james-ingram,Linda Ronstandt & James Ingram,2,1
 a-lindisfarne,Lindisfarne,5,1
 a-lindsey-buckingham,Lindsey Buckingham,22,1
@@ -1922,10 +1884,9 @@ a-lipps-inc,"Lipps, Inc.",15,1
 a-liquid-dreams,Liquid Dreams,1,1
 a-lisa-fischer,Lisa Fischer,8,1
 a-lisa-keith,Lisa Keith,14,1
-a-lisa-lisa-cult-jam,Lisa Lisa & Cult Jam,33,2
-a-lisa-lisa-cult-jam-with-full-force,Lisa Lisa & Cult Jam with Full Force,20,2
-a-lisa-lisa-cult-jame-with-full-force,Lisa Lisa & Cult Jame with Full Force,1,1
-a-lisa-lisa-with-cult-jam,Lisa Lisa with Cult Jam,1,1
+a-lisa-lisa-cult-jam,Lisa Lisa & Cult Jam,34,3
+a-lisa-lisa-cult-jam-full-force,Lisa Lisa & Cult Jam with Full Force,20,2
+a-lisa-lisa-cult-jame-full-force,Lisa Lisa & Cult Jame with Full Force,1,1
 a-lisa-loeb,Lisa Loeb,24,1
 a-lisa-loeb-nine-stories,Lisa Loeb & Nine Stories,54,2
 a-lisa-loeb-nine-storiesi,Lisa Loeb & Nine Storiesi,1,1
@@ -1987,7 +1948,7 @@ a-ltd,LTD,20,3
 a-lucas,Lucas,5,1
 a-lucy-woodward,Lucy Woodward,7,1
 a-ludacris,Ludacris,19,1
-a-ludacris-featuring-shawnna,Ludacris Featuring Shawnna,7,1
+a-ludacris-shawnna,Ludacris Featuring Shawnna,7,1
 a-luher-vandross-mariah-carey,Luher Vandross & Mariah Carey,1,1
 a-lulu,Lulu,18,1
 a-lumidee,Lumidee,18,1
@@ -2010,7 +1971,7 @@ a-mac-davis,Mac Davis,43,1
 a-mac-mcanally,Mac McAnally,2,1
 a-mack-morrison,Mack Morrison,5,1
 a-macy-gray,Macy Gray,35,1
-a-macy-gray-featuring-eaturing-erykah-badu,Macy Gray Featuring eaturing Erykah Badu,1,1
+a-macy-gray-eaturing-erykah-badu,Macy Gray Featuring eaturing Erykah Badu,1,1
 a-mad-season,Mad Season,1,1
 a-madness,Madness,17,1
 a-madonna,Madonna,563,1
@@ -2041,7 +2002,7 @@ a-mariah-carey-boyz-ii-men,Mariah Carey & Boyz II Men,50,2
 a-mariah-carey-joe,Mariah Carey & Joe,3,1
 a-mariah-carey-luther-vandross,Mariah Carey & Luther Vandross,2,1
 a-mariah-carey-whitney-houston,Mariah Carey & Whitney Houston,12,1
-a-mariah-carey-with-joe-98-degrees,Mariah Carey With Joe & 98 Degrees,11,1
+a-mariah-carey-joe-98-degrees,Mariah Carey With Joe & 98 Degrees,11,1
 a-mariah-carfey,Mariah Carfey,1,1
 a-mariah-casery-whitney-houston,Mariah Casery & Whitney Houston,1,1
 a-marie-osmond,Marie Osmond,12,1
@@ -2077,7 +2038,7 @@ a-marvin-hamlisch,Marvin Hamlisch,12,1
 a-mary-hopkin,Mary Hopkin,1,1
 a-mary-hopkins,Mary Hopkins,1,1
 a-mary-j-blige,Mary J. Blige,68,2
-a-mary-j-blige-featuring-ja-rule,Mary J. Blige Featuring Ja Rule,2,1
+a-mary-j-blige-ja-rule,Mary J. Blige Featuring Ja Rule,2,1
 a-mary-jane-girls,Mary Jane Girls,13,1
 a-mary-macgregor,Mary MacGregor,19,1
 a-mary-wells,Mary Wells,3,1
@@ -2094,8 +2055,7 @@ a-maurice-williams-zodiacs,Maurice Williams & Zodiacs,1,1
 a-mavin-hamlisch,Mavin Hamlisch,1,1
 a-maxi-priest,Maxi Priest,19,1
 a-maxi-priest-shabba-ranks,Maxi Priest & Shabba Ranks,1,1
-a-maxi-priest-shaggy,Maxi Priest & Shaggy,1,1
-a-maxi-priest-with-shaggy,Maxi Priest with Shaggy,14,1
+a-maxi-priest-shaggy,Maxi Priest & Shaggy,15,2
 a-maxine-nightengale,Maxine Nightengale,15,1
 a-maxine-nightingale,Maxine Nightingale,15,1
 a-maynard-ferguson,Maynard Ferguson,5,1
@@ -2168,8 +2128,7 @@ a-mike-the-mechanics,Mike & The Mechanics,78,1
 a-mike-curb-congregation,Mike Curb Congregation,4,1
 a-mike-oldfield,Mike Oldfield,10,1
 a-mike-post,Mike Post,26,1
-a-mike-post-featuring-larry-carlton,Mike Post featuring Larry Carlton,2,1
-a-mike-post-with-larry-carlton,Mike Post with Larry Carlton,1,1
+a-mike-post-larry-carlton,Mike Post featuring Larry Carlton,3,2
 a-mike-reno-ann-wilson,Mike Reno & Ann Wilson,14,1
 a-milli-vanilli,Milli Vanilli,63,1
 a-millie-jackson,Millie Jackson,13,1
@@ -2180,13 +2139,13 @@ a-minnie-ripperton,Minnie Ripperton,1,1
 a-mint-condition,Mint Condition,17,1
 a-miracles,Miracles,27,1
 a-missy-elliott,Missy Elliott,35,1
-a-missy-elliott-featuring-ludacris,Missy Elliott Featuring Ludacris,15,1
-a-missy-elliott-featuring-ludacris-trina,Missy Elliott Featuring Ludacris & Trina,5,1
+a-missy-elliott-ludacris,Missy Elliott Featuring Ludacris,15,1
+a-missy-elliott-ludacris-trina,Missy Elliott Featuring Ludacris & Trina,5,1
 a-mister-big,Mister Big,2,1
 a-mitch-malloy,Mitch Malloy,12,1
 a-mitch-ryder-the-detroit-wheels,Mitch Ryder & The Detroit Wheels,1,1
 a-moby,Moby,12,1
-a-moby-featuring-gwen-stefani,Moby Featuring Gwen Stefani,6,1
+a-moby-gwen-stefani,Moby Featuring Gwen Stefani,6,1
 a-mocedades,Mocedades,12,1
 a-models,Models,4,1
 a-moments,Moments,15,1
@@ -2223,19 +2182,18 @@ a-mry-j-blige,Mry J. Blige,1,1
 a-mulberry-lane,Mulberry Lane,8,2
 a-mungo-jerry,Mungo Jerry,13,1
 a-murmaids,Murmaids,2,1
-a-murphy-lee-featuring-jermaine-dupri,Murphy Lee Featuring Jermaine Dupri,1,1
+a-murphy-lee-jermaine-dupri,Murphy Lee Featuring Jermaine Dupri,1,1
 a-murray-head,Murray Head,15,1
 a-murray-head-the-trinidad-singers,Murray Head & The Trinidad Singers,9,1
 a-musical-youth,Musical Youth,10,1
 a-mya,Mya,43,1
-a-mya-featuring-john-doe,Mya Featuring John Doe,6,1
+a-mya-john-doe,Mya Featuring John Doe,6,1
 a-mysikal,Mysikal,1,1
 a-mystical,Mystical,1,1
 a-mystikal,Mystikal,5,1
 a-n-sync,N Sync,177,3
-a-n-sync-gloria-estefan,N Sync & Gloria Estefan,1,1
-a-n-sync-featuring-nelly,N Sync Featuring Nelly,12,1
-a-n-sync-with-gloria-estefan,N Sync With Gloria Estefan,13,1
+a-n-sync-gloria-estefan,N Sync & Gloria Estefan,14,2
+a-n-sync-nelly,N Sync Featuring Nelly,12,1
 a-nore,N.O.R.E.,1,1
 a-naked-eyes,Naked Eyes,31,1
 a-nancy-frank-sinatra,Nancy & Frank Sinatra,2,1
@@ -2246,14 +2204,13 @@ a-nas,Nas,7,1
 a-nat-king-cole,Nat King Cole,10,1
 a-natalie-cole,Natalie Cole,115,1
 a-natalie-cole-nat-king-coe,Natalie Cole & Nat King Coe,1,1
-a-natalie-cole-nat-king-cole,Natalie Cole & Nat King Cole,2,1
-a-natalie-cole-with-nat-king-cole,Natalie Cole with Nat King Cole,4,1
+a-natalie-cole-nat-king-cole,Natalie Cole & Nat King Cole,6,2
 a-natalie-imbruglia,Natalie Imbruglia,48,1
 a-natalie-merchant,Natalie Merchant,92,2
 a-natural-four,Natural Four,4,1
 a-natural-selection,Natural Selection,23,1
 a-naughty-by-nature,Naughty By Nature,18,1
-a-naughty-by-nature-featuring-3lw,Naughty By Nature Featuring 3LW,9,1
+a-naughty-by-nature-3lw,Naughty By Nature Featuring 3LW,9,1
 a-nazareth,Nazareth,14,1
 a-neighborhood,Neighborhood,4,1
 a-neil-dara-sedaka,Neil & Dara Sedaka,9,1
@@ -2266,10 +2223,10 @@ a-neil-sedaka-elton-john,Neil Sedaka & Elton John,1,1
 a-neil-young,Neil Young,23,1
 a-neilson-pearson,Neilson - Pearson,2,1
 a-nelly,Nelly,116,1
-a-nelly-featuring-kelly-rowland,Nelly Featuring Kelly Rowland,24,1
-a-nelly-featuring-keyy-rowland,Nelly Featuring Keyy Rowland,1,1
-a-nelly-featuring-p-diddy-murphy-lee,Nelly Featuring P. Diddy & Murphy Lee,24,2
-a-nelly-featuring-pdiddy-murphy-lee,Nelly Featuring P.Diddy & Murphy Lee,1,1
+a-nelly-kelly-rowland,Nelly Featuring Kelly Rowland,24,1
+a-nelly-keyy-rowland,Nelly Featuring Keyy Rowland,1,1
+a-nelly-p-diddy-murphy-lee,Nelly Featuring P. Diddy & Murphy Lee,24,2
+a-nelly-pdiddy-murphy-lee,Nelly Featuring P.Diddy & Murphy Lee,1,1
 a-nelly-furtado,Nelly Furtado,66,1
 a-nelson,Nelson,51,1
 a-nelson-riddle-orchestra,Nelson Riddle & Orchestra,1,1
@@ -2314,13 +2271,13 @@ a-nite-liters,Nite-Liters,1,1
 a-niteflyte,Niteflyte,2,1
 a-nitty-gritty-dirt-band,Nitty Gritty Dirt Band,12,1
 a-nivea,Nivea,22,1
-a-nivea-featuring-brain-brandon-casey-of-jagged-edge,Nivea Featuring Brain & Brandon Casey Of Jagged Edge,1,1
+a-nivea-brain-brandon-casey-of-jagged-edge,Nivea Featuring Brain & Brandon Casey Of Jagged Edge,1,1
 a-nixons,Nixons,5,1
 a-nkotb,NKOTB,4,1
 a-no-authority,No Authority,10,1
 a-no-doubt,No Doubt,127,2
-a-no-doubt-featuring-lady-saw,No Doubt Featuring Lady Saw,25,1
-a-no-doubt-featuring-lasy-saw,No Doubt Featuring Lasy Saw,1,1
+a-no-doubt-lady-saw,No Doubt Featuring Lady Saw,25,1
+a-no-doubt-lasy-saw,No Doubt Featuring Lasy Saw,1,1
 a-no-mercy,No Mercy,49,1
 a-none-days,None Days,1,1
 a-norah-jones,Norah Jones,7,1
@@ -2369,19 +2326,19 @@ a-otis-redding,Otis Redding,6,1
 a-our-lady-peace,Our Lady Peace,19,1
 a-outfield,Outfield,49,1
 a-outkast,Outkast,26,1
-a-outkast-featuring-killer-mike,Outkast Featuring Killer Mike,14,1
+a-outkast-killer-mike,Outkast Featuring Killer Mike,14,1
 a-outlaws,Outlaws,7,1
 a-ovis,Ovis,10,1
 a-oxo,Oxo,6,1
 a-ozark-mountain-daredevils,Ozark Mountain Daredevils,17,1
 a-ozzy-osbourne,Ozzy Osbourne,7,1
 a-p-diddy,P. Diddy,1,1
-a-p-diddy-ginuwine-featuring-loon-mario-winans-tammy-ruggeri,"P. Diddy And Ginuwine Featuring Loon, Mario Winans, And Tammy Ruggeri`",17,2
-a-p-diddy-featuring-ginuwine,P. Diddy Featuring Ginuwine,1,1
-a-p-diddy-featuring-ginuwine-loon,P. Diddy Featuring Ginuwine & Loon,3,1
-a-p-diddy-featuring-usher,P. Diddy Featuring Usher,1,1
-a-p-diddy-featuring-usher-loon,P. Diddy Featuring Usher & Loon,17,2
-a-pdiddy-featuring-usher-loon,P.Diddy Featuring Usher & Loon,1,1
+a-p-diddy-ginuwine-loon-mario-winans-tammy-ruggeri,"P. Diddy And Ginuwine Featuring Loon, Mario Winans, And Tammy Ruggeri`",17,2
+a-p-diddy-ginuwine,P. Diddy Featuring Ginuwine,1,1
+a-p-diddy-ginuwine-loon,P. Diddy Featuring Ginuwine & Loon,3,1
+a-p-diddy-usher,P. Diddy Featuring Usher,1,1
+a-p-diddy-usher-loon,P. Diddy Featuring Usher & Loon,17,2
+a-pdiddy-usher-loon,P.Diddy Featuring Usher & Loon,1,1
 a-pod,P.O.D.,12,1
 a-pablo-cruise,Pablo Cruise,54,1
 a-pacific-gas-electric,Pacific Gas & Electric,7,1
@@ -2393,16 +2350,15 @@ a-partidge-family,Partidge Family,1,1
 a-partland-brothers,Partland Brothers,5,1
 a-partners-in-kryme,Partners In Kryme,8,1
 a-partridge-family,Partridge Family,55,1
-a-partridge-family-starring-shirley-jones-featuring-david-cassidy,Partridge Family Starring Shirley Jones & Featuring David Cassidy,1,1
-a-party,Party,1,1
+a-partridge-family-starring-shirley-jones-david-cassidy,Partridge Family Starring Shirley Jones & Featuring David Cassidy,1,1
 a-pat-benatar,Pat Benatar,121,1
 a-pat-boone,Pat Boone,9,1
 a-patrice-rushen,Patrice Rushen,7,1
 a-patrick-hernandez,Patrick Hernandez,11,1
 a-patrick-simmons,Patrick Simmons,5,1
-a-patrick-swayze-featuring-wendy-fraser,Patrick Swayze featuring Wendy Fraser,13,2
+a-patrick-swayze-wendy-fraser,Patrick Swayze featuring Wendy Fraser,13,2
 a-patti-austin,Patti Austin,1,1
-a-patti-austin-with-james-ingram,Patti Austin with James Ingram,17,2
+a-patti-austin-james-ingram,Patti Austin with James Ingram,17,2
 a-patti-labelle,Patti LaBelle,16,1
 a-patti-labelle-george-michael,Patti LaBelle & George Michael,1,1
 a-patti-labelle-michael-mcdonald,Patti LaBelle & Michael McDonald,13,2
@@ -2412,13 +2368,11 @@ a-patti-smith,Patti Smith,3,1
 a-patti-smith-group,Patti Smith Group,6,1
 a-patty-duke,Patty Duke,2,1
 a-patty-smyth,Patty Smyth,15,1
-a-patty-smyth-don-henley,Patty Smyth & Don Henley,2,1
-a-patty-smyth-with-don-henley,Patty Smyth with Don Henley,17,1
+a-patty-smyth-don-henley,Patty Smyth & Don Henley,19,2
 a-paul-linda-mccartney,Paul & Linda McCartney,16,2
 a-paul-paula,Paul & Paula,2,1
 a-paul-anka,Paul Anka,54,1
-a-paul-anka-odia-coates,Paul Anka & Odia Coates,7,1
-a-paul-anka-with-odia-coates,Paul Anka with Odia Coates,10,1
+a-paul-anka-odia-coates,Paul Anka & Odia Coates,17,2
 a-paul-carrack,Paul Carrack,24,1
 a-paul-davis,Paul Davis,83,1
 a-paul-hardcastle,Paul Hardcastle,9,1
@@ -2427,9 +2381,8 @@ a-paul-humphries-his-cool-aid-chemists,Paul Humphries & His Cool Aid Chemists,2,
 a-paul-mauriat,Paul Mauriat,5,1
 a-paul-mccartney,Paul McCartney,73,1
 a-paul-mccartney-michael-jackson,Paul McCartney & Michael Jackson,22,1
-a-paul-mccartney-stevie-wonder,Paul McCartney & Stevie Wonder,18,1
+a-paul-mccartney-stevie-wonder,Paul McCartney & Stevie Wonder,19,2
 a-paul-mccartney-wings,Paul McCartney & Wings,89,2
-a-paul-mccartney-with-stevie-wonder,Paul McCartney with Stevie Wonder,1,1
 a-paul-nicholas,Paul Nicholas,14,1
 a-paul-oakenfold,Paul Oakenfold,15,1
 a-paul-peterson,Paul Peterson,1,1
@@ -2454,14 +2407,12 @@ a-peach-union,Peach Union,11,1
 a-peaches-herb,Peaches & Herb,40,2
 a-pearl-jam,Pearl Jam,48,1
 a-pebbles,Pebbles,39,1
-a-pebbles-babyface,Pebbles & Babyface,1,1
-a-pebbles-featuring-babyface,Pebbles featuring Babyface,4,1
-a-pebbles-with-babyface,Pebbles with Babyface,1,1
+a-pebbles-babyface,Pebbles & Babyface,6,3
 a-penguins,Penguins,2,1
 a-peoples-choice,People's Choice,12,2
 a-percy-faith,Percy Faith,3,1
 a-percy-faith-his-orchestra,Percy Faith & His Orchestra,1,1
-a-percy-faith-orchestra-with-felicia-sanders,Percy Faith Orchestra with Felicia Sanders,1,1
+a-percy-faith-orchestra-felicia-sanders,Percy Faith Orchestra with Felicia Sanders,1,1
 a-percy-sledge,Percy Sledge,3,1
 a-perez-prado,Perez Prado,2,1
 a-perfect-gentleman,Perfect Gentleman,1,1
@@ -2476,11 +2427,9 @@ a-pete-wingfield,Pete Wingfield,8,1
 a-peter-gordon,Peter & Gordon,3,1
 a-peter-brown,Peter Brown,23,1
 a-peter-cetera,Peter Cetera,32,1
-a-peter-cetera-amy-grant,Peter Cetera & Amy Grant,3,1
-a-peter-cetera-chaka-khan,Peter Cetera & Chaka Khan,1,1
+a-peter-cetera-amy-grant,Peter Cetera & Amy Grant,15,2
+a-peter-cetera-chaka-khan,Peter Cetera & Chaka Khan,4,2
 a-peter-cetera-cher,Peter Cetera & Cher,6,1
-a-peter-cetera-with-amy-grant,Peter Cetera with Amy Grant,12,1
-a-peter-cetera-with-chaka-khan,Peter Cetera with Chaka Khan,3,1
 a-peter-frampton,Peter Frampton,69,1
 a-peter-gabriel,Peter Gabriel,62,1
 a-peter-mccann,Peter McCann,16,1
@@ -2489,18 +2438,17 @@ a-peter-schilling,Peter Schilling,10,1
 a-peter-wolf,Peter Wolf,21,1
 a-peter-paul-mary,"Peter, Paul & Mary",2,1
 a-petula-clark,Petula Clark,4,1
-a-pharrell-featuring-jay-z,Pharrell Featuring Jay-Z,6,2
+a-pharrell-jay-z,Pharrell Featuring Jay-Z,6,2
 a-phil-collins,Phil Collins,235,1
 a-phil-collins-mariln-martin,Phil Collins & Mariln Martin,1,1
-a-phil-collins-marilyn-martin,Phil Collins & Marilyn Martin,12,2
-a-phil-collins-with-marilyn-martin,Phil Collins with Marilyn Martin,3,1
+a-phil-collins-marilyn-martin,Phil Collins & Marilyn Martin,15,3
 a-phil-collns,Phil Collns,1,1
 a-phil-phillips,Phil Phillips,2,1
 a-phil-seymour,Phil Seymour,8,1
 a-philip-bailey,Philip Bailey,2,1
-a-philip-bailey-with-phil-collins,Philip Bailey with Phil Collins,13,1
+a-philip-bailey-phil-collins,Philip Bailey with Phil Collins,13,1
 a-phill-collins-marilyn-martin,Phill Collins & Marilyn Martin,1,1
-a-phillip-bailey-with-phil-collins,Phillip Bailey with Phil Collins,1,1
+a-phillip-bailey-phil-collins,Phillip Bailey with Phil Collins,1,1
 a-philosopher-king,Philosopher King,1,1
 a-philosopher-kings,Philosopher Kings,3,1
 a-phoebe-snow,Phoebe Snow,11,1
@@ -2509,7 +2457,7 @@ a-pia-zadora,Pia Zadora,3,1
 a-pilot,Pilot,12,1
 a-pimp,Pimp,1,1
 a-pink,Pink,131,2
-a-pink-featuring-william-orbit,Pink Featuring William Orbit,7,1
+a-pink-william-orbit,Pink Featuring William Orbit,7,1
 a-pink-floyd,Pink Floyd,38,1
 a-pink-lady,Pink Lady,3,1
 a-pipes-drum-royal-scots-dragoon,Pipes And Drum Royal Scots Dragoon,1,1
@@ -2525,13 +2473,13 @@ a-poison,Poison,82,1
 a-police,Police,111,1
 a-polly-brown,Polly Brown,7,1
 a-poppy-family,Poppy Family,4,1
-a-poppy-family-featuring-susan-jacks,Poppy Family featuring Susan Jacks,6,1
+a-poppy-family-susan-jacks,Poppy Family featuring Susan Jacks,6,1
 a-portrait,Portrait,13,1
 a-positive-k,Positive K,5,1
 a-power-station,Power Station,26,1
 a-pras-michel-f-odb-mya,Pras Michel f/ODB & Mya,2,2
-a-pras-michel-featuring-obd-mya,Pras Michel Featuring OBD & Mya,1,1
-a-pras-michel-featuring-odb-mya,Pras Michel Featuring ODB & Mya,12,1
+a-pras-michel-obd-mya,Pras Michel Featuring OBD & Mya,1,1
+a-pras-michel-odb-mya,Pras Michel Featuring ODB & Mya,12,1
 a-pratt-mcclain,Pratt & McClain,10,1
 a-prelude,Prelude,5,1
 a-presidents,Presidents,7,1
@@ -2542,15 +2490,13 @@ a-pretenders,Pretenders,94,1
 a-pretty-poison,Pretty Poison,17,1
 a-primitive-radio-gods,Primitive Radio Gods,19,1
 a-prince,Prince,207,1
-a-prince-sheena-easton,Prince & Sheena Easton,1,1
+a-prince-sheena-easton,Prince & Sheena Easton,6,3
 a-prince-the-npg,Prince & The N.P.G.,23,2
 a-prince-the-new-generation,Prince & The New Generation,1,1
 a-prince-the-new-power-generation,Prince & The New Power Generation,11,2
 a-prince-the-revoltion,Prince & The Revoltion,1,1
 a-prince-the-revolution,Prince & The Revolution,73,1
-a-prince-the-revolution-with-apollonia,Prince & The Revolution with Apollonia,5,2
-a-prince-featuring-sheena-easton,Prince featuring Sheena Easton,3,1
-a-prince-with-sheena-easton,Prince with Sheena Easton,2,1
+a-prince-the-revolution-apollonia,Prince & The Revolution with Apollonia,5,2
 a-prism,Prism,2,1
 a-proclaimers,Proclaimers,14,1
 a-procol-harum,Procol Harum,7,1
@@ -2571,11 +2517,9 @@ a-queensryche,Queensryche,9,1
 a-qui-sakamoto,Qui Sakamoto,1,1
 a-quiet-riot,Quiet Riot,18,1
 a-quincy-jones,Quincy Jones,20,1
-a-quincy-jones-featuring-james-ingram,Quincy Jones featuring James Ingram,4,1
-a-quincy-jones-featuring-ray-charles-chaka-khan,Quincy Jones featuring Ray Charles & Chaka Khan,1,1
-a-quincy-jones-with-james-ingram,Quincy Jones with James Ingram,18,1
-a-r-kelly-celine-dion,R Kelly & Celine Dion,15,1
-a-r-kelly-with-celine-dion,R Kelly With Celine Dion,1,1
+a-quincy-jones-ray-charles-chaka-khan,Quincy Jones featuring Ray Charles & Chaka Khan,1,1
+a-quincy-jones-james-ingram,Quincy Jones with James Ingram,22,2
+a-r-kelly-celine-dion,R Kelly & Celine Dion,16,2
 a-r-dean-taylor,R. Dean Taylor,14,1
 a-r-kelley,R. Kelley,2,1
 a-r-kelly,R. Kelly,119,4
@@ -2653,7 +2597,7 @@ a-rickie-lee-jones,Rickie Lee Jones,12,1
 a-ricky-martin,Ricky Martin,60,2
 a-ricky-martin-chistina-aguilera,Ricky Martin & Chistina Aguilera,1,1
 a-ricky-martin-christina-aguilera,Ricky Martin & Christina Aguilera,9,2
-a-ricky-martin-featuring-meja,Ricky Martin Featuring Meja,7,1
+a-ricky-martin-meja,Ricky Martin Featuring Meja,7,1
 a-ricky-nelson,Ricky Nelson,6,1
 a-ricky-zahnd-the-blue-jeaners,Ricky Zahnd & The Blue Jeaners,1,1
 a-riff,Riff,5,1
@@ -2674,21 +2618,17 @@ a-robbie-neville,Robbie Neville,1,1
 a-robbie-patton,Robbie Patton,7,1
 a-robbie-williams,Robbie Williams,25,1
 a-robert-cray-band,Robert Cray Band,5,1
-a-robert-ellis-orrall-carlene-carter,Robert Ellis Orrall & Carlene Carter,1,1
-a-robert-ellis-orrall-with-carlene-carter,Robert Ellis Orrall with Carlene Carter,2,1
-a-robert-flack-with-maxi-priest,Robert Flack with Maxi Priest,1,1
+a-robert-ellis-orrall-carlene-carter,Robert Ellis Orrall & Carlene Carter,3,2
+a-robert-flack-maxi-priest,Robert Flack with Maxi Priest,1,1
 a-robert-john,Robert John,37,1
 a-robert-miles,Robert Miles,18,1
 a-robert-palmer,Robert Palmer,72,1
 a-robert-plant,Robert Plant,24,1
 a-robert-tepper,Robert Tepper,7,1
 a-roberta-flack,Roberta Flack,72,1
-a-roberta-flack-donnie-hathaway,Roberta Flack & Donnie Hathaway,1,1
-a-roberta-flack-donny-hathaway,Roberta Flack & Donny Hathaway,20,1
-a-roberta-flack-maxi-priest,Roberta Flack & Maxi Priest,2,1
-a-roberta-flack-with-donnie-hathaway,Roberta Flack with Donnie Hathaway,1,1
-a-roberta-flack-with-donny-hathaway,Roberta Flack with Donny Hathaway,13,1
-a-roberta-flack-with-maxi-priest,Roberta Flack with Maxi Priest,9,1
+a-roberta-flack-donnie-hathaway,Roberta Flack & Donnie Hathaway,2,2
+a-roberta-flack-donny-hathaway,Roberta Flack & Donny Hathaway,33,2
+a-roberta-flack-maxi-priest,Roberta Flack & Maxi Priest,11,2
 a-robeta-flack-donny-hathaway,Robeta Flack & Donny Hathaway,1,1
 a-robin-gibb,Robin Gibb,13,1
 a-robin-luke,Robin Luke,3,1
@@ -2700,9 +2640,8 @@ a-rockets,Rockets,6,1
 a-rockwell,Rockwell,17,1
 a-rocky-burnette,Rocky Burnette,12,1
 a-rod-stewart,Rod Stewart,351,1
-a-rod-stewart-ronald-isley,Rod Stewart & Ronald Isley,4,1
-a-rod-stewart-with-ronald-isley,Rod Stewart with Ronald Isley,7,1
-a-rod-stewart-with-ronnie-wood,Rod Stewart with Ronnie Wood,7,1
+a-rod-stewart-ronald-isley,Rod Stewart & Ronald Isley,11,2
+a-rod-stewart-ronnie-wood,Rod Stewart with Ronnie Wood,7,1
 a-rod-stewart-sting-bryan-adams,"Rod Stewart, Sting & Bryan Adams",1,1
 a-rodney-crowell,Rodney Crowell,1,1
 a-roger,Roger,12,1
@@ -2744,19 +2683,17 @@ a-ruby-the-romantics,Ruby & The Romantics,1,1
 a-rude-boys,Rude Boys,8,1
 a-ruff-endz,Ruff Endz,13,1
 a-ruffin,Ruffin,1,1
-a-ruffin-featuring-chaka-khan,Ruffin featuring Chaka Khan,1,1
+a-ruffin-chaka-khan,Ruffin featuring Chaka Khan,1,1
 a-rufus,Rufus,12,1
-a-rufus-chaka-khan,Rufus & Chaka Khan,3,1
-a-rufus-featuring-chaka-khan,Rufus featuring Chaka Khan,40,2
+a-rufus-chaka-khan,Rufus & Chaka Khan,51,4
 a-rufus-thomas,Rufus Thomas,12,1
-a-rufus-with-chaka-khan,Rufus with Chaka Khan,8,1
 a-run-dmc,Run D.M.C.,17,3
 a-runt,Runt,7,1
 a-rupert-holmes,Rupert Holmes,28,1
 a-rush,Rush,6,1
 a-russ-irwin,Russ Irwin,3,1
 a-rusted-root,Rusted Root,1,1
-a-ryan-seacrest-busta-rhymes-featuring-mariah-carey-the-flipmode-squad,Ryan Seacrest/Busta Rhymes Featuring Mariah Carey & The Flipmode Squad,1,1
+a-ryan-seacrest-busta-rhymes-mariah-carey-the-flipmode-squad,Ryan Seacrest/Busta Rhymes Featuring Mariah Carey & The Flipmode Squad,1,1
 a-s-club-7,S Club 7,20,1
 a-so-a-p,"S.O,A,P.",1,1
 a-soap,S.O.A.P.,8,1
@@ -2770,8 +2707,7 @@ a-saigon-kick,Saigon Kick,13,1
 a-sailcat,Sailcat,9,1
 a-salsoul-orchestra,Salsoul Orchestra,14,1
 a-salt-n-pepa,Salt-N-Pepa,47,2
-a-salt-n-pepa-en-vogue,Salt-N-Pepa & En Vogue,4,2
-a-salt-n-pepa-featuring-en-vogue,Salt-N-Pepa featuring En Vogue,14,1
+a-salt-n-pepa-en-vogue,Salt-N-Pepa & En Vogue,18,3
 a-sam-cooke,Sam Cooke,8,1
 a-sam-harris,Sam Harris,3,1
 a-sam-neely,Sam Neely,8,1
@@ -2793,12 +2729,12 @@ a-santa-esmeralda,Santa Esmeralda,1,1
 a-santa-esmerelda,Santa Esmerelda,10,1
 a-santana,Santana,69,1
 a-santana-buddy-miles,Santana & Buddy Miles,1,1
-a-santana-featuring-alex-band,Santana Featuring Alex Band,23,1
-a-santana-featuring-g-b,Santana Featuring G&B,2,1
-a-santana-featuring-michelle-branch,Santana Featuring Michelle Branch,22,1
-a-santana-featuring-produce-g-b,Santana Featuring Produce G&B,1,1
-a-santana-featuring-product-g-b,Santana Featuring Product G&B,20,1
-a-santana-featuring-rob-thomas,Santana Featuring Rob Thomas,38,1
+a-santana-alex-band,Santana Featuring Alex Band,23,1
+a-santana-g-b,Santana Featuring G&B,2,1
+a-santana-michelle-branch,Santana Featuring Michelle Branch,22,1
+a-santana-produce-g-b,Santana Featuring Produce G&B,1,1
+a-santana-product-g-b,Santana Featuring Product G&B,20,1
+a-santana-rob-thomas,Santana Featuring Rob Thomas,38,1
 a-santo-johnny,Santo & Johnny,1,1
 a-sapphire,Sapphire,1,1
 a-sarah-mclachlan,Sarah McLachlan,119,3
@@ -2807,8 +2743,8 @@ a-sarina-paris,Sarina Paris,12,1
 a-sarina-pariss,Sarina Pariss,1,1
 a-sass-jordan,Sass Jordan,2,1
 a-savage-garden,Savage Garden,148,1
-a-scandal-featuring-patty-smyth,Scandal featuring Patty Smyth,15,1
-a-scandall-featuring-patty-smyth,Scandall featuring Patty Smyth,1,1
+a-scandal-patty-smyth,Scandal featuring Patty Smyth,15,1
+a-scandall-patty-smyth,Scandall featuring Patty Smyth,1,1
 a-scarlett-black,Scarlett & Black,8,1
 a-scorpion,Scorpion,1,1
 a-scorpions,Scorpions,31,1
@@ -2818,7 +2754,6 @@ a-seals-crofts,Seals & Crofts,71,1
 a-sean-paul,Sean Paul,31,1
 a-seduc,Seduc,1,1
 a-seduction,Seduction,42,1
-a-seekers,Seekers,1,1
 a-selena,Selena,33,1
 a-selina,Selina,1,1
 a-semisonic,Semisonic,24,1
@@ -2912,7 +2847,7 @@ a-smokie,Smokie,8,1
 a-snap,Snap,24,2
 a-sneaker,Sneaker,5,1
 a-sniff-n-the-tears,Sniff 'N' The Tears,9,3
-a-snoop-dogg-featuring-pharrell-williams-uncle-charlie-wilson,Snoop Dogg Featuring Pharrell Williams And Uncle Charlie Wilson,9,1
+a-snoop-dogg-pharrell-williams-uncle-charlie-wilson,Snoop Dogg Featuring Pharrell Williams And Uncle Charlie Wilson,9,1
 a-snoop-doggy-dog,Snoop Doggy Dog,7,1
 a-snoop-doggy-dogg,Snoop Doggy Dogg,12,1
 a-snow,Snow,25,1
@@ -3004,16 +2939,14 @@ a-steve-martin,Steve Martin,3,1
 a-steve-martin-the-toot-uncommons,Steve Martin & The Toot Uncommons,5,1
 a-steve-miller,Steve Miller,3,1
 a-steve-miller-band,Steve Miller Band,112,1
-a-steve-nicks-with-don-henley,Steve Nicks with Don Henley,1,1
-a-steve-nicks-with-tom-petty,Steve Nicks with Tom Petty,2,1
+a-steve-nicks-don-henley,Steve Nicks with Don Henley,1,1
+a-steve-nicks-tom-petty,Steve Nicks with Tom Petty,2,1
 a-steve-perry,Steve Perry,45,1
 a-steve-winwood,Steve Winwood,95,1
 a-stevie-b,Stevie B,49,2
 a-stevie-nicks,Stevie Nicks,71,1
-a-stevie-nicks-don-henley,Stevie Nicks & Don Henley,2,1
-a-stevie-nicks-tom-petty,Stevie Nicks & Tom Petty,2,1
-a-stevie-nicks-with-don-henley,Stevie Nicks with Don Henley,11,1
-a-stevie-nicks-with-tom-petty,Stevie Nicks with Tom Petty,12,1
+a-stevie-nicks-don-henley,Stevie Nicks & Don Henley,13,2
+a-stevie-nicks-tom-petty,Stevie Nicks & Tom Petty,14,2
 a-stevie-wonder,Stevie Wonder,315,1
 a-stevie-woods,Stevie Woods,11,1
 a-sting,Sting,137,1
@@ -3021,7 +2954,6 @@ a-stings,Stings,1,1
 a-stone-temple-pilots,Stone Temple Pilots,32,1
 a-stonebolt,Stonebolt,7,1
 a-stories,Stories,16,1
-a-storm,Storm,6,1
 a-strawberry-alarm-clock,Strawberry Alarm Clock,1,1
 a-strawberry-letter-23,Strawberry Letter 23,1,1
 a-stray-cats,Stray Cats,40,1
@@ -3036,8 +2968,7 @@ a-sugar-hill-gang,Sugar Hill Gang,1,1
 a-sugar-ray,Sugar Ray,130,1
 a-sugarhill-gang,Sugarhill Gang,1,1
 a-sugarloaf,Sugarloaf,13,1
-a-sugarloaf-featuring-jerry-corbetta,Sugarloaf featuring Jerry Corbetta,8,1
-a-sugarloaf-with-jerry-corbetta,Sugarloaf with Jerry Corbetta,3,1
+a-sugarloaf-jerry-corbetta,Sugarloaf featuring Jerry Corbetta,11,2
 a-sunscreem,Sunscreem,11,1
 a-supertramp,Supertramp,74,1
 a-supremes,Supremes,64,1
@@ -3049,11 +2980,9 @@ a-survivor,Survivor,114,1
 a-susanna-hoffs,Susanna Hoffs,11,1
 a-suzanne-vega,Suzanne Vega,14,1
 a-suzi-quatro,Suzi Quatro,1,1
-a-suzi-quatro-chris-norman,Suzi Quatro & Chris Norman,14,1
-a-suzi-quatro-with-chris-norman,Suzi Quatro with Chris Norman,1,1
+a-suzi-quatro-chris-norman,Suzi Quatro & Chris Norman,15,2
 a-sweat,Sweat,1,1
 a-sweathog,Sweathog,2,1
-a-sweet,Sweet,59,1
 a-sweet-sensation,Sweet Sensation,51,1
 a-sweet-sensations,Sweet Sensations,1,1
 a-swing-out-sister,Swing Out Sister,22,1
@@ -3066,7 +2995,6 @@ a-sylvers,Sylvers,42,1
 a-sylvester,Sylvester,15,1
 a-sylvia,Sylvia,22,1
 a-sypro-gyra,Sypro Gyra,1,1
-a-system,System,12,1
 a-t-rex,T. Rex,11,1
 a-tatu,T.A.T.U.,24,1
 a-tg-sheppard,T.G. Sheppard,2,1
@@ -3092,8 +3020,8 @@ a-taylor-dayne,Taylor Dayne,109,1
 a-taylor-wayne,Taylor Wayne,1,1
 a-tears-for-fears,Tears For Fears,72,1
 a-technotronic,Technotronic,29,1
-a-technotronic-featuring-felly,Technotronic featuring Felly,6,1
-a-technotronic-featuring-nelly,Technotronic featuring Nelly,1,1
+a-technotronic-felly,Technotronic featuring Felly,6,1
+a-technotronic-nelly,Technotronic featuring Nelly,1,1
 a-techtronic,Techtronic,1,1
 a-ted-nugent,Ted Nugent,6,1
 a-teddy-pendergrass,Teddy Pendergrass,7,1
@@ -3106,8 +3034,7 @@ a-temptations,Temptations,94,1
 a-ten-years-after,Ten Years After,2,1
 a-tennessee-ernie-ford,Tennessee Ernie Ford,2,1
 a-terence-trent-darby,Terence Trent D'Arby,29,1
-a-teri-desario-kc,Teri DeSario & K.C.,15,3
-a-teri-desario-with-kc,Teri DeSario with K.C.,1,1
+a-teri-desario-kc,Teri DeSario & K.C.,16,4
 a-terri-gibbs,Terri Gibbs,13,1
 a-terry-gilkyson,Terry Gilkyson,3,1
 a-terry-jacks,Terry Jacks,19,1
@@ -3117,44 +3044,44 @@ a-tevin-campbell,Tevin Campbell,75,1
 a-tex-beneke-his-orchestra-roger-williams-don-charles-singing-dogs-ray-conniffs-orchestra-chorus,"Tex Beneke & His Orchestra, Roger Williams, Don Charles Singing Dogs, Ray Conniff's Orchestra & Chorus",1,1
 a-tex-williams,Tex Williams,2,1
 a-thalia,Thalia,1,1
-a-thalia-featuring-50-cent,Thalia Featuring 50 Cent,1,1
-a-thalia-featuring-fat-joe,Thalia Featuring Fat Joe,14,1
+a-thalia-50-cent,Thalia Featuring 50 Cent,1,1
+a-thalia-fat-joe,Thalia Featuring Fat Joe,14,1
 a-thalia-feraturing-fat-joe,Thalia Feraturing Fat Joe,1,1
-a-the-adventures-of-stevie-v,The Adventures Of Stevie V,4,1
-a-the-all-american-rejects,The All-American Rejects,1,1
-a-the-ataris,The Ataris,2,1
-a-the-band,The Band,6,1
-a-the-barbusters-joan-jett-the-blackhearts-with-michael-j-fox,The Barbusters (Joan Jett & The Blackhearts with Michael J. Fox),1,1
-a-the-beach-boys,The Beach Boys,1,1
-a-the-beatles,The Beatles,1,1
-a-the-bloodhound-gang,The Bloodhound Gang,1,1
-a-the-boys,The Boys,1,1
-a-the-calling,The Calling,39,1
-a-the-chuch,The Chuch,1,1
-a-the-church,The Church,3,1
-a-the-clash,The Clash,2,1
-a-the-cure,The Cure,2,1
-a-the-edgar-winter-group,The Edgar Winter Group,1,1
-a-the-falling,The Falling,1,1
-a-the-farm,The Farm,3,1
-a-the-firm,The Firm,1,1
-a-the-first-time,The First Time,1,1
-a-the-jets,The Jets,4,1
-a-the-monkeys,The Monkeys,1,1
-a-the-nortorious-bi-g-featuring-puff-daddy-mase,The Nortorious B.I G. Featuring Puff Daddy & Mase,1,1
-a-the-party,The Party,6,1
-a-the-seekers,The Seekers,1,1
-a-the-storm,The Storm,4,1
-a-the-sweet,The Sweet,1,1
-a-the-system,The System,2,1
-a-the-time,The Time,4,1
-a-the-tony-rich-project,The Tony Rich Project,1,1
-a-the-triple,The Triple,1,1
-a-the-tuesdays,The Tuesdays,5,1
-a-the-vengaboys,The Vengaboys,1,1
-a-the-verve,The Verve,8,1
-a-the-wallflowers,The Wallflowers,2,1
-a-the-who,The Who,1,1
+a-adventures-of-stevie-v,The Adventures Of Stevie V,4,1
+a-all-american-rejects,The All-American Rejects,19,3
+a-ataris,The Ataris,15,2
+a-band,The Band,7,2
+a-barbusters-joan-jett-the-blackhearts-michael-j-fox,The Barbusters (Joan Jett & The Blackhearts with Michael J. Fox),4,2
+a-beach-boys,The Beach Boys,70,2
+a-beatles,The Beatles,117,2
+a-bloodhound-gang,The Bloodhound Gang,13,2
+a-boys,The Boys,8,2
+a-calling,The Calling,39,1
+a-chuch,The Chuch,1,1
+a-church,The Church,4,2
+a-clash,The Clash,22,2
+a-cure,The Cure,33,2
+a-edgar-winter-group,The Edgar Winter Group,24,2
+a-falling,The Falling,1,1
+a-farm,The Farm,7,2
+a-firm,The Firm,6,2
+a-first-time,The First Time,1,1
+a-jets,The Jets,73,2
+a-monkeys,The Monkeys,1,1
+a-nortorious-bi-g-puff-daddy-mase,The Nortorious B.I G. Featuring Puff Daddy & Mase,1,1
+a-party,The Party,7,2
+a-seekers,The Seekers,2,2
+a-storm,The Storm,10,2
+a-sweet,The Sweet,60,2
+a-system,The System,14,2
+a-time,The Time,24,2
+a-tony-rich-project,The Tony Rich Project,44,2
+a-triple,The Triple,1,1
+a-tuesdays,The Tuesdays,8,2
+a-vengaboys,The Vengaboys,12,2
+a-verve,The Verve,13,2
+a-wallflowers,The Wallflowers,76,2
+a-who,The Who,76,2
 a-thelma-houston,Thelma Houston,23,1
 a-thin-lizzy,Thin Lizzy,9,1
 a-think,Think,4,1
@@ -3167,7 +3094,6 @@ a-tierra,Tierra,14,1
 a-tiffany,Tiffany,43,1
 a-tim-weisberg-dan-fogelberg,Tim Weisberg & Dan Fogelberg,2,1
 a-timbuk-3,Timbuk 3,9,1
-a-time,Time,20,1
 a-times-two,Times Two,8,1
 a-timex-social-club,Timex Social Club,13,1
 a-timmy-t,Timmy T,17,2
@@ -3191,13 +3117,13 @@ a-tom-clay,Tom Clay,7,1
 a-tom-cochrane,Tom Cochrane,22,1
 a-tom-johnston,Tom Johnston,2,1
 a-tom-jones,Tom Jones,43,1
-a-tom-jones-with-art-of-noise,Tom Jones with Art Of Noise,1,1
+a-tom-jones-art-of-noise,Tom Jones with Art Of Noise,1,1
 a-tom-petty,Tom Petty,60,1
 a-tom-petty-the-heartbreakers,Tom Petty & The Heartbreakers,89,1
-a-tom-petty-the-heartbreakers-with-stevie-nicks,Tom Petty & The Heartbreakers with Stevie Nicks,1,1
+a-tom-petty-the-heartbreakers-stevie-nicks,Tom Petty & The Heartbreakers with Stevie Nicks,1,1
 a-tom-t-hall,Tom T. Hall,11,1
 a-tom-tom-club,Tom Tom Club,4,1
-a-tommy-dorsey-orchestra-with-frank-sinatra,Tommy Dorsey Orchestra with Frank Sinatra,1,1
+a-tommy-dorsey-orchestra-frank-sinatra,Tommy Dorsey Orchestra with Frank Sinatra,1,1
 a-tommy-edwards,Tommy Edwards,1,1
 a-tommy-facenda,Tommy Facenda,1,1
 a-tommy-fascinda,Tommy Fascinda,1,1
@@ -3219,7 +3145,6 @@ a-tony-camillos-bazuka,Tony Camillo's Bazuka,9,1
 a-tony-carey,Tony Carey,9,1
 a-tony-orlando-dawn,Tony Orlando & Dawn,42,1
 a-tony-rich,Tony Rich,1,1
-a-tony-rich-project,Tony Rich Project,43,1
 a-tony-terry,Tony Terry,10,1
 a-tony-toni-tone,Tony Toni Tone,47,2
 a-tony-tony,Tony Tony,1,1
@@ -3246,11 +3171,10 @@ a-triplets,Triplets,10,1
 a-triumph,Triumph,8,1
 a-troggs,Troggs,4,1
 a-truth-hurts,Truth Hurts,1,1
-a-truth-hurts-featuring-rakim,Truth Hurts Featuring Rakim,5,1
-a-truth-hurts-featuring-rankim,Truth Hurts Featuring Rankim,1,1
+a-truth-hurts-rakim,Truth Hurts Featuring Rakim,5,1
+a-truth-hurts-rankim,Truth Hurts Featuring Rankim,1,1
 a-tthe-pretenders,TThe Pretenders,1,1
 a-tubes,Tubes,15,1
-a-tuesdays,Tuesdays,3,1
 a-tune-weavers,Tune Weavers,2,1
 a-turbans,Turbans,2,1
 a-turtles,Turtles,3,1
@@ -3268,10 +3192,10 @@ a-unv,U.N.V.,3,1
 a-u2,U2,178,1
 a-ub-40,UB 40,1,1
 a-ub40,UB40,59,1
-a-ub40-with-chrissie-hynde,UB40 with Chrissie Hynde,4,1
+a-ub40-chrissie-hynde,UB40 with Chrissie Hynde,4,1
 a-ugly-kid-joe,Ugly Kid Joe,26,1
 a-uncle-cracker,Uncle Cracker,47,1
-a-uncle-cracker-featuring-dobie-gray,Uncle Cracker Featuring Dobie Gray,18,1
+a-uncle-cracker-dobie-gray,Uncle Cracker Featuring Dobie Gray,18,1
 a-uncle-sam,Uncle Sam,13,1
 a-undisputed-truth,Undisputed Truth,15,1
 a-union-gap,Union Gap,1,1
@@ -3300,11 +3224,9 @@ a-vanity-fair,Vanity Fair,1,1
 a-vanity-fare,Vanity Fare,7,1
 a-vapors,Vapors,3,1
 a-vaughn-monroe,Vaughn Monroe,1,1
-a-vengaboys,Vengaboys,11,1
 a-ventures,Ventures,1,1
 a-vera-lynn,Vera Lynn,1,1
 a-vertical-horizon,Vertical Horizon,64,1
-a-verve,Verve,5,1
 a-verve-pipe,Verve Pipe,24,1
 a-vi-3,VI-3,4,1
 a-vic-dana,Vic Dana,2,1
@@ -3313,7 +3235,7 @@ a-vicki-sue-robinson,Vicki Sue Robinson,14,1
 a-vickie-lawrence,Vickie Lawrence,1,1
 a-village-people,Village People,39,1
 a-vitamin-c,Vitamin C,34,1
-a-vitamin-c-featuring-lady-saw,Vitamin C Featuring Lady Saw,11,1
+a-vitamin-c-lady-saw,Vitamin C Featuring Lady Saw,11,1
 a-vixen,Vixen,5,1
 a-voice-of-the-beehive,Voice Of The Beehive,8,1
 a-voices-of-theory,Voices Of Theory,12,1
@@ -3322,7 +3244,6 @@ a-vonda-shepard,Vonda Shepard,13,1
 a-vonray,Vonray,5,1
 a-wa-wa-nee,Wa Wa Nee,3,1
 a-wadsworth-mansion,Wadsworth Mansion,8,1
-a-wallflowers,Wallflowers,74,1
 a-walter-wendy-carlos,Walter 'Wendy' Carlos,1,1
 a-walter-brennan,Walter Brennan,1,1
 a-walter-egan,Walter Egan,13,1
@@ -3350,7 +3271,7 @@ a-wendy-moten,Wendy Moten,6,1
 a-westlife,Westlife,19,1
 a-wet-willie,Wet Willie,20,1
 a-wham,Wham,71,2
-a-wham-featuring-george-michael,Wham featuring George Michael,12,3
+a-wham-george-michael,Wham featuring George Michael,12,3
 a-whclef-jean,Whclef Jean,1,1
 a-wheezer,Wheezer,1,1
 a-when-in-rome,When In Rome,1,1
@@ -3366,7 +3287,6 @@ a-whitney-houston-cece-winans,Whitney Houston & CeCe Winans,7,2
 a-whitney-houston-cecewinans,Whitney Houston & CeCeWinans,1,1
 a-whitney-houston-enrique-iglesias,Whitney Houston & Enrique Iglesias,9,2
 a-whitney-houston-mariah-carey,Whitney Houston & Mariah Carey,3,1
-a-who,Who,75,1
 a-wild-cherry,Wild Cherry,20,1
 a-wild-orchid,Wild Orchid,18,1
 a-will-one-blood,Will One Blood,1,1
