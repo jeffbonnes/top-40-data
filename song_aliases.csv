@@ -400,7 +400,7 @@ s-almost-like-being-in-love--michael-johnson,Almost Like Being In Love,Michael J
 s-almost-over-you--sheena-easton,Almost Over You,Sheena Easton,6,1984-02-11,1984-03-17,true
 s-almost-paradise--ann-wilson-mike-reno,Almost Paradise,Ann Wilson & Mike Reno,2,1995-10-21,1998-02-14,true
 s-almost-paradise--mike-reno-ann-wilson,Almost Paradise,Mike Reno & Ann Wilson,13,1984-05-19,1984-08-11,true
-s-almost-paradise-love-theme-from-footloose--mike-reno-ann-wilson,Almost Paradise (Love Theme From 'Footloose'),Mike Reno & Ann Wilson,1,1984-12-29,1984-12-29,true
+s-almost-paradise--mike-reno-ann-wilson,Almost Paradise (Love Theme From 'Footloose'),Mike Reno & Ann Wilson,1,1984-12-29,1984-12-29,false
 s-almost-summer--celebration,Almost Summer,Celebration,4,1978-06-03,1978-06-24,true
 s-alone--bee-gees,Alone,Bee Gees,7,1997-05-10,1997-06-21,true
 s-alone--heart,Alone,Heart,17,1987-05-23,1990-07-04,true
@@ -2712,8 +2712,8 @@ s-freak-me--silk,Freak Me,Silk,20,1993-03-06,1994-01-01,true
 s-freak-of-the-week--marvelous-3,Freak Of The Week,Marvelous 3,3,1999-04-17,1999-05-08,true
 s-freakin-it--will-smith,Freakin' It,Will Smith,4,2000-02-12,2000-03-04,true
 s-freaky-girl--shaggy,Freaky Girl,Shaggy,6,2001-06-09,2001-07-14,true
-s-freddies-dead--curtis-mayfield,Freddie's Dead,Curtis Mayfield,2,1972-11-11,1972-11-18,true
-s-freddies-dead-theme-from-superfly--curtis-mayfield,Freddie's Dead (Theme From 'Superfly'),Curtis Mayfield,9,1972-09-23,1972-12-23,true
+s-freddies-dead--curtis-mayfield,Freddie's Dead (Theme From 'Superfly'),Curtis Mayfield,9,1972-09-23,1972-12-23,false
+s-freddies-dead--curtis-mayfield,Freddie's Dead,Curtis Mayfield,2,1972-11-11,1972-11-18,false
 s-free--chicago,Free,Chicago,6,1971-03-06,1971-04-10,true
 s-free--deniece-williams,Free,Deniece Williams,7,1977-03-05,1977-04-16,true
 s-free--mya,Free,Mya,13,2001-02-10,2001-12-22,true
@@ -2984,14 +2984,14 @@ s-gloria--enchantment,Gloria,Enchantment,5,1977-03-05,1977-04-02,true
 s-gloria--laura-branigan,Gloria,Laura Branigan,22,1982-09-04,1987-05-02,true
 s-glory-bound--grass-roots,Glory Bound,Grass Roots,3,1972-03-18,1972-04-01,true
 s-glory-days--bruce-springsteen,Glory Days,Bruce Springsteen,15,1985-06-08,1999-12-04,true
-s-glory-of-love--peter-cetera,Glory Of Love,Peter Cetera,5,1991-09-21,1999-11-13,true
-s-glory-of-love-love-theme-from-karate-kid-part-2--peter-cetera,Glory Of Love  (Love Theme From 'Karate Kid Part 2'),Peter Cetera,1,1987-04-11,1987-04-11,true
-s-glory-of-love-love-theme-from-the-karate-kid-part-ii--peter-cetera,Glory Of Love (Love Theme From 'The Karate Kid Part II'),Peter Cetera,1,1990-03-19,1990-03-19,true
-s-glory-of-love-theme-from-karate-kid-ii--peter-cetera,Glory Of Love (Theme From 'Karate Kid II'),Peter Cetera,1,1990-07-04,1990-07-04,true
-s-glory-of-love-theme-from-karate-kid-part-2--peter-cetera,Glory Of Love (Theme From 'Karate Kid Part 2'),Peter Cetera,1,1986-06-28,1986-06-28,true
-s-glory-of-love-theme-from-karate-kid-part-ii--peter-cetera,Glory Of Love (Theme From 'Karate Kid Part II'),Peter Cetera,2,1986-06-21,1986-07-05,true
-s-glory-of-love-theme-from-the-karate-kid-part-2--peter-cetera,Glory Of Love (Theme From 'The Karate Kid Part 2'),Peter Cetera,1,1987-01-03,1987-01-03,true
-s-glory-of-love-theme-from-the-karate-kid-part-ii--peter-cetera,Glory Of Love (Theme From 'The Karate Kid Part II'),Peter Cetera,11,1986-07-12,1986-09-20,true
+s-glory-of-love--peter-cetera,Glory Of Love (Theme From 'The Karate Kid Part II'),Peter Cetera,11,1986-07-12,1986-09-20,false
+s-glory-of-love--peter-cetera,Glory Of Love,Peter Cetera,5,1991-09-21,1999-11-13,false
+s-glory-of-love--peter-cetera,Glory Of Love (Theme From 'Karate Kid Part II'),Peter Cetera,2,1986-06-21,1986-07-05,false
+s-glory-of-love--peter-cetera,Glory Of Love  (Love Theme From 'Karate Kid Part 2'),Peter Cetera,1,1987-04-11,1987-04-11,false
+s-glory-of-love--peter-cetera,Glory Of Love (Love Theme From 'The Karate Kid Part II'),Peter Cetera,1,1990-03-19,1990-03-19,false
+s-glory-of-love--peter-cetera,Glory Of Love (Theme From 'Karate Kid II'),Peter Cetera,1,1990-07-04,1990-07-04,false
+s-glory-of-love--peter-cetera,Glory Of Love (Theme From 'Karate Kid Part 2'),Peter Cetera,1,1986-06-28,1986-06-28,false
+s-glory-of-love--peter-cetera,Glory Of Love (Theme From 'The Karate Kid Part 2'),Peter Cetera,1,1987-01-03,1987-01-03,false
 s-glycerine--bush,Glycerine,Bush,10,1996-02-10,1996-04-13,true
 s-go-all-the-way--raspberries,Go All The Way,Raspberries,11,1972-08-19,1972-12-30,true
 s-go-away-little-girl--donny-osmond,Go Away Little Girl,Donny Osmond,18,1971-08-21,1980-07-05,true
@@ -3033,8 +3033,8 @@ s-gone--n-sync,Gone,N Sync,21,2001-09-08,2002-12-21,true
 s-gone-at-last--paul-simon-phoebe-snow,Gone At Last,Paul Simon & Phoebe Snow,5,1975-09-06,1975-10-11,true
 s-gone-too-far--england-dan-john-ford-coley,Gone Too Far,England Dan & John Ford Coley,6,1977-11-05,1977-12-10,true
 s-gonna-fly-now--bill-conti,Gonna Fly Now,Bill Conti,5,1977-05-07,1980-02-23,true
+s-gonna-fly-now--bill-conti,Gonna Fly Now (Theme From 'Rocky'),Bill Conti,5,1977-05-21,1977-12-31,false
 s-gonna-fly-now--maynard-ferguson,Gonna Fly Now,Maynard Ferguson,2,1977-06-04,1977-06-18,true
-s-gonna-fly-now-theme-from-rocky--bill-conti,Gonna Fly Now (Theme From 'Rocky'),Bill Conti,5,1977-05-21,1977-12-31,true
 s-gonna-make-you-sweat--c-c-music-factory,Gonna Make You Sweat,C & C Music Factory,9,1990-12-08,1991-12-28,true
 s-gonna-make-you-sweat--c-c-music-factory,Gonna Make You Sweat,C&C Music Factory,1,1991-03-23,1991-03-23,false
 s-gonna-make-you-sweat--c-c-music-factory-featuring-freedom-williams,Gonna Make You Sweat,C & C Music Factory featuring Freedom Williams,1,1991-03-09,1991-03-09,true
@@ -4115,7 +4115,7 @@ s-i-wanna-love-you--jade,I Wanna Love You,Jade,14,1992-08-01,1992-12-19,true
 s-i-wanna-love-you-forever--jessica-simpson,I Wanna Love You Forever,Jessica Simpson,23,1999-10-09,2003-12-13,true
 s-i-wanna-make-love-to-you--rhythm-syndicate,I Wanna Make Love To You,Rhythm Syndicate,4,1992-09-26,1992-10-17,true
 s-i-wanna-sex-you-up--color-me-badd,I Wanna Sex You Up,Color Me Badd,15,1991-05-04,1991-12-28,true
-s-i-wanna-sex-you-up-from-new-jack-city--color-me-badd,I Wanna Sex You Up (From 'New Jack City'),Color Me Badd,1,1991-05-11,1991-05-11,true
+s-i-wanna-sex-you-up--color-me-badd,I Wanna Sex You Up (From 'New Jack City'),Color Me Badd,1,1991-05-11,1991-05-11,false
 s-i-want-a-new-drug--huey-lewis-the-news,I Want A New Drug,Huey Lewis & The News,14,1984-01-28,1984-12-29,true
 s-i-want-her--keith-sweat,I Want Her,Keith Sweat,13,1988-02-06,1988-04-30,true
 s-i-want-it-that-way--backstreet-boys,I Want It That Way,Backstreet Boys,22,1999-04-24,1999-12-25,true
@@ -4602,9 +4602,9 @@ s-into-the-night--benny-mardones,Into The Night,Benny Mardones,14,1980-07-12,199
 s-into-you--fabolous-featuring-tamia,Into You,Fabolous Featuring Tamia,20,2003-08-02,2003-12-20,true
 s-intuition--jewel,Intuition,Jewel,19,2003-05-03,2003-12-27,true
 s-intuition--jewel,Intution,Jewel,1,2003-08-23,2003-08-23,false
-s-invincible-theme-from-legend-of-billie-jean--pat-benatar,Invincible (Theme From 'Legend Of Billie Jean'),Pat Benatar,1,1985-09-21,1985-09-21,true
-s-invincible-theme-from-the-legend-of-billie-jean--pat-benatar,Invincible (Theme From 'The Legend Of Billie Jean'),Pat Benatar,8,1985-07-27,1985-10-05,true
+s-invincible-theme-from-the-legend-of-billie-jean--pat-benatar,Invincible (Theme From 'The Legend Of Billie Jean'),Pat Benatar,8,1985-07-27,1985-10-05,false
 s-invincible-theme-from-the-legend-of-billie-jean--pat-benatar,Invincible (Theme From 'The Legend of Billie Jean'),Pat Benatar,2,1985-08-03,1985-09-07,false
+s-invincible-theme-from-the-legend-of-billie-jean--pat-benatar,Invincible (Theme From 'Legend Of Billie Jean'),Pat Benatar,1,1985-09-21,1985-09-21,false
 s-invisible--alison-moyet,Invisible,Alison Moyet,6,1985-05-04,1985-06-08,true
 s-invisible--clay-aiken,Invisible,Clay Aiken,6,2003-11-15,2004-01-03,true
 s-invisible--clay-aken,Invisible,Clay Aken,1,2003-11-08,2003-11-08,true
@@ -5764,8 +5764,6 @@ s-mamas-pearl--jackson-five,Mama's Pearl,Jackson Five,9,1971-02-06,1971-04-03,tr
 s-mambo-no-5--lou-bega,Mambo No. 5,Lou Bega,21,1999-09-04,2000-12-23,true
 s-mamma-mia--abba,Mamma Mia,Abba,3,1976-06-19,1976-07-10,true
 s-man-i-feel-like-a-woman--shania-twain,Man! I Feel Like A Woman,Shania Twain,15,1999-09-18,2000-10-07,true
-s-man-in-motion--john-parr,Man In Motion,John Parr,1,1992-01-25,1992-01-25,true
-s-man-in-motion-theme-from-st-elmos-fire--john-parr,Man In Motion (Theme From 'St. Elmo's Fire'),John Parr,2,1985-08-17,1986-01-04,true
 s-man-in-the-mirror--michael-jackson,Man In The Mirror,Michael Jackson,16,1988-02-13,2003-10-25,true
 s-man-on-the-corner--genesis,Man On The Corner,Genesis,2,1982-05-08,1982-05-15,true
 s-man-on-the-moon--rem,Man On The Moon,R.E.M.,13,1993-02-06,1993-12-25,true
@@ -6975,9 +6973,9 @@ s-pride-in-the-name-of-love--u2,Pride (In The Name Of Love),U2,3,1984-12-15,1988
 s-pride-in-the-name-of-love--u2,(Pride) In The Name Of Love,U2,2,1984-12-01,1984-12-08,false
 s-prime-time--alan-parsons-project,Prime Time,Alan Parsons Project,3,1984-06-23,1984-07-07,true
 s-prisoner--barbra-streisand,Prisoner,Barbra Streisand,4,1978-09-02,1978-09-30,true
+s-prisoner--barbra-streisand,Prisoner (Theme From 'The Eyes of Laura Mars'),Barbra Streisand,1,1978-08-26,1978-08-26,false
 s-prisoner-of-love--perry-como,Prisoner Of Love,Perry Como,1,1971-06-19,1971-06-19,true
 s-prisoner-of-your-love--player,Prisoner Of Your Love,Player,3,1978-10-21,1978-11-04,true
-s-prisoner-theme-from-the-eyes-of-laura-mars--barbra-streisand,Prisoner (Theme From 'The Eyes of Laura Mars'),Barbra Streisand,1,1978-08-26,1978-08-26,true
 s-private-dancer--tina-turner,Private Dancer,Tina Turner,13,1985-01-26,1986-01-04,true
 s-private-emotion--ricky-martin-featuring-meja,Private Emotion,Ricky Martin Featuring Meja,7,2000-02-26,2000-04-08,true
 s-private-eyes--daryl-hall-john-oates,Private Eyes,Daryl Hall & John Oates,17,1981-09-12,1984-06-02,true
@@ -7568,15 +7566,15 @@ s-sensitivity--ralph-tresvant,Sensitivity,Ralph Tresvant,13,1990-12-01,1991-12-2
 s-sentimental-journey--les-brown-orchestra-with-doris-day,Sentimental Journey,Les Brown Orchestra with Doris Day,1,1976-07-03,1976-07-03,true
 s-sentimental-lady--bob-welch,Sentimental Lady,Bob Welch,10,1977-11-19,1978-12-23,true
 s-sentimental-street--night-ranger,Sentimental Street,Night Ranger,12,1985-06-08,1986-01-04,true
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins & Marilyn Martin,6,1985-10-12,1985-12-14,false
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Nights'),Phil Collins & Marilyn Martin,3,1985-11-30,1985-12-28,false
 s-separate-lives--phil-collins-marilyn-martin,Separate Lives,Phil Collins & Marilyn Martin,2,1990-03-19,1994-05-14,true
-s-separate-lives--phil-collins-with-marilyn-martin,Separate Lives,Phil Collins with Marilyn Martin,1,1986-01-11,1986-01-11,true
-s-separate-lives-love-theme-from-white-knights--phil-collins-mariln-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins & Mariln Martin,1,1985-11-02,1985-11-02,true
-s-separate-lives-love-theme-from-white-knights--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins & Marilyn Martin,6,1985-10-12,1985-12-14,true
-s-separate-lives-love-theme-from-white-knights--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins - Marilyn Martin,1,1985-12-07,1985-12-07,false
-s-separate-lives-love-theme-from-white-knights--phil-collins-with-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins with Marilyn Martin,2,1986-01-18,1986-01-25,true
-s-separate-lives-love-theme-from-white-knights--phill-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phill Collins & Marilyn Martin,1,1985-11-23,1985-11-23,true
-s-separate-lives-love-theme-from-white-nights--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Nights'),Phil Collins & Marilyn Martin,3,1985-11-30,1985-12-28,true
-s-separate-lives-theme-from-white-knights--phil-collins,Separate Lives (Theme From 'White Knights'),Phil Collins,1,1986-01-04,1986-01-04,true
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins with Marilyn Martin,2,1986-01-18,1986-01-25,false
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives,Phil Collins with Marilyn Martin,1,1986-01-11,1986-01-11,false
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins - Marilyn Martin,1,1985-12-07,1985-12-07,false
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phil Collins & Mariln Martin,1,1985-11-02,1985-11-02,false
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives (Love Theme From 'White Knights'),Phill Collins & Marilyn Martin,1,1985-11-23,1985-11-23,false
+s-separate-lives--phil-collins-marilyn-martin,Separate Lives (Theme From 'White Knights'),Phil Collins,1,1986-01-04,1986-01-04,false
 s-separate-ways--elvis-presley,Separate Ways,Elvis Presley,5,1973-01-06,1973-02-10,true
 s-separate-ways--journey,Separate Ways,Journey,4,1983-02-26,1989-11-20,true
 s-separate-ways-worlds-apart--journey,Separate Ways (Worlds Apart),Journey,14,1983-02-05,1983-12-31,true
@@ -8115,8 +8113,10 @@ s-spring-rain--silvetti,Spring Rain,Silvetti,3,1977-03-19,1977-04-16,true
 s-springtime-mama--henry-gross,Springtime Mama,Henry Gross,2,1976-08-21,1976-08-28,true
 s-squeeze-box--who,Squeeze Box,Who,10,1976-01-10,1976-12-25,true
 s-st-elmos-fire--david-foster,St. Elmo's Fire,David Foster,1,1997-10-25,1997-10-25,true
-s-st-elmos-fire--john-parr,St. Elmo's Fire,John Parr,1,1987-04-04,1987-04-04,true
 s-st-elmos-fire-man-in-motion--john-parr,St. Elmo's Fire (Man In Motion),John Parr,14,1985-07-20,1988-07-09,true
+s-st-elmos-fire-man-in-motion--john-parr,Man In Motion (Theme From 'St. Elmo's Fire'),John Parr,2,1985-08-17,1986-01-04,false
+s-st-elmos-fire-man-in-motion--john-parr,Man In Motion,John Parr,1,1992-01-25,1992-01-25,false
+s-st-elmos-fire-man-in-motion--john-parr,St. Elmo's Fire,John Parr,1,1987-04-04,1987-04-04,false
 s-st-elmos-fire-man-in-motion--john-parr,St. Elmo's Fire (A Man In Motion),John Parr,1,1990-03-19,1990-03-19,false
 s-stacys-mom--fountains-of-wayne,Stacy's Mom,Fountains Of Wayne,13,2003-10-04,2004-01-03,true
 s-stading-at-the-end-of-the-line--lobo,Stading At The End Of The Line,Lobo,1,1974-05-18,1974-05-18,true
@@ -8545,8 +8545,8 @@ s-take-me-with-u--prince-the-revolution,Take Me With U,Prince & The Revolution,1
 s-take-me-with-u--prince-the-revolution-with-apollonia,Take Me With U,Prince & The Revolution with Apollonia,3,1985-03-16,1985-04-06,true
 s-take-me-with-u--prince-the-revolution-with-apollonia,Take Me With U,Prince & The Revolution With Apollonia,1,1985-03-23,1985-03-23,false
 s-take-me-with-u--prince-the-revolution-with-apollonia,Take Me With You,Prince & The Revolution with Apollonia,1,1985-03-02,1985-03-02,false
+s-take-my-breath-away--berlin,Take My Breath Away (Love Theme From 'Top Gun'),Berlin,15,1986-07-19,1990-03-19,false
 s-take-my-breath-away--berlin,Take My Breath Away,Berlin,2,1989-11-11,1994-05-07,true
-s-take-my-breath-away-love-theme-from-top-gun--berlin,Take My Breath Away (Love Theme From 'Top Gun'),Berlin,15,1986-07-19,1990-03-19,true
 s-take-my-heart--kool-the-gang,Take My Heart,Kool & The Gang,11,1981-11-07,1982-12-25,true
 s-take-my-heart--mr-big,Take My Heart,Mr. Big,1,1992-05-09,1992-05-09,true
 s-take-off--bob-doug-mckenzie,Take Off,Bob & Doug McKenzie,9,1982-02-20,1982-04-17,true
@@ -9840,8 +9840,8 @@ s-we-connect--stacey-q,We Connect,Stacey Q,4,1987-02-21,1987-03-14,true
 s-we-didnt-start-the-fire--billy-joel,We Didn't Start The Fire,Billy Joel,16,1989-10-21,1999-11-27,true
 s-we-dont-have-to-take-our-clothes-off--jermaine-jackson,We Don't Have To Take Our Clothes Off,Jermaine Jackson,1,1986-09-06,1986-09-06,true
 s-we-dont-have-to-take-our-clothes-off--jermaine-stewart,We Don't Have To Take Our Clothes Off,Jermaine Stewart,13,1986-06-28,1987-01-03,true
-s-we-dont-need-another-hero--tina-turner,We Don't Need Another Hero,Tina Turner,2,1985-08-10,1985-09-28,true
-s-we-dont-need-another-hero-theme-from-thunderdome--tina-turner,We Don't Need Another Hero (Theme From 'Thunderdome'),Tina Turner,2,1985-08-17,1986-01-04,true
+s-we-dont-need-another-hero--tina-turner,We Don't Need Another Hero,Tina Turner,2,1985-08-10,1985-09-28,false
+s-we-dont-need-another-hero--tina-turner,We Don't Need Another Hero (Theme From 'Thunderdome'),Tina Turner,2,1985-08-17,1986-01-04,false
 s-we-dont-need-another-hero-thunderdome--tina-turner,We Don't Need Another Hero (Thunderdome),Tina Turner,9,1985-07-20,1985-10-05,true
 s-we-dont-talk-anymore--cliff-richard,We Don't Talk Anymore,Cliff Richard,14,1979-11-17,1984-08-18,true
 s-we-fit-together--o-town,We Fit Together,O-Town,10,2001-10-13,2002-01-05,true
@@ -10183,9 +10183,9 @@ s-whos-holding-donna-now--debarge,Who's Holding Donna Now,DeBarge,12,1985-06-22,
 s-whos-holding-now--debarge,Who's Holding Now,DeBarge,1,1985-09-07,1985-09-07,true
 s-whos-in-the-strawberry-patch-with-sally--dawn,Who's In The Strawberry Patch With Sally,Dawn,4,1973-12-08,1974-01-12,true
 s-whos-in-the-strawberry-patch-with-sally--tony-orlando-dawn,Who's In The Strawberry Patch With Sally,Tony Orlando & Dawn,1,1973-12-01,1973-12-01,true
-s-whos-johnny--el-debarge,Who's Johnny,El DeBarge,1,1986-07-12,1986-07-12,true
-s-whos-johnny-theme-from-short-circuit--el-debarge,Who's Johnny (Theme From 'Short Circuit'),El DeBarge,12,1986-05-17,1987-01-03,true
-s-whos-johnny-theme-from-short-circuit--el-debarge,Who's Johnny (Theme From 'Short Circuit),El DeBarge,1,1986-07-19,1986-07-19,false
+s-whos-johnny--el-debarge,Who's Johnny (Theme From 'Short Circuit'),El DeBarge,12,1986-05-17,1987-01-03,false
+s-whos-johnny--el-debarge,Who's Johnny,El DeBarge,1,1986-07-12,1986-07-12,false
+s-whos-johnny--el-debarge,Who's Johnny (Theme From 'Short Circuit),El DeBarge,1,1986-07-19,1986-07-19,false
 s-whos-making-love--blues-brothers,Who's Making Love,Blues Brothers,2,1981-01-31,1981-02-07,true
 s-whos-sorry-now--connie-francis,Who's Sorry Now,Connie Francis,2,1971-05-01,1975-10-04,true
 s-whos-sorry-now--marie-osmond,Who's Sorry Now,Marie Osmond,1,1975-04-12,1975-04-12,true
