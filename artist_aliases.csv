@@ -12,13 +12,13 @@ a-3-doors-down,3  Doors Down,1,2003-12-13,2003-12-13,false
 a-311,311,8,1997-02-01,1997-03-22,true
 a-38-special,.38 Special,78,1981-04-18,1997-03-29,true
 a-3lw,3LW,21,2001-01-06,2001-12-29,true
-a-3lw-featuring-p-diddy-and-loon,3LW Featuring P. Diddy And Loon,9,2002-09-07,2002-11-02,true
+a-3lw-featuring-p-diddy-loon,3LW Featuring P. Diddy And Loon,9,2002-09-07,2002-11-02,false
 a-3lw-featuring-p-diddy-loon,3LW Featuring P. Diddy & Loon,1,2002-08-31,2002-08-31,true
 a-3rd-party,3rd Party,9,1997-05-31,1997-11-22,true
 a-3t,3T,18,1996-02-03,1996-12-28,true
 a-4-non-blondes,4 Non Blondes,15,1993-05-08,1993-12-25,true
-a-4-p-m,4 P.M.,17,1994-10-29,1995-12-30,true
-a-4-pm,4 PM,7,1995-01-07,1995-02-25,true
+a-4-pm,4 P.M.,17,1994-10-29,1995-12-30,true
+a-4-pm,4 PM,7,1995-01-07,1995-02-25,false
 a-40-if-i-could-turn-back-the-hands-of-time,40 - If I Could Turn Back The Hands Of Time,1,1999-10-02,1999-10-02,true
 a-5-000-volts,"5,000 Volts",5,1975-11-15,1975-12-13,true
 a-50-cent,50 Cent,42,2003-02-22,2003-12-27,true
@@ -30,8 +30,6 @@ a-98-degrees,98  Degrees,1,1998-10-24,1998-10-24,false
 a-98-degrees-stevie-wonder,98 Degrees & Stevie Wonder,2,1998-07-11,1998-07-18,true
 a-a-flock-of-seagulls,A Flock Of Seagulls,24,1982-09-04,1983-07-23,true
 a-a-ha,a-ha,24,1985-08-24,1986-03-01,true
-a-a-l-t-the-lost-civilization,A.L.T. & The Lost Civilization,5,1992-07-25,1992-08-22,true
-a-a-me-lorain,A'me Lorain,11,1990-03-03,1990-05-12,true
 a-a-taste-of-honey,A Taste Of Honey,36,1978-07-22,1982-01-02,true
 a-aaliah,Aaliah,1,1999-01-16,1999-01-16,true
 a-aaliyah,Aaliyah,90,1994-06-11,2003-12-20,true
@@ -69,7 +67,7 @@ a-al-srewart,Al Srewart,1,1980-10-18,1980-10-18,true
 a-al-stewart,Al Stewart,31,1977-01-22,1980-11-01,true
 a-al-wilson,Al Wilson,23,1973-11-24,1979-05-12,true
 a-alabama,Alabama,31,1981-07-25,1984-01-28,true
-a-alan-o-day,Alan O'Day,19,1977-05-07,1980-02-23,true
+a-alan-oday,Alan O'Day,19,1977-05-07,1980-02-23,true
 a-alan-parsons-project,Alan Parsons Project,63,1976-09-11,1984-07-07,true
 a-alana-davis,Alana Davis,15,1997-12-13,1998-08-01,true
 a-alana-dsavis,Alana Dsavis,1,1997-12-06,1997-12-06,true
@@ -78,9 +76,9 @@ a-alannah-myles,Alannah Myles,21,1990-02-03,1992-01-04,true
 a-alanos-morissette,Alanos Morissette,1,1996-03-16,1996-03-16,true
 a-albert-hammond,Albert Hammond,15,1972-11-04,1974-05-04,true
 a-aldo-nova,Aldo Nova,7,1982-05-01,1982-06-12,true
-a-alexander-o-neal,Alexander O'Neal,10,1987-09-05,1991-04-20,true
-a-alexander-o-neal-featuring-cherelle,Alexander O'Neal featuring Cherelle,3,1988-03-26,1988-04-09,true
-a-alexander-o-neal-featuring-cherrelle,Alexander O'Neal featuring Cherrelle,2,1988-03-05,1988-03-12,true
+a-alexander-oneal,Alexander O'Neal,10,1987-09-05,1991-04-20,true
+a-alexander-oneal-featuring-cherelle,Alexander O'Neal featuring Cherelle,3,1988-03-26,1988-04-09,true
+a-alexander-oneal-featuring-cherrelle,Alexander O'Neal featuring Cherrelle,2,1988-03-05,1988-03-12,true
 a-ali-thomson,Ali Thomson,9,1980-07-12,1980-09-06,true
 a-alias,Alias,27,1990-09-22,1994-02-05,true
 a-alice-cooper,Alice Cooper,91,1971-03-20,1989-12-09,true
@@ -106,7 +104,8 @@ a-allman-brothers-band,Allman Brothers Band,18,1972-08-05,1981-09-26,true
 a-allure,Allure,25,1997-09-13,1998-03-07,true
 a-allure-featuring-112,Allure Featuring 112,1,1998-12-26,1998-12-26,true
 a-alma-gluck,Alma Gluck,1,1986-01-18,1986-01-18,true
-a-alt-the-lost-civilization,Alt & The Lost Civilization,1,1992-08-29,1992-08-29,true
+a-alt-the-lost-civilization,A.L.T. & The Lost Civilization,5,1992-07-25,1992-08-22,true
+a-alt-the-lost-civilization,Alt & The Lost Civilization,1,1992-08-29,1992-08-29,false
 a-alton-mcclain-destiny,Alton McClain & Destiny,4,1979-05-19,1979-06-09,true
 a-amanda,Amanda,11,2001-04-07,2001-06-16,true
 a-amanda-marshall,Amanda Marshall,11,1996-09-21,1997-02-22,true
@@ -114,6 +113,7 @@ a-amanda-perez,Amanda Perez,25,2003-02-08,2004-01-03,true
 a-amazing-rhythm-aces,Amazing Rhythm Aces,10,1975-07-26,1975-12-27,true
 a-amber,Amber,41,1996-09-28,2000-12-23,true
 a-ambrosia,Ambrosia,47,1975-07-19,1994-11-19,true
+a-ame-lorain,A'me Lorain,11,1990-03-03,1990-05-12,true
 a-america,America,99,1972-03-04,1988-04-30,true
 a-american-hi-fi,American Hi-Fi,17,2001-04-14,2001-12-29,true
 a-american-hi-fi,American Hi- Fi,3,2001-06-09,2001-08-11,false
@@ -137,7 +137,7 @@ a-andy-taylor,Andy Taylor,7,1986-07-05,1986-08-16,true
 a-andy-williams,Andy Williams,19,1970-08-08,1976-12-24,true
 a-angels,Angels,1,1981-01-17,1981-01-17,true
 a-angie-martinez,Angie Martinez,6,2002-11-16,2003-12-20,true
-a-angie-martinez-featuring-lil-mo-and-sacario,Angie Martinez Featuring Lil' Mo And Sacario,12,2002-08-31,2002-12-21,true
+a-angie-martinez-featuring-lil-mo-sacario,Angie Martinez Featuring Lil' Mo And Sacario,12,2002-08-31,2002-12-21,false
 a-angie-martinez-featuring-lil-mo-sacario,Angie Martinez Featuring Lil' Mo & Sacario,2,2003-01-04,2003-01-11,true
 a-animals,Animals,2,1974-04-06,1981-03-07,true
 a-animotion,Animotion,27,1985-03-02,1989-05-20,true
@@ -160,7 +160,7 @@ a-arcadia,Arcadia,15,1985-11-02,1987-01-03,true
 a-archie-bell-the-drells,Archie Bell & The Drells,1,1981-09-26,1981-09-26,true
 a-archies,Archies,4,1972-07-01,1981-11-14,true
 a-arertha-franklin,Arertha Franklin,1,1986-11-08,1986-11-08,true
-a-aretha-and-elton,Aretha And Elton,1,1989-04-29,1989-04-29,true
+a-aretha-elton,Aretha And Elton,1,1989-04-29,1989-04-29,true
 a-aretha-frankin-the-dixie-flyers,Aretha Frankin & The Dixie Flyers,1,1970-10-10,1970-10-10,true
 a-aretha-franklin,Aretha Franklin,161,1970-07-11,2000-01-02,true
 a-aretha-franklin-elton-john,Aretha Franklin & Elton John,5,1989-04-22,1989-05-27,true
@@ -199,14 +199,9 @@ a-autograph,Autograph,5,1985-02-23,1985-03-23,true
 a-average-white-band,Average White Band,28,1975-01-04,1979-08-18,true
 a-avril-lavigne,Avril Lavigne,55,2002-06-08,2003-12-27,true
 a-az-yet,Az Yet,27,1996-12-21,1998-01-03,true
-a-b-52-s,B-52's,41,1989-09-30,1992-08-22,true
-a-b-52-s,B 52's,1,1999-10-02,1999-10-02,false
-a-b-52s,B-52s,1,1992-06-27,1992-06-27,true
-a-b-b-king,B.B. King,10,1971-04-03,1976-06-19,true
-a-b-c-52-s,B.C.-52's,4,1994-05-28,1994-06-18,true
-a-b-j-thomas,B.J. Thomas,67,1970-07-11,1983-10-15,true
-a-b-t-express,B.T. Express,27,1974-10-12,1975-12-27,true
-a-b-w-stevenson,B.W. Stevenson,11,1973-08-25,1973-11-10,true
+a-b-52s,B-52's,41,1989-09-30,1992-08-22,true
+a-b-52s,B 52's,1,1999-10-02,1999-10-02,false
+a-b-52s,B-52s,1,1992-06-27,1992-06-27,false
 a-b-witched,B*Witched,13,1999-02-20,1999-05-15,true
 a-b2k,B2K,12,2002-04-13,2002-12-21,true
 a-b2k,B2k,1,2002-06-29,2002-06-29,false
@@ -255,7 +250,7 @@ a-bardeaux,Bardeaux,1,1988-05-28,1988-05-28,true
 a-bardeux,Bardeux,2,1988-06-04,1988-06-11,true
 a-barenaked-ladies,Barenaked Ladies,58,1997-04-26,2001-12-22,true
 a-barrett-strong,Barrett Strong,3,1971-05-22,1975-04-05,true
-a-barry-de-vorzon-and-perry-botkin-jr,"Barry De Vorzon and Perry Botkin, Jr",1,1977-01-08,1977-01-08,true
+a-barry-de-vorzon-perry-botkin-jr,"Barry De Vorzon and Perry Botkin, Jr",1,1977-01-08,1977-01-08,true
 a-barry-devorzon-perry-botkin-jr,"Barry DeVorzon & Perry Botkin, Jr",12,1976-10-09,1977-01-15,true
 a-barry-gibb,Barry Gibb,4,1984-09-29,1988-07-04,true
 a-barry-manilow,Barry Manilow,241,1974-12-07,1986-03-01,true
@@ -267,8 +262,10 @@ a-basia,Basia,6,1990-04-21,1990-06-02,true
 a-bay-city-rollers,Bay City Rollers,60,1975-11-08,1979-10-27,true
 a-baz-luhrmann,Baz Luhrmann,7,1999-04-03,1999-05-15,true
 a-bazuka,Bazuka,2,1975-06-14,1975-06-21,true
+a-bb-king,B.B. King,10,1971-04-03,1976-06-19,true
 a-bbmak,BBMak,50,2000-04-29,2002-09-21,true
 a-bbmak,BBmak,6,2000-06-10,2002-09-28,false
+a-bc-52s,B.C.-52's,4,1994-05-28,1994-06-18,true
 a-beach-boys,Beach Boys,69,1970-08-08,1990-11-24,true
 a-beach-boys-chuck-berry-beatles,"Beach Boys, Chuck Berry, Beatles",1,1976-07-24,1976-07-24,true
 a-beastie-boys,Beastie Boys,16,1987-01-31,1998-10-03,true
@@ -281,10 +278,10 @@ a-beenie-man-featuring-janet,Beenie Man  Featuring Janet,1,2002-09-07,2002-09-07
 a-before-the-night-is-over,Before The Night Is Over,1,1990-04-14,1990-04-14,true
 a-beginning-of-the-end,Beginning Of The End,10,1971-06-05,1971-08-07,true
 a-belinda-carlisle,Belinda Carlisle,66,1986-06-21,1990-03-10,true
-a-bell-and-james,Bell and James,1,1979-03-24,1979-03-24,true
 a-bell-biv-devoe,Bell Biv DeVoe,22,1990-04-28,1990-12-29,true
 a-bell-biv-devoe,Bell Biv Devoe,12,1990-05-26,1993-01-02,false
 a-bell-james,Bell & James,7,1979-03-10,1979-04-28,true
+a-bell-james,Bell and James,1,1979-03-24,1979-03-24,false
 a-bellamy-brothers,Bellamy Brothers,16,1976-03-06,1979-11-17,true
 a-belle-stars,Belle Stars,9,1989-04-01,1989-05-27,true
 a-bells,Bells,11,1971-03-27,1971-06-05,true
@@ -334,7 +331,7 @@ a-billie-ray-martin,Billie Ray Martin,14,1996-05-11,1996-12-28,true
 a-billoie-myers,Billoie Myers,1,1998-07-11,1998-07-11,true
 a-billy-crash-craddock,Billy 'Crash' Craddock,10,1974-07-27,1975-01-04,true
 a-billy-falcon,Billy Falcon,6,1991-09-21,1991-10-26,true
-a-billy-haley-and-the-comets,Billy Haley And The Comets,1,2000-01-02,2000-01-02,true
+a-billy-haley-the-comets,Billy Haley And The Comets,1,2000-01-02,2000-01-02,true
 a-billy-idol,Billy Idol,83,1982-08-07,1990-12-29,true
 a-billy-joel,Billy Joel,311,1974-04-13,1999-11-27,true
 a-billy-lawrence,Billy Lawrence,1,1994-08-06,1994-08-06,true
@@ -357,6 +354,7 @@ a-bing-crosby-the-andrews-sisters,Bing Crosby & The Andrews Sisters,1,1971-12-25
 a-bingoboys,Bingoboys,5,1991-03-16,1991-04-13,true
 a-biz-markie,Biz Markie,6,1990-02-10,1990-03-24,true
 a-bizarre-inc,Bizarre Inc.,2,1993-03-13,1993-03-20,true
+a-bj-thomas,B.J. Thomas,67,1970-07-11,1983-10-15,true
 a-black-box,Black Box,21,1990-09-08,1991-12-21,true
 a-black-country,Black Country,1,1985-08-17,1985-08-17,true
 a-black-crowes,Black Crowes,23,1991-04-20,1992-09-26,true
@@ -438,7 +436,7 @@ a-bone-thugs-n-harmony,Bone Thugs-N-Harmony,12,1996-06-22,1996-09-14,true
 a-bone-thungs-n-harmony,Bone Thungs-N-Harmony,1,1996-12-28,1996-12-28,true
 a-bones-thugs-n-harmony,Bones Thugs-N-Harmony,1,1996-06-29,1996-06-29,true
 a-boney-m,Boney M,6,1978-07-22,1978-08-26,true
-a-bonnie-and-delaney,Bonnie and Delaney,1,1971-11-20,1971-11-20,true
+a-bonnie-delaney,Bonnie and Delaney,1,1971-11-20,1971-11-20,true
 a-bonnie-pointer,Bonnie Pointer,18,1979-07-28,1980-02-23,true
 a-bonnie-raitt,Bonnie Raitt,55,1991-08-17,1997-08-30,true
 a-bonnie-tyler,Bonnie Tyler,45,1978-04-22,1994-01-29,true
@@ -456,7 +454,7 @@ a-boy-krazy,Boy Krazy,23,1993-02-06,1994-01-01,true
 a-boy-meets-girl,Boy Meets Girl,4,1985-05-25,1992-08-29,true
 a-boys,Boys,7,1989-01-21,1989-03-04,true
 a-boys-club,Boys Club,3,1989-01-21,1989-02-04,true
-a-boys-don-t-cry,Boys Don't Cry,10,1986-05-17,1986-08-02,true
+a-boys-dont-cry,Boys Don't Cry,10,1986-05-17,1986-08-02,true
 a-boyz-ii-men,Boyz II Men,199,1991-08-03,2003-04-19,true
 a-boyz-ii-men,Boyz Ii Men,1,1998-12-19,1998-12-19,false
 a-boyzone,Boyzone,6,1999-07-17,1999-08-21,true
@@ -469,9 +467,9 @@ a-brand-new-heavies,Brand New Heavies,7,1994-04-02,1994-05-14,true
 a-brandi,Brandi,8,1998-10-31,1999-01-09,true
 a-brandi-monica,Brandi & Monica,2,1998-07-11,1998-09-12,true
 a-brandy,Brandy,90,1995-02-04,2004-01-03,true
-a-brandy-and-monica,Brandy And Monica,1,1998-08-15,1998-08-15,true
 a-brandy-monica,Brandy & Monica,20,1998-06-06,1998-11-07,true
 a-brandy-monica,Brandy  & Monica,1,1999-01-02,1999-01-02,false
+a-brandy-monica,Brandy And Monica,1,1998-08-15,1998-08-15,false
 a-brass-connection,Brass Connection,3,1976-06-05,1976-06-19,true
 a-brass-construction,Brass Construction,5,1976-05-08,1976-06-26,true
 a-brat-pack,Brat Pack,4,1990-03-10,1990-03-31,true
@@ -515,8 +513,8 @@ a-brownsville-station,Brownsville Station,14,1973-12-08,1974-12-28,true
 a-bruce-channel,Bruce Channel,1,1980-10-11,1980-10-11,true
 a-bruce-cockburn,Bruce Cockburn,7,1980-05-03,1980-06-28,true
 a-bruce-hornsby,Bruce Hornsby,8,1993-01-23,1995-09-16,true
-a-bruce-hornsby-and-the-range,Bruce Hornsby and the Range,1,1990-07-07,1990-07-07,true
 a-bruce-hornsby-the-range,Bruce Hornsby & The Range,55,1986-10-18,1990-09-01,true
+a-bruce-hornsby-the-range,Bruce Hornsby and the Range,1,1990-07-07,1990-07-07,false
 a-bruce-spingsteen,Bruce Spingsteen,1,1984-07-07,1984-07-07,true
 a-bruce-sprignsteen,Bruce Sprignsteen,1,1987-11-07,1987-11-07,true
 a-bruce-springsteen,Bruce Springsteen,189,1975-10-11,2000-01-02,true
@@ -525,10 +523,11 @@ a-bruce-springsteen-the-e-street-band,Bruce Springsteen & The E Street Band,4,19
 a-bruce-willis,Bruce Willis,11,1987-01-31,1988-01-02,true
 a-bruck-cockburn,Bruck Cockburn,2,1980-06-14,1980-06-21,true
 a-bryan-adams,Bryan Adams,274,1983-04-16,2003-04-12,true
-a-bryan-adams-rod-stewart-sting,"Bryan Adams, Rod Stewart, Sting",15,1993-11-27,1994-07-09,true
-a-bryan-adams-rod-stewart-sting,"Bryan Adams, Rod Stewart & Sting",4,1994-02-26,1996-04-06,false
+a-bryan-adams-rod-stewart-sting,"Bryan Adams, Rod Stewart, Sting",15,1993-11-27,1994-07-09,false
+a-bryan-adams-rod-stewart-sting,"Bryan Adams, Rod Stewart & Sting",4,1994-02-26,1996-04-06,true
 a-bryan-adams-tina-turner,Bryan Adams & Tina Turner,8,1985-12-07,1986-02-01,true
 a-bryan-ferry,Bryan Ferry,3,1988-04-16,1988-04-30,true
+a-bt-express,B.T. Express,27,1974-10-12,1975-12-27,true
 a-bubba-sparxxx,Bubba Sparxxx,14,2001-11-17,2003-12-13,true
 a-buchanan-goodman,Buchanan & Goodman,3,1971-12-25,1976-12-24,true
 a-bucker-garcia,Bucker & Garcia,1,1982-02-27,1982-02-27,true
@@ -552,6 +551,7 @@ a-busta-rhymes-featuring-p-diddy-pharrell,Busta Rhymes Featuring P. Diddy & Phar
 a-busta-rhymes-mariah-carey-featuring-the-flipmode-squad,Busta Rhymes & Mariah Carey Featuring The Flipmode Squad,1,2003-12-27,2003-12-27,true
 a-butterfly,Butterfly,1,2001-06-09,2001-06-09,true
 a-buzz-clifford,Buzz Clifford,2,1973-07-07,1975-04-05,true
+a-bw-stevenson,B.W. Stevenson,11,1973-08-25,1973-11-10,true
 a-byrds,Byrds,5,1976-02-21,1981-05-23,true
 a-byron-macgregor,Byron MacGregor,7,1974-01-19,1974-03-09,true
 a-byron-mcgregor,Byron McGregor,2,1974-01-12,1974-02-09,true
@@ -559,18 +559,14 @@ a-c-c-music-factory,C & C Music Factory,36,1990-12-08,1991-12-28,true
 a-c-c-music-factory,C&C Music Factory,1,1991-03-23,1991-03-23,false
 a-c-c-music-factory-featuring-freedom-williams,C & C Music Factory featuring Freedom Williams,3,1991-01-26,1991-03-09,true
 a-c-company-featuring-terry-nelson,C Company featuring Terry Nelson,3,1971-05-01,1971-05-15,true
-a-c-j-co,C.J. & Co,1,1977-07-09,1977-07-09,true
-a-c-j-company,C.J. & Company,1,1977-07-16,1977-07-16,true
 a-c-note,C Note,6,1999-04-24,1999-06-05,true
-a-c-w-mccall,C.W. McCall,11,1975-03-22,1979-10-27,true
-a-c-w-mccoy,C.W. McCoy,1,1976-01-17,1976-01-17,true
 a-cadets,Cadets,2,1973-07-07,1975-04-05,true
 a-callaway,Callaway,1,1990-03-10,1990-03-10,true
 a-calloway,Calloway,14,1990-03-17,1990-12-29,true
-a-cam-ron,Cam'ron,26,2002-07-06,2003-12-20,true
-a-cam-ron-featuring-julez-santana-frekey-toya,"Cam'ron Featuring Julez Santana, Frekey & Toya",1,2002-11-09,2002-11-09,true
-a-cam-ron-featuring-julez-santana-frekey-zekey-toya,"Cam'ron Featuring Julez Santana, Frekey Zekey & Toya",2,2002-10-26,2002-11-02,true
 a-cameo,Cameo,22,1986-10-04,1987-03-28,true
+a-camron,Cam'ron,26,2002-07-06,2003-12-20,true
+a-camron-featuring-julez-santana-frekey-toya,"Cam'ron Featuring Julez Santana, Frekey & Toya",1,2002-11-09,2002-11-09,true
+a-camron-featuring-julez-santana-frekey-zekey-toya,"Cam'ron Featuring Julez Santana, Frekey Zekey & Toya",2,2002-10-26,2002-11-02,true
 a-candi-staton,Candi Staton,20,1970-10-03,1976-12-25,true
 a-candlebox,Candlebox,19,1994-07-23,1994-12-31,true
 a-candyman,Candyman,7,1990-10-06,1990-11-17,true
@@ -579,7 +575,7 @@ a-captain-hollywood-project,Captain Hollywood Project,14,1993-05-22,1993-12-25,t
 a-captain-tennille,Captain & Tennille,119,1975-05-24,1987-07-05,true
 a-caravelles,Caravelles,1,1970-08-15,1970-08-15,true
 a-cardigans,Cardigans,27,1996-12-07,1998-01-03,true
-a-carl-anderson-and-gloria-loring,Carl Anderson And Gloria Loring,1,1998-06-06,1998-06-06,true
+a-carl-anderson-gloria-loring,Carl Anderson And Gloria Loring,1,1998-06-06,1998-06-06,true
 a-carl-carlton,Carl Carlton,16,1974-10-12,1981-11-07,true
 a-carl-douglas,Carl Douglas,13,1974-11-09,1981-10-03,true
 a-carl-perkins,Carl Perkins,1,1983-02-19,1983-02-19,true
@@ -601,8 +597,8 @@ a-castaways,Castaways,2,1973-07-07,1975-04-05,true
 a-cat-stevens,Cat Stevens,81,1971-03-06,1986-03-15,true
 a-cate-brothers,Cate Brothers,8,1976-04-17,1976-06-05,true
 a-cathy-dennis,Cathy Dennis,53,1990-12-01,1993-02-20,true
-a-cause-and-effect,Cause And Effect,1,1994-07-16,1994-07-16,true
 a-cause-effect,Cause & Effect,13,1992-03-28,1994-08-20,true
+a-cause-effect,Cause And Effect,1,1994-07-16,1994-07-16,false
 a-ce-ce-peniston,Ce Ce Peniston,26,1991-11-16,1994-12-24,true
 a-cece-peinston,Cece Peinston,1,1992-02-01,1992-02-01,true
 a-cece-peniston,CeCe Peniston,13,1991-11-23,1995-02-18,true
@@ -612,10 +608,10 @@ a-celebration,Celebration,4,1978-06-03,1978-06-24,true
 a-celine,Celine,1,1998-06-06,1998-06-06,true
 a-celine-dion,Celine Dion,293,1991-01-05,2003-11-01,true
 a-celine-dion,Celine DIon,1,2003-01-18,2003-01-18,false
-a-celine-dion-and-r-kelly,Celine Dion And R. Kelly,1,2002-04-20,2002-04-20,true
 a-celine-dion-clive-griffin,Celine Dion & Clive Griffin,7,1993-08-21,1993-10-02,true
 a-celine-dion-peabo-bryson,Celine Dion & Peabo Bryson,12,1992-03-07,1992-12-19,true
 a-celine-dion-r-kelly,Celine Dion & R Kelly,1,2002-08-17,2002-08-17,true
+a-celine-dion-r-kelly,Celine Dion And R. Kelly,1,2002-04-20,2002-04-20,false
 a-celone-dion,Celone Dion,1,1997-02-15,1997-02-15,true
 a-cerrone,Cerrone,3,1977-03-26,1977-04-09,true
 a-chad-kroeger-featuring-josey-scott,Chad Kroeger Featuring Josey Scott,22,2002-06-01,2003-10-11,true
@@ -644,14 +640,14 @@ a-cheap-trick,Cheap Trick,51,1979-05-26,2002-06-22,true
 a-cheech-chong,Cheech & Chong,11,1972-08-05,1974-01-26,true
 a-cheech-chong-featuring-alice-bowie,Cheech & Chong Featuring Alice Bowie,7,1974-08-31,1974-10-19,true
 a-cher,Cher,179,1971-10-02,2002-03-02,true
-a-cher-and-peter-cetera,Cher and Peter Cetera,2,1990-09-15,1991-08-03,true
 a-cher-beavis-butthead,Cher & Beavis & Butthead,1,1993-12-18,1993-12-18,true
 a-cher-peter-cetera,Cher & Peter Cetera,8,1989-03-25,1989-06-03,true
+a-cher-peter-cetera,Cher and Peter Cetera,2,1990-09-15,1991-08-03,false
 a-cher-with-beavis-butt-head,Cher with Beavis & Butt-Head,1,1994-01-08,1994-01-08,true
-a-cherchez-la-femme-se-si-bon-dr-buzzard-s,Cherchez La Femme - Se Si Bon - Dr. Buzzard's,1,1977-01-08,1977-01-08,true
-a-cherelle-with-alexander-o-neal,Cherelle with Alexander O'Neal,1,1986-04-19,1986-04-19,true
+a-cherchez-la-femme-se-si-bon-dr-buzzards,Cherchez La Femme - Se Si Bon - Dr. Buzzard's,1,1977-01-08,1977-01-08,true
+a-cherelle-with-alexander-oneal,Cherelle with Alexander O'Neal,1,1986-04-19,1986-04-19,true
 a-cheri,Cheri,2,1982-06-05,1982-06-12,true
-a-cherrelle-with-alexander-o-neal,Cherrelle with Alexander O'Neal,5,1986-03-29,1986-05-03,true
+a-cherrelle-with-alexander-oneal,Cherrelle with Alexander O'Neal,5,1986-03-29,1986-05-03,true
 a-cherry-poppin-daddies,Cherry Poppin' Daddies,9,1998-05-16,1998-07-11,true
 a-chery-lynn,Chery Lynn,1,1979-01-13,1979-01-13,true
 a-cheryl-ladd,Cheryl Ladd,4,1978-08-26,1979-04-28,true
@@ -713,6 +709,8 @@ a-citizen-king,Citizen  King,1,1999-08-28,1999-08-28,false
 a-city-boy,City Boy,6,1978-09-09,1978-10-14,true
 a-city-high,City High,30,2001-06-02,2002-03-02,true
 a-city-high-featuring-eve,City High Featuring Eve,9,2002-02-16,2002-12-28,true
+a-cj-co,C.J. & Co,1,1977-07-09,1977-07-09,true
+a-cj-company,C.J. & Company,1,1977-07-16,1977-07-16,true
 a-clarence-carter,Clarence Carter,14,1970-08-01,1974-10-05,true
 a-clarence-carter-jackson-browne,Clarence Carter & Jackson Browne,2,1986-01-11,1986-01-25,true
 a-clarence-clemons-jackson-browne,Clarence Clemons & Jackson Browne,11,1985-11-23,1988-01-16,true
@@ -799,19 +797,15 @@ a-cure,Cure,31,1988-01-09,1992-12-26,true
 a-curtis-mayfield,Curtis Mayfield,25,1971-01-16,1974-08-03,true
 a-curtis-stigers,Curtis Stigers,12,1991-10-05,1991-12-21,true
 a-cutting-crew,Cutting Crew,27,1987-03-21,1990-09-02,true
+a-cw-mccall,C.W. McCall,11,1975-03-22,1979-10-27,true
+a-cw-mccoy,C.W. McCoy,1,1976-01-17,1976-01-17,true
 a-cymarron,Cymarron,7,1971-07-17,1971-08-28,true
 a-cyndi-grecco,Cyndi Grecco,2,1976-06-26,1976-07-10,true
 a-cyndi-greco,Cyndi Greco,2,1976-06-12,1976-06-19,true
 a-cyndi-lauper,Cyndi Lauper,125,1984-01-28,2002-11-30,true
 a-cypress-hill,Cypress Hill,5,1993-08-21,1993-09-18,true
-a-d-j-jazzy-jeff-and-fresh-prince,D.J. Jazzy Jeff and Fresh Prince,2,1991-07-13,1991-08-24,true
-a-d-j-jazzy-jeff-fresh-prince,D.J. Jazzy Jeff & Fresh Prince,11,1988-07-30,1991-12-21,true
-a-d-j-jazzy-jeff-fresh-princess,D.J. Jazzy Jeff & Fresh Princess,1,1991-08-03,1991-08-03,true
-a-d-j-jazzy-jeff-the-fresh-prince,D.J. Jazzy Jeff & The Fresh Prince,7,1988-06-18,1988-08-06,true
 a-d-mob,D-Mob,8,1990-01-13,1990-12-22,true
-a-d-mob,D'Mob,3,1990-02-10,1990-03-31,false
 a-d-mob-cathy-dennis,D-Mob & Cathy Dennis,2,1990-01-20,1990-02-03,true
-a-d-r-s,D.R.S.,10,1993-11-13,1994-01-29,true
 a-d12,D12,6,2001-08-18,2001-09-22,true
 a-da-brat-featuring-cherish,Da Brat Featuring Cherish,8,2003-06-28,2003-08-16,true
 a-da-rude,Da Rude,1,2001-08-11,2001-08-11,true
@@ -833,7 +827,7 @@ a-dan-reed-network,Dan Reed Network,2,1988-04-30,1988-05-07,true
 a-dancer-prancer-nervous,"Dancer, Prancer & Nervous",3,1971-12-25,1976-12-24,true
 a-daniel-bedingfield,Daniel Bedingfield,48,2002-07-27,2003-12-27,true
 a-daniel-boone,Daniel Boone,10,1972-08-12,1972-12-23,true
-a-danny-o-keefe,Danny O'Keefe,9,1972-09-23,1972-11-25,true
+a-danny-okeefe,Danny O'Keefe,9,1972-09-23,1972-11-25,true
 a-danny-the-juniors,Danny & The Juniors,2,1972-07-01,1980-04-26,true
 a-danny-wilson,Danny Wilson,8,1987-08-01,1987-09-19,true
 a-dante-thomas-featuring-pras,Dante Thomas Featuring Pras,12,2001-05-26,2001-08-18,true
@@ -844,8 +838,8 @@ a-darude,Darude,7,2001-07-28,2001-09-29,true
 a-darude,DaRude,2,2001-07-21,2001-09-15,false
 a-daryl-braithwaite,Daryl Braithwaite,3,1991-06-29,1991-07-13,true
 a-daryl-hall,Daryl Hall,17,1986-08-16,1987-01-03,true
-a-daryl-hall-and-john-oates,Daryl Hall and John Oates,2,1977-01-08,1988-05-21,true
 a-daryl-hall-john-oates,Daryl Hall & John Oates,282,1976-04-03,1991-02-16,true
+a-daryl-hall-john-oates,Daryl Hall and John Oates,2,1977-01-08,1988-05-21,false
 a-daryl-hall-john-oates-david-ruffin-eddie-kendricks,"Daryl Hall & John Oates, David Ruffin & Eddie Kendricks",6,1985-09-21,1985-10-26,true
 a-daryl-hall-oates,Daryl Hall & Oates,2,1977-06-11,1982-02-20,true
 a-dave-ansel-collins,Dave & Ansel Collins,2,1971-07-10,1971-07-17,true
@@ -858,8 +852,8 @@ a-dave-mason,Dave Mason,12,1977-10-08,1978-07-15,true
 a-dave-matthews,Dave Matthews,1,1996-09-07,1996-09-07,true
 a-dave-matthews-band,Dave Matthews Band,100,1995-04-15,2003-05-17,true
 a-dave-matthews-band,Dave matthews Band,1,2001-08-18,2001-08-18,false
-a-david-a-stewart-and-candy-dulfer,David A Stewart and Candy Dulfer,1,1991-07-13,1991-07-13,true
 a-david-a-stewart-candy-duffer,David A. Stewart & Candy Duffer,1,1991-06-29,1991-06-29,true
+a-david-a-stewart-candy-dulfer,David A Stewart and Candy Dulfer,1,1991-07-13,1991-07-13,false
 a-david-a-stewart-candy-dulfer,David A. Stewart & Candy Dulfer,1,1991-06-22,1991-06-22,true
 a-david-a-stewart-featuring-candy-dulfer,David A. Stewart featuring Candy Dulfer,5,1991-06-08,1991-07-27,true
 a-david-a-stewart-featuring-cathy-dulfer,David A. Stewart featuring Cathy Dulfer,1,1991-08-03,1991-08-03,true
@@ -917,8 +911,8 @@ a-defranco-family,DeFranco Family,20,1973-09-29,1974-06-29,true
 a-del-amitri,Del Amitri,58,1990-06-09,1996-12-28,true
 a-del-shannon,Del Shannon,6,1971-04-24,1982-02-13,true
 a-del-vikings,Del Vikings,1,1975-10-04,1975-10-04,true
-a-delaney-and-bonnie,Delaney and Bonnie,1,1971-10-30,1971-10-30,true
 a-delaney-bonnie,Delaney & Bonnie,15,1971-06-26,1971-11-13,true
+a-delaney-bonnie,Delaney and Bonnie,1,1971-10-30,1971-10-30,false
 a-delbert-mcclinton,Delbert McClinton,13,1980-12-20,1981-12-26,true
 a-delegates,Delegates,6,1972-11-04,1972-12-09,true
 a-delfonics,Delfonics,2,1970-07-25,1971-01-02,true
@@ -929,8 +923,8 @@ a-denise-lasalle,Denise LaSalle,8,1971-09-25,1971-11-13,true
 a-denise-lopez,Denise Lopez,1,1988-08-06,1988-08-06,true
 a-dennie-deyoung,Dennie DeYoung,7,1984-09-22,1984-12-01,true
 a-dennis-coffey,Dennis Coffey,12,1972-01-08,1972-12-30,true
-a-dennis-coffey-and-the-detroit-guitar-band,Dennis Coffey and the Detroit Guitar Band,1,1971-11-20,1971-11-20,true
 a-dennis-coffey-the-detroit-guitar-band,Dennis Coffey & The Detroit Guitar Band,9,1971-11-13,1972-04-22,true
+a-dennis-coffey-the-detroit-guitar-band,Dennis Coffey and the Detroit Guitar Band,1,1971-11-20,1971-11-20,false
 a-dennis-day,Dennis Day,2,1973-12-22,1976-12-24,true
 a-dennis-deyoung,Dennis DeYoung,6,1984-09-29,1984-12-29,true
 a-dennis-lasalle,Dennis LaSalle,1,1971-11-20,1971-11-20,true
@@ -941,28 +935,28 @@ a-deodato,Deodato,8,1973-02-17,1973-04-14,true
 a-deon-estus,Deon Estus,11,1989-03-11,1989-05-20,true
 a-depeche-mode,Depeche Mode,47,1985-06-22,1993-07-17,true
 a-derek-the-dominoes,Derek & The Dominoes,12,1972-06-17,1986-07-04,true
-a-des-ree,Des'ree,47,1994-08-27,2003-09-13,true
-a-des-ree,Des Ree,1,1995-05-27,1995-05-27,false
+a-des-ree,Des Ree,1,1995-05-27,1995-05-27,true
 a-desmond-child,Desmond Child,6,1991-07-13,1991-08-17,true
 a-desmond-decker-the-aces,Desmond Decker & The Aces,1,1970-08-22,1970-08-22,true
-a-destiny-s-child,Destiny's Child,137,1998-04-11,2002-12-21,true
+a-desree,Des'ree,47,1994-08-27,2003-09-13,true
+a-destinys-child,Destiny's Child,137,1998-04-11,2002-12-21,true
 a-detroit-emeralds,Detroit Emeralds,9,1972-02-19,1972-09-09,true
 a-device,Device,4,1986-08-02,1986-08-23,true
 a-devo,Devo,14,1980-10-04,1981-12-26,true
 a-dexter-freebish,Dexter Freebish,8,2001-01-13,2001-03-03,true
-a-dexy-s-midnight-runners,Dexy's Midnight Runners,15,1983-02-26,1983-12-31,true
+a-dexys-midnight-runners,Dexy's Midnight Runners,15,1983-02-26,1983-12-31,true
 a-df-dub,DF Dub,3,2003-03-15,2003-03-29,true
 a-dfdub,Dfdub,3,2003-02-08,2003-02-22,true
 a-dfdub,DFDub,2,2003-03-01,2003-03-08,false
 a-diamonds,Diamonds,2,1970-09-19,1975-10-04,true
 a-diana-king,Diana King,24,1995-06-24,1995-12-30,true
 a-diana-ross,Diana Ross,218,1970-08-15,1995-06-24,true
-a-diana-ross-and-lionel-richie,Diana Ross And Lionel Richie,1,1990-07-04,1990-07-04,true
 a-diana-ross-lionel-richie,Diana Ross & Lionel Richie,35,1981-07-18,2000-10-28,true
+a-diana-ross-lionel-richie,Diana Ross And Lionel Richie,1,1990-07-04,1990-07-04,false
 a-diana-ross-lionel-ritchie,Diana Ross & Lionel Ritchie,1,1981-10-03,1981-10-03,true
 a-diana-ross-marvin-gaye,Diana Ross & Marvin Gaye,19,1973-10-13,1974-12-21,true
 a-diana-ross-the-supremes,Diana Ross & The Supremes,10,1971-12-25,1987-10-17,true
-a-diana-ross-the-supremes-ray-conniff-s-orchestra-chorus,Diana Ross & The Supremes & Ray Conniff's Orchestra & Chorus,1,1973-12-22,1973-12-22,true
+a-diana-ross-the-supremes-ray-conniffs-orchestra-chorus,Diana Ross & The Supremes & Ray Conniff's Orchestra & Chorus,1,1973-12-22,1973-12-22,true
 a-dickie-goodman,Dickie Goodman,10,1974-02-23,1975-10-25,true
 a-dido,Dido,37,2001-01-27,2004-01-03,true
 a-diesel,Diesel,6,1981-10-17,1981-11-21,true
@@ -972,16 +966,16 @@ a-dina-carroll,Dina Carroll,2,1993-04-24,1993-05-01,true
 a-dino,Dino,52,1989-06-10,1993-12-25,true
 a-dion,Dion,6,1971-05-01,1980-09-27,true
 a-dion-the-belmonts,Dion & The Belmonts,2,1975-10-04,1984-11-03,true
-a-dionne-and-friends,Dionne And Friends,5,1986-02-08,2001-01-27,true
-a-dionne-and-friends,Dionne and Friends,1,1989-11-25,1989-11-25,false
 a-dionne-farris,Dionne Farris,37,1995-01-28,2000-01-01,true
 a-dionne-ferris,Dionne Ferris,1,1995-05-27,1995-05-27,true
 a-dionne-friends,Dionne & Friends,48,1985-11-23,2000-09-30,true
+a-dionne-friends,Dionne And Friends,5,1986-02-08,2001-01-27,false
+a-dionne-friends,Dionne and Friends,1,1989-11-25,1989-11-25,false
 a-dionne-warwick,Dionne Warwick,59,1970-08-22,1992-05-16,true
-a-dionne-warwick-and-jeffrey-osborne,Dionne Warwick and Jeffrey Osborne,1,1987-09-12,1987-09-12,true
 a-dionne-warwick-friends,Dionne Warwick & Friends,3,1985-12-07,1990-11-10,true
 a-dionne-warwick-jeffrey-osbirne,Dionne Warwick & Jeffrey Osbirne,1,1987-08-22,1987-08-22,true
 a-dionne-warwick-jeffrey-osborne,Dionne Warwick & Jeffrey Osborne,7,1987-07-25,1987-09-19,true
+a-dionne-warwick-jeffrey-osborne,Dionne Warwick and Jeffrey Osborne,1,1987-09-12,1987-09-12,false
 a-dionne-warwick-johnny-mathis,Dionne Warwick & Johnny Mathis,3,1982-05-29,1982-06-12,true
 a-dionne-warwick-luther-vandross,Dionne Warwick & Luther Vandross,5,1983-10-29,1983-11-26,true
 a-dionne-warwick-spinners,Dionne Warwick & Spinners,3,1974-08-03,1977-11-26,true
@@ -997,17 +991,22 @@ a-divinyls,Divinyls,11,1991-03-30,1991-12-21,true
 a-dixie-chicks,Dixie Chicks,15,2003-01-11,2003-12-20,true
 a-dixie-cups,Dixie Cups,1,1981-02-21,1981-02-21,true
 a-dj-company,DJ Company,7,1997-07-05,1997-08-16,true
+a-dj-jazzy-jeff-fresh-prince,D.J. Jazzy Jeff & Fresh Prince,11,1988-07-30,1991-12-21,true
+a-dj-jazzy-jeff-fresh-prince,D.J. Jazzy Jeff and Fresh Prince,2,1991-07-13,1991-08-24,false
+a-dj-jazzy-jeff-fresh-princess,D.J. Jazzy Jeff & Fresh Princess,1,1991-08-03,1991-08-03,true
+a-dj-jazzy-jeff-the-fresh-prince,D.J. Jazzy Jeff & The Fresh Prince,7,1988-06-18,1988-08-06,true
 a-dj-sammy-yabou,DJ Sammy & Yabou,1,2002-07-13,2002-07-13,true
 a-dj-sammy-yanoi-featuring-do,Dj Sammy & Yanoi Featuring Do,9,2002-08-24,2002-10-19,true
 a-dj-sammy-yanou,DJ Sammy & Yanou,10,2002-06-15,2002-12-14,true
 a-dj-sammy-yanou,DJ Sammy  & Yanou,1,2002-12-07,2002-12-07,false
 a-dj-sammy-yanou-featuring-do,DJ Sammy & Yanou Featuring Do,7,2002-06-22,2003-06-07,true
+a-dmob,D'Mob,3,1990-02-10,1990-03-31,true
 a-dmx,DMX,17,2000-06-10,2000-12-23,true
 a-dna-featuring-suzanne-vega,DNA featuring Suzanne Vega,6,1990-12-01,1991-01-26,true
 a-dna-featuring-suzanne-vega,DNA Featuring Suzanne Vega,2,1990-11-17,1990-12-08,false
 a-dobie-gray,Dobie Gray,17,1973-03-31,1979-02-17,true
 a-dodie-stevens,Dodie Stevens,1,1970-11-14,1970-11-14,true
-a-dog-s-eye-view,Dog's Eye View,26,1996-03-16,1997-01-04,true
+a-dogs-eye-view,Dog's Eye View,26,1996-03-16,1997-01-04,true
 a-dolly-parton,Dolly Parton,53,1977-11-12,1985-09-07,true
 a-domenico-modugno,Domenico Modugno,2,1971-02-20,1980-07-05,true
 a-domino,Domino,7,1994-01-22,1994-03-05,true
@@ -1034,10 +1033,10 @@ a-donna-summer-with-brooklyn-dreams,Donna Summer with Brooklyn Dreams,10,1979-02
 a-donnie-elbert,Donnie Elbert,10,1971-11-20,1972-03-18,true
 a-donnie-iris,Donnie Iris,14,1981-02-07,1982-06-05,true
 a-donnie-osmond,Donnie Osmond,1,1974-01-19,1974-01-19,true
-a-donny-and-marie-osmond,Donny and Marie Osmond,1,1977-01-08,1977-01-08,true
 a-donny-elbert,Donny Elbert,1,1971-11-27,1971-11-27,true
 a-donny-hathaway,Donny Hathaway,1,1972-08-05,1972-08-05,true
 a-donny-marie-osmond,Donny & Marie Osmond,43,1974-07-27,1978-11-25,true
+a-donny-marie-osmond,Donny and Marie Osmond,1,1977-01-08,1977-01-08,false
 a-donny-osmond,Donny Osmond,117,1971-05-01,1991-01-05,true
 a-donny-osmond-marie-osmond,Donny Osmond & Marie Osmond,1,1974-09-14,1974-09-14,true
 a-donovan,Donovan,4,1971-02-06,1981-07-11,true
@@ -1047,7 +1046,7 @@ a-doris-troy,Doris Troy,3,1973-07-07,1980-06-21,true
 a-dorothy-moore,Dorothy Moore,23,1976-04-10,1977-10-22,true
 a-dottie-west,Dottie West,12,1981-04-25,1981-12-26,true
 a-double,Double,9,1986-08-09,1986-10-04,true
-a-dr-buzzard-s-original-savannah-band,Dr. Buzzard's Original Savannah Band,6,1976-12-11,1977-12-24,true
+a-dr-buzzards-original-savannah-band,Dr. Buzzard's Original Savannah Band,6,1976-12-11,1977-12-24,true
 a-dr-dre,Dr. Dre,22,1993-02-27,1993-10-23,true
 a-dr-dre-featuring-eminem,Dr. Dre Featuring Eminem,6,2000-04-22,2000-05-27,true
 a-dr-hook,Dr. Hook,108,1972-05-06,1982-07-31,true
@@ -1058,6 +1057,7 @@ a-dream,Dream,42,2000-09-30,2001-12-29,true
 a-dream-academy,Dream Academy,16,1986-01-11,1987-01-31,true
 a-dream-featuring-loon,Dream Featuring Loon,5,2003-07-12,2003-08-09,true
 a-drifters,Drifters,4,1973-10-06,1981-12-12,true
+a-drs,D.R.S.,10,1993-11-13,1994-01-29,true
 a-dru-hill,Dru Hill,1,1999-03-27,1999-03-27,true
 a-duane-eddy,Duane Eddy,1,1975-10-04,1975-10-04,true
 a-duncan-sheik,Duncan Sheik,30,1997-01-11,1998-01-03,true
@@ -1067,12 +1067,11 @@ a-dusty-springfield,Dusty Springfield,1,1982-11-06,1982-11-06,true
 a-dwight-twilley,Dwight Twilley,11,1975-08-09,1984-05-05,true
 a-dwight-twilley-band,Dwight Twilley Band,6,1975-06-21,1975-08-02,true
 a-dwight-twilly-band,Dwight Twilly Band,1,1975-12-27,1975-12-27,true
-a-e-u,E.U.,4,1988-05-14,1988-06-04,true
 a-eagle-eye-cherry,Eagle-Eye Cherry,45,1998-08-22,2002-02-02,true
 a-eagles,Eagles,182,1972-06-24,1997-01-11,true
 a-eamon,Eamon,3,2003-12-06,2004-01-03,true
-a-earth-wind-and-fire,"Earth, Wind and Fire",1,1978-04-15,1978-04-15,true
 a-earth-wind-fire,"Earth, Wind & Fire",150,1974-04-27,1993-10-16,true
+a-earth-wind-fire,"Earth, Wind and Fire",1,1978-04-15,1978-04-15,false
 a-earth-wind-fire-with-the-emotions,"Earth, Wind & Fire with The Emotions",6,1979-06-23,1979-08-11,true
 a-eartha-kitt,Eartha Kitt,2,1973-12-22,1976-12-24,true
 a-eatha-kitt,Eatha Kitt,1,1971-12-25,1971-12-25,true
@@ -1091,7 +1090,7 @@ a-eddie-schwartz,Eddie Schwartz,7,1982-01-16,1982-02-27,true
 a-eddy-arnold,Eddy Arnold,1,1970-10-17,1970-10-17,true
 a-eddy-grant,Eddy Grant,19,1983-05-21,1984-08-04,true
 a-edein-mccain,Edein McCain,1,1998-05-16,1998-05-16,true
-a-eden-s-crush,Eden's Crush,9,2001-04-28,2001-06-23,true
+a-edens-crush,Eden's Crush,9,2001-04-28,2001-06-23,true
 a-edgar-winter,Edgar Winter,2,1974-08-10,1974-08-17,true
 a-edgar-winter-group,Edgar Winter Group,23,1973-04-21,1979-03-24,true
 a-edie-brickell,Edie Brickell,4,1994-09-10,1999-04-10,true
@@ -1142,9 +1141,9 @@ a-en-vogue,En Vogue,145,1990-06-02,2000-07-01,true
 a-en-vouge,En Vouge,3,2000-05-13,2000-06-24,true
 a-enchantment,Enchantment,8,1977-03-05,1978-03-25,true
 a-englad-dan-john-ford-coley,Englad Dan & John Ford Coley,1,1976-10-30,1976-10-30,true
-a-england-dan-and-john-ford-coley,England Dan and John Ford Coley,2,1976-07-31,1977-01-08,true
 a-england-dan-john-ford-colet,England Dan & John Ford Colet,1,1979-05-19,1979-05-19,true
 a-england-dan-john-ford-coley,England Dan & John Ford Coley,58,1976-07-10,1987-03-07,true
+a-england-dan-john-ford-coley,England Dan and John Ford Coley,2,1976-07-31,1977-01-08,false
 a-englebert-humperdinck,Englebert Humperdinck,14,1970-08-22,1977-12-24,true
 a-english-congregation,English Congregation,4,1972-02-19,1972-03-18,true
 a-enigma,Enigma,31,1991-03-02,2002-02-09,true
@@ -1171,10 +1170,11 @@ a-escape-club,Escape Club,39,1989-01-21,2000-10-14,true
 a-essex,Essex,3,1970-10-03,1980-12-13,true
 a-esther-phillips,Esther Phillips,8,1975-09-20,1975-11-15,true
 a-eternal,Eternal,13,1994-01-29,1994-12-24,true
+a-eu,E.U.,4,1988-05-14,1988-06-04,true
 a-europe,Europe,26,1987-02-21,1988-01-02,true
 a-eurythmics,Eurythmics,83,1983-06-18,2002-08-24,true
 a-eurythmics-aretha-franklin,Eurythmics & Aretha Franklin,7,1985-11-02,1985-12-21,true
-a-evan-and-jaron,Evan And Jaron,44,2000-09-09,2003-09-20,true
+a-evan-jaron,Evan And Jaron,44,2000-09-09,2003-09-20,true
 a-evanescence,Evanescence,28,2003-04-12,2004-01-03,true
 a-eve-6,Eve 6,48,1998-09-19,2003-09-06,true
 a-eve-featuring-alicia-keys,Eve Featuring Alicia Keys,20,2002-07-27,2002-12-28,true
@@ -1215,8 +1215,8 @@ a-fat-boys,Fat Boys,7,1987-08-15,1988-08-06,true
 a-fat-boys-beach-boys,Fat Boys & Beach Boys,9,1987-08-08,1987-10-17,true
 a-fat-joe-featuring-ashanti,Fat Joe Featuring Ashanti,24,2002-03-23,2002-12-28,true
 a-fatboy-slim,Fatboy Slim,25,1999-04-24,2000-02-05,true
-a-father-m-c,Father M.C.,1,1991-03-09,1991-03-09,true
 a-father-mc,Father MC,4,1991-02-23,1991-03-23,true
+a-father-mc,Father M.C.,1,1991-03-09,1991-03-09,false
 a-fats-domino,Fats Domino,6,1970-08-01,1976-05-01,true
 a-fefe-dobson,Fefe Dobson,11,2003-10-11,2004-01-03,true
 a-feild-mob,Feild Mob,1,2003-05-03,2003-05-03,true
@@ -1259,7 +1259,7 @@ a-follow-me,Follow Me,1,2001-08-04,2001-08-04,true
 a-fontane-sisters,Fontane Sisters,1,1975-10-04,1975-10-04,true
 a-foo-fighters,Foo Fighters,29,1996-04-13,2000-12-23,true
 a-foolish,Foolish,1,2002-04-27,2002-04-27,true
-a-force-m-d-s,Force M.D.'s,12,1986-03-01,1987-01-03,true
+a-force-mds,Force M.D.'s,12,1986-03-01,1987-01-03,true
 a-foreginer,Foreginer,1,1979-11-10,1979-11-10,true
 a-foreigner,Foreigner,193,1977-04-23,1995-10-07,true
 a-forest-for-the-trees,Forest For The Trees,4,1997-10-04,1997-10-25,true
@@ -1294,7 +1294,7 @@ a-frankie-valli-four-seasons,Frankie Valli & Four Seasons,1,1980-05-03,1980-05-0
 a-freak-nasty,Freak Nasty,2,1997-06-21,1997-06-28,true
 a-fred-knoblock,Fred Knoblock,7,1980-07-26,1980-09-06,true
 a-fred-knoblock-susan-anton,Fred Knoblock & Susan Anton,7,1981-01-10,1981-02-21,true
-a-fred-wesley-the-j-b-s,Fred Wesley & The J.B.'s,5,1973-06-23,1973-07-28,true
+a-fred-wesley-the-jbs,Fred Wesley & The J.B.'s,5,1973-06-23,1973-07-28,true
 a-freda-payne,Freda Payne,29,1970-07-11,1975-07-05,true
 a-freddie-cannon,Freddie Cannon,1,1984-05-19,1984-05-19,true
 a-freddie-fender,Freddie Fender,4,1975-03-08,1982-05-01,true
@@ -1321,7 +1321,6 @@ a-full-tilt-boogie-band,Full Tilt Boogie Band,1,1971-04-24,1971-04-24,true
 a-fun-factory,Fun Factory,34,1995-07-29,1996-12-28,true
 a-funkadelic,Funkadelic,5,1978-11-04,1978-12-02,true
 a-fuzz,Fuzz,8,1971-04-17,1971-06-05,true
-a-g-q,G.Q.,19,1979-04-21,1980-05-10,true
 a-gabrielle,Gabrielle,24,1993-10-30,1994-12-24,true
 a-gallery,Gallery,30,1972-04-29,1984-03-24,true
 a-gap-band,Gap Band,13,1982-07-03,1982-10-23,true
@@ -1333,7 +1332,7 @@ a-gary-glitter,Gary Glitter,10,1972-08-12,1972-12-16,true
 a-gary-lewis-the-playboys,Gary Lewis & The Playboys,1,1981-04-04,1981-04-04,true
 a-gary-miles,Gary Miles,1,1971-05-01,1971-05-01,true
 a-gary-numan,Gary Numan,17,1980-03-29,1981-01-03,true
-a-gary-u-s-bonds,Gary U.S. Bonds,27,1970-11-14,1982-09-04,true
+a-gary-us-bonds,Gary U.S. Bonds,27,1970-11-14,1982-09-04,true
 a-gary-wright,Gary Wright,43,1976-01-31,1982-02-20,true
 a-gavin-christopher,Gavin Christopher,7,1986-07-12,1986-08-23,true
 a-gene-autry,Gene Autry,3,1971-12-25,1976-12-24,true
@@ -1368,14 +1367,14 @@ a-geroge-michael,Geroge Michael,5,1987-07-18,1996-06-29,true
 a-gerry-rafferty,Gerry Rafferty,45,1978-05-13,1979-10-27,true
 a-gerry-the-pacemakers,Gerry & The Pacemakers,2,1976-06-05,1981-09-19,true
 a-get-wet,Get Wet,2,1981-05-23,1981-05-30,true
-a-ghost-town-dj-s,Ghost Town DJ's,3,1996-09-21,1996-12-28,true
 a-ghost-town-djs,Ghost Town DJs,17,1996-10-05,1997-02-08,true
+a-ghost-town-djs,Ghost Town DJ's,3,1996-09-21,1996-12-28,false
 a-giant,Giant,10,1990-04-21,1990-06-23,true
 a-gigi-agostino,Gigi 'Agostino,5,2001-09-22,2001-10-27,true
-a-gigi-d-agostino,Gigi D'Agostino,4,2001-08-25,2001-09-15,true
-a-gilbert-o-suillivan,Gilbert O'Suillivan,1,1973-08-11,1973-08-11,true
-a-gilbert-o-sullivan,Gilbert O'Sullivan,53,1972-07-08,1985-09-07,true
-a-gilbet-o-sullivan,Gilbet O'Sullivan,1,1973-05-26,1973-05-26,true
+a-gigi-dagostino,Gigi D'Agostino,4,2001-08-25,2001-09-15,true
+a-gilbert-osuillivan,Gilbert O'Suillivan,1,1973-08-11,1973-08-11,true
+a-gilbert-osullivan,Gilbert O'Sullivan,53,1972-07-08,1985-09-07,true
+a-gilbet-osullivan,Gilbet O'Sullivan,1,1973-05-26,1973-05-26,true
 a-gin-blossoms,Gin Blossoms,132,1993-08-21,1997-01-04,true
 a-gina-g,Gina G,32,1996-12-14,1997-08-02,true
 a-gina-g,Gina G.,2,1997-12-27,1998-01-03,false
@@ -1408,11 +1407,11 @@ a-gloria-gaynor,Gloria Gaynor,35,1974-12-07,1986-12-13,true
 a-gloria-loring-carl-anderson,Gloria Loring & Carl Anderson,18,1986-08-02,1993-10-30,true
 a-gloris-estefan,Gloris Estefan,1,1990-03-10,1990-03-10,true
 a-glydys-knight-the-pips,Glydys Knight & The Pips,1,1974-08-03,1974-08-03,true
-a-go-go-s,Go-Go's,55,1981-10-24,1988-05-30,true
+a-go-gos,Go-Go's,55,1981-10-24,1988-05-30,true
 a-go-west,Go West,37,1987-09-26,1993-12-25,true
-a-god-s-property,God's Property,7,1997-08-16,1997-09-27,true
 a-goddess,Goddess,5,1992-12-12,1993-01-23,true
 a-godley-creme,Godley & Creme,10,1985-08-17,1985-10-19,true
+a-gods-property,God's Property,7,1997-08-16,1997-09-27,true
 a-godspell,Godspell,1,1972-08-19,1972-08-19,true
 a-godspell-cast,Godspell Cast,5,1972-06-24,1972-07-29,true
 a-gogi-grant,Gogi Grant,2,1971-06-12,1976-07-03,true
@@ -1425,7 +1424,8 @@ a-good-charlotte,Good Charlotte,46,2002-11-30,2004-01-03,true
 a-gordon-lightfoot,Gordon Lightfoot,53,1971-01-23,1985-11-09,true
 a-gordon-sinclair,Gordon Sinclair,4,1974-01-26,1974-02-16,true
 a-gorillaz,Gorillaz,16,2001-09-01,2002-03-30,true
-a-gq,GQ,1,1979-04-14,1979-04-14,true
+a-gq,G.Q.,19,1979-04-21,1980-05-10,true
+a-gq,GQ,1,1979-04-14,1979-04-14,false
 a-graham-central-station,Graham Central Station,2,1975-09-13,1975-09-20,true
 a-graham-nash,Graham Nash,5,1971-05-15,1971-07-31,true
 a-graham-nash-david-crosby,Graham Nash & David Crosby,3,1972-06-10,1972-06-24,true
@@ -1493,8 +1493,8 @@ a-herb-alpert,Herb Alpert,48,1973-04-07,1988-07-04,true
 a-herb-alpert-the-tijuana-brass,Herb Alpert & The Tijuana Brass,2,1970-09-12,1976-11-13,true
 a-herbie-mann,Herbie Mann,12,1975-04-26,1979-04-21,true
 a-herman-brood-his-wild-romance,Herman Brood & His Wild Romance,3,1979-09-01,1979-09-15,true
-a-herman-s-hermits,Herman's Hermits,3,1970-07-18,1981-04-18,true
-a-hermans-hermits,Hermans Hermits,1,1981-05-02,1981-05-02,true
+a-hermans-hermits,Herman's Hermits,3,1970-07-18,1981-04-18,true
+a-hermans-hermits,Hermans Hermits,1,1981-05-02,1981-05-02,false
 a-hi-five,Hi-Five,54,1991-03-30,1994-01-15,true
 a-hi-five,Hi Five,2,1991-11-16,1992-08-29,false
 a-high-inergy,High Inergy,10,1977-11-19,1978-12-23,true
@@ -1519,20 +1519,20 @@ a-hot,Hot,19,1977-04-02,1977-12-31,true
 a-hot-butter,Hot Butter,12,1972-08-19,1972-12-30,true
 a-hot-chocolate,Hot Chocolate,42,1975-03-08,1979-07-07,true
 a-hotlegs,Hotlegs,6,1970-09-05,1970-10-10,true
-a-how-high-the-moon-les-paul-and-mary-ford,How High The Moon - Les Paul and Mary Ford,1,1971-05-01,1971-05-01,true
+a-how-high-the-moon-les-paul-mary-ford,How High The Moon - Les Paul and Mary Ford,1,1971-05-01,1971-05-01,true
 a-howard-john,Howard John,1,1989-04-01,1989-04-01,true
 a-howard-jones,Howard Jones,88,1984-02-25,1993-11-06,true
 a-hudson-brothers,Hudson Brothers,9,1974-10-26,1975-08-23,true
 a-hues-corporation,Hues Corporation,18,1974-06-15,1979-07-07,true
-a-huey-lewis-and-the-news,Huey Lewis And The News,1,1986-08-09,1986-08-09,true
 a-huey-lewis-the-news,Huey Lewis & The News,178,1982-02-20,1994-10-15,true
 a-huey-lewis-the-news,Huey Lewis & the News,1,1984-11-17,1984-11-17,false
+a-huey-lewis-the-news,Huey Lewis And The News,1,1986-08-09,1986-08-09,false
 a-huey-lews-the-news,Huey Lews & The News,1,1985-08-31,1985-08-31,true
 a-hugh-masekela,Hugh Masekela,1,1981-10-03,1981-10-03,true
 a-hugo-montenegro,Hugo Montenegro,1,1978-04-01,1978-04-01,true
 a-human-league,Human League,73,1982-04-10,1995-12-23,true
 a-hurricane-smith,Hurricane Smith,10,1973-01-06,1973-03-10,true
-a-i-and-i,I And I,3,1994-04-16,1994-05-07,true
+a-i-i,I And I,3,1994-04-16,1994-05-07,true
 a-i-to-i,I To I,1,1994-04-23,1994-04-23,true
 a-i5,I5,3,2000-09-09,2000-09-23,true
 a-ian-gomm,Ian Gomm,5,1979-10-06,1979-11-03,true
@@ -1556,7 +1556,7 @@ a-indecent-obsession,Indecent Obsession,4,1990-08-25,1990-09-22,true
 a-indecent-obsessions,Indecent Obsessions,1,1990-09-29,1990-09-29,true
 a-independence,Independence,1,1973-05-12,1973-05-12,true
 a-independents,Independents,8,1973-04-28,1973-06-23,true
-a-india-arie,India.Arie,13,2002-03-30,2002-12-21,true
+a-indiaarie,India.Arie,13,2002-03-30,2002-12-21,true
 a-indigo-girls,Indigo Girls,2,1992-07-25,1992-08-01,true
 a-information-society,Information Society,12,1989-01-21,1990-12-01,true
 a-ini-kamoze,Ini Kamoze,18,1994-11-19,1995-12-23,true
@@ -1573,14 +1573,10 @@ a-irene-cara,Irene Cara,72,1980-07-26,1990-03-19,true
 a-ironhorse,Ironhorse,3,1979-04-21,1979-05-05,true
 a-irv-gotti,Irv Gotti,1,2002-08-17,2002-08-17,true
 a-irv-gotti-presents,Irv Gotti Presents,6,2002-08-24,2002-09-28,true
-a-irv-gotti-presents-ja-rule-ashanti-charli-baltimore-and-vita,"Irv Gotti Presents Ja Rule, Ashanti, Charli Baltimore, And Vita",4,2002-10-05,2002-12-21,true
+a-irv-gotti-presents-ja-rule-ashanti-charli-baltimore-vita,"Irv Gotti Presents Ja Rule, Ashanti, Charli Baltimore, And Vita",4,2002-10-05,2002-12-21,true
 a-isaac-hayes,Isaac Hayes,41,1971-06-12,1980-12-27,true
 a-isley-brothers,Isley Brothers,56,1971-07-03,1981-07-18,true
-a-j-c-chasez,J.C. Chasez,15,2003-01-18,2003-12-20,true
-a-j-d-souther,J.D. Souther,12,1979-10-20,1980-12-27,true
 a-j-geils-band,J. Geils Band,57,1972-01-15,1987-07-05,true
-a-j-j-cale,J.J. Cale,8,1972-03-11,1972-04-29,true
-a-j-j-fad,J.J. Fad,4,1988-06-11,1988-07-02,true
 a-ja-rule,Ja Rule,42,2000-12-02,2003-12-27,true
 a-ja-rule,ja Rule,1,2000-12-16,2000-12-16,false
 a-ja-rule-featuring-ashanti,Ja Rule Featuring Ashanti,36,2002-02-09,2003-05-31,true
@@ -1607,7 +1603,7 @@ a-james-ingram-with-michael-mcdonald,James Ingram with Michael McDonald,9,1984-0
 a-james-last-band,James Last Band,6,1980-04-26,1980-05-31,true
 a-james-taylor,James Taylor,98,1970-09-26,1998-09-19,true
 a-james-taylor-carly-simon,James Taylor & Carly Simon,1,1974-04-27,1974-04-27,true
-a-james-taylor-j-d-souther,James Taylor & J.D. Souther,11,1981-03-14,1981-12-26,true
+a-james-taylor-jd-souther,James Taylor & J.D. Souther,11,1981-03-14,1981-12-26,true
 a-jamie-walters,Jamie Walters,26,1995-02-04,1995-12-30,true
 a-jamie-waters,Jamie Waters,1,1995-03-11,1995-03-11,true
 a-jamiroquai,Jamiroquai,5,1997-06-28,1997-07-26,true
@@ -1642,7 +1638,9 @@ a-jay-z-featuring-beyonce,Jay-Z Featuring Beyonce,18,2002-12-07,2003-12-27,true
 a-jay-z-featuring-boyonce,Jay-Z Featuring Boyonce,1,2003-01-18,2003-01-18,true
 a-jaynetts,Jaynetts,2,1973-07-07,1975-04-05,true
 a-jazzy-jeff-the-fresh-prince,Jazzy Jeff & The Fresh Prince,7,1993-09-11,1993-10-23,true
-a-jc-chasez,JC Chasez,1,2003-01-11,2003-01-11,true
+a-jc-chasez,J.C. Chasez,15,2003-01-18,2003-12-20,true
+a-jc-chasez,JC Chasez,1,2003-01-11,2003-01-11,false
+a-jd-souther,J.D. Souther,12,1979-10-20,1980-12-27,true
 a-jean-knight,Jean Knight,14,1971-06-19,1972-01-01,true
 a-jeanne-pruett,Jeanne Pruett,4,1973-06-23,1973-07-21,true
 a-jeannie-c-riley,Jeannie C. Riley,2,1971-04-17,1981-10-10,true
@@ -1726,6 +1724,8 @@ a-jimmy-soul,Jimmy Soul,1,1980-12-06,1980-12-06,true
 a-jimmy-wakely-margaret-whiting,Jimmy Wakely & Margaret Whiting,1,1971-12-25,1971-12-25,true
 a-jive-bunny-the-mastermixers,Jive Bunny & The Mastermixers,7,1989-12-02,1990-01-20,true
 a-jivejones,JIVEjones,1,2001-09-22,2001-09-22,true
+a-jj-cale,J.J. Cale,8,1972-03-11,1972-04-29,true
+a-jj-fad,J.J. Fad,4,1988-06-11,1988-07-02,true
 a-jo-jo-gunne,Jo Jo Gunne,6,1972-04-15,1972-05-20,true
 a-joan-baez,Joan Baez,18,1971-08-28,1977-09-17,true
 a-joan-jett,Joan Jett,5,1989-01-21,1990-03-10,true
@@ -1778,8 +1778,8 @@ a-john-mellencamp-meshell-ndegeocello,John Mellencamp & Meshell Ndegeocello,21,1
 a-john-mellencamp-wiith-meshell-ndegeocello,John Mellencamp wiith Meshell Ndegeocello,1,1994-07-02,1994-07-02,true
 a-john-mellencamp-with-meshell-ndegeocello,John Mellencamp with Meshell Ndegeocello,6,1994-06-04,1994-07-23,true
 a-john-miles,John Miles,5,1977-05-14,1977-06-11,true
-a-john-o-banion,John O'Banion,7,1981-04-18,1981-08-01,true
-a-john-o-bannon,John O'Bannon,1,1981-05-09,1981-05-09,true
+a-john-obanion,John O'Banion,7,1981-04-18,1981-08-01,true
+a-john-obannon,John O'Bannon,1,1981-05-09,1981-05-09,true
 a-john-parr,John Parr,27,1985-02-02,1992-01-25,true
 a-john-paul-young,John Paul Young,17,1978-08-05,1981-06-06,true
 a-john-phillips,John Phillips,5,1970-07-11,1975-07-05,true
@@ -1852,14 +1852,8 @@ a-junior-walker-the-all-stars,Junior Walker & The All-Stars,4,1970-08-01,1970-08
 a-justin-timberlake,Justin Timberlake,65,2002-09-07,2003-12-27,true
 a-justin-timberlake,justin Timberlake,1,2003-04-05,2003-04-05,false
 a-k-7,K-7,2,1993-12-04,1993-12-11,true
-a-k-c,K.C.,10,1984-02-04,1984-04-07,true
-a-k-c-and-the-sunshine-band,K.C. and the Sunshine Band,1,1976-07-31,1976-07-31,true
-a-k-c-the-sunshine-band,K.C. & The Sunshine Band,90,1975-08-02,1981-01-03,true
-a-k-c-the-sunshine-band,K.C.& The Sunshine Band,1,1977-08-13,1977-08-13,false
 a-k-ci-jojo,K-Ci & JoJo,70,1998-03-28,2003-08-16,true
 a-k-ci-jojo,K-Ci & Jojo,7,1998-02-07,1998-03-21,false
-a-k-d-lang,K.D. Lang,10,1992-08-29,1997-11-22,true
-a-k-w-s,K.W.S.,12,1992-08-22,1992-12-19,true
 a-kajagoogoo,Kajagoogoo,11,1983-05-21,1983-12-31,true
 a-kandi,Kandi,17,2000-09-16,2001-01-20,true
 a-kandi,kandi,2,2000-12-23,2001-12-22,false
@@ -1875,6 +1869,11 @@ a-katrina-the-waves,Katrina & The Waves,24,1985-04-20,2002-07-27,true
 a-kay-kyser-orchestra,Kay Kyser Orchestra,1,1976-07-03,1976-07-03,true
 a-kay-starr,Kay Starr,2,1971-03-06,1972-04-22,true
 a-kay-winde,Kay Winde,1,1970-10-10,1970-10-10,true
+a-kc,K.C.,10,1984-02-04,1984-04-07,true
+a-kc-the-sunshine-band,K.C. & The Sunshine Band,90,1975-08-02,1981-01-03,true
+a-kc-the-sunshine-band,K.C. and the Sunshine Band,1,1976-07-31,1976-07-31,false
+a-kc-the-sunshine-band,K.C.& The Sunshine Band,1,1977-08-13,1977-08-13,false
+a-kd-lang,K.D. Lang,10,1992-08-29,1997-11-22,true
 a-keedy,Keedy,7,1991-04-06,1991-05-25,true
 a-keith-carradine,Keith Carradine,12,1976-06-12,1976-12-25,true
 a-keith-sweat,Keith Sweat,89,1988-02-06,1998-01-03,true
@@ -1932,24 +1931,21 @@ a-knack,Knack,27,1979-07-21,1989-08-12,true
 a-knickerbockers,Knickerbockers,1,1970-08-22,1970-08-22,true
 a-kon-kan,Kon Kan,10,1989-01-28,1989-04-01,true
 a-kook-the-gang,Kook & The Gang,1,1981-04-04,1981-04-04,true
-a-kool-and-the-gang,Kool and the Gang,1,1974-03-16,1974-03-16,true
 a-kool-the-gang,Kool & The Gang,212,1973-10-13,1994-11-12,true
+a-kool-the-gang,Kool and the Gang,1,1974-03-16,1974-03-16,false
 a-korgis,Korgis,9,1980-11-08,1981-01-17,true
 a-kraftwerk,Kraftwerk,5,1975-04-12,1975-05-10,true
 a-kris-kristofferson,Kris Kristofferson,24,1971-10-02,1973-12-29,true
 a-kris-kross,Kris Kross,19,1992-04-18,1992-12-19,true
-a-kws,KWS,1,1992-08-29,1992-08-29,true
+a-kws,K.W.S.,12,1992-08-22,1992-12-19,true
+a-kws,KWS,1,1992-08-29,1992-08-29,false
 a-kylie-minogue,Kylie Minogue,52,1988-07-02,2003-02-08,true
 a-kylie-minogue,kylie Minogue,1,2002-08-31,2002-08-31,false
 a-kyper,Kyper,4,1990-08-11,1990-09-01,true
 a-kyu-sakamoto,Kyu Sakamoto,3,1975-11-08,1985-09-21,true
-a-l-a-guns,L.A. Guns,6,1992-03-28,1992-05-02,true
-a-l-l-cool-j,L.L. Cool J,26,1987-08-15,1991-03-30,true
-a-l-l-cool-j,L.L. Cool J.,2,1988-04-02,1991-02-23,false
-a-l-t-d,L.T.D,9,1976-11-06,1979-07-07,true
-a-l-t-d,L.T.D.,1,1981-01-31,1981-01-31,false
 a-la-bocuhe,La Bocuhe,1,1996-11-09,1996-11-09,true
 a-la-bouche,La Bouche,52,1995-12-16,1997-01-04,true
+a-la-guns,L.A. Guns,6,1992-03-28,1992-05-02,true
 a-labelle,LaBelle,15,1975-02-01,1979-09-01,true
 a-lady-flash,Lady Flash,6,1976-08-14,1976-09-18,true
 a-laid-back,Laid Back,4,1984-04-28,1984-05-19,true
@@ -2048,8 +2044,8 @@ a-lipps-inc,"Lipps, Inc.",15,1980-04-19,1981-01-03,true
 a-liquid-dreams,Liquid Dreams,1,2001-02-10,2001-02-10,true
 a-lisa-fischer,Lisa Fischer,8,1991-05-25,1991-07-13,true
 a-lisa-keith,Lisa Keith,14,1993-09-04,1993-12-25,true
-a-lisa-lisa-and-cult-jam,Lisa Lisa and Cult Jam,1,1987-07-04,1987-07-04,true
 a-lisa-lisa-cult-jam,Lisa Lisa & Cult Jam,32,1987-05-02,1989-06-03,true
+a-lisa-lisa-cult-jam,Lisa Lisa and Cult Jam,1,1987-07-04,1987-07-04,false
 a-lisa-lisa-cult-jam-with-full-force,Lisa Lisa & Cult Jam with Full Force,19,1985-08-03,1987-04-04,true
 a-lisa-lisa-cult-jam-with-full-force,Lisa Lisa & Cult Jam With Full Force,1,1985-08-17,1985-08-17,false
 a-lisa-lisa-cult-jame-with-full-force,Lisa Lisa & Cult Jame with Full Force,1,1986-11-22,1986-11-22,true
@@ -2080,13 +2076,15 @@ a-living-colour,Living Colour,12,1989-04-01,1989-10-28,true
 a-living-in-a-box,Living In A Box,7,1987-07-25,1987-09-05,true
 a-livingston-taylor,Livingston Taylor,5,1978-12-16,1980-09-20,true
 a-livinsgston-taylor,Livinsgston Taylor,1,1980-09-13,1980-09-13,true
-a-liz-damon-s-orient-express,Liz Damon's Orient Express,3,1971-01-30,1971-02-13,true
+a-liz-damons-orient-express,Liz Damon's Orient Express,3,1971-01-30,1971-02-13,true
 a-liz-phair,Liz Phair,16,2003-09-13,2004-01-03,true
+a-ll-cool-j,L.L. Cool J,26,1987-08-15,1991-03-30,true
+a-ll-cool-j,L.L. Cool J.,2,1988-04-02,1991-02-23,false
 a-lloyd-price,Lloyd Price,1,1975-10-04,1975-10-04,true
 a-lo-key,Lo-Key?,5,1993-01-16,1993-02-13,true
 a-lobo,Lobo,57,1971-04-24,1979-10-27,true
-a-loggins-and-messina,Loggins and Messina,1,1973-06-02,1973-06-02,true
 a-loggins-messina,Loggins & Messina,15,1972-12-02,1980-07-19,true
+a-loggins-messina,Loggins and Messina,1,1973-06-02,1973-06-02,false
 a-london-symphony-orchestra,London Symphony Orchestra,7,1977-08-13,1977-09-24,true
 a-londonbeat,Londonbeat,34,1991-02-16,1995-12-23,true
 a-lonestar,Lonestar,22,2000-01-29,2002-05-25,true
@@ -2107,9 +2105,9 @@ a-lou-reed,Lou Reed,7,1973-03-31,1973-05-19,true
 a-loudon-wainwright-iii,Loudon Wainwright III,8,1973-02-24,1973-04-21,true
 a-louie-louie,Louie Louie,10,1990-05-19,1990-07-21,true
 a-louis-armstrong,Louis Armstrong,11,1970-07-11,1988-05-14,true
-a-love-and-rockets,Love And Rockets,1,1989-07-15,1989-07-15,true
 a-love-kisses,Love & Kisses,5,1978-06-24,1978-07-29,true
 a-love-rockets,Love & Rockets,11,1989-06-10,1989-08-26,true
+a-love-rockets,Love And Rockets,1,1989-07-15,1989-07-15,false
 a-love-unlimited,Love Unlimited,15,1972-05-06,1975-02-15,true
 a-love-unlimited-orchestra,Love Unlimited Orchestra,18,1974-01-05,1979-05-19,true
 a-love-unlimted-orchestra,Love Unlimted Orchestra,1,1974-03-09,1974-03-09,true
@@ -2117,6 +2115,8 @@ a-loverboy,Loverboy,70,1981-03-21,1988-05-30,true
 a-lovin-spoonful,Lovin' Spoonful,3,1971-08-14,1981-07-11,true
 a-lowell-fulsom,Lowell Fulsom,2,1973-12-22,1976-12-24,true
 a-ltd,LTD,10,1977-11-12,1978-01-28,true
+a-ltd,L.T.D,9,1976-11-06,1979-07-07,false
+a-ltd,L.T.D.,1,1981-01-31,1981-01-31,false
 a-lucas,Lucas,5,1994-10-29,1994-11-26,true
 a-lucy-woodward,Lucy Woodward,7,2003-03-08,2003-04-19,true
 a-ludacris,Ludacris,19,2001-01-06,2002-12-21,true
@@ -2136,9 +2136,6 @@ a-lynyrd-skynyrd,Lynyrd Skynyrd,34,1974-08-24,1981-04-11,true
 a-m,'M',17,1979-08-25,1981-01-03,true
 a-m,M,3,1979-09-08,1979-11-24,false
 a-m-a-r-r-s,M-A-R-R-S,11,1988-01-16,1988-03-26,true
-a-m-f-s-b,M.F.S.B,1,1974-03-16,1974-03-16,true
-a-m-m-bosstone,M.M. Bosstone,1,1997-09-27,1997-09-27,true
-a-m-m-bosstones,M.M. Bosstones,17,1997-08-09,1997-12-06,true
 a-m-people,M People,10,1994-05-14,1994-12-24,true
 a-m2m,M2M,3,1999-12-04,2000-01-08,true
 a-mac-davis,Mac Davis,43,1972-08-12,1979-02-17,true
@@ -2155,12 +2152,12 @@ a-main-ingredient,Main Ingredient,26,1972-09-02,1974-12-28,true
 a-major-harris,Major Harris,14,1975-04-19,1976-01-03,true
 a-makaila,Makaila,5,2000-11-11,2001-01-27,true
 a-malo,Malo,8,1972-04-01,1972-05-20,true
-a-mamas-and-papas,Mamas And Papas,1,1976-04-24,1976-04-24,true
 a-mamas-papas,Mamas & Papas,3,1970-08-22,1981-06-13,true
+a-mamas-papas,Mamas And Papas,1,1976-04-24,1976-04-24,false
 a-mamas-the-papas,Mamas & The Papas,1,1982-09-18,1982-09-18,true
 a-mandy-moore,Mandy Moore,66,1999-09-25,2003-11-08,true
 a-manfred-mann,Manfred Mann,3,1974-04-06,1981-03-14,true
-a-manfred-mann-s-earth-band,Manfred Mann's Earth Band,24,1976-12-18,1984-04-07,true
+a-manfred-manns-earth-band,Manfred Mann's Earth Band,24,1976-12-18,1984-04-07,true
 a-manhattan-transfer,Manhattan Transfer,24,1975-11-01,1983-11-12,true
 a-manhattans,Manhattans,35,1975-02-15,1981-10-10,true
 a-manu-dib,Manu Dib,1,1973-07-21,1973-07-21,true
@@ -2269,6 +2266,7 @@ a-merrill-bainbridge,Merrill Bainbridge,9,1996-09-07,1997-03-08,true
 a-merrille-bainbridge,Merrille Bainbridge,1,1996-09-14,1996-09-14,true
 a-metallica,Metallica,9,1991-11-02,1992-05-09,true
 a-mfsb,MFSB,14,1974-03-23,1979-06-02,true
+a-mfsb,M.F.S.B,1,1974-03-16,1974-03-16,false
 a-miami-sound-machine,Miami Sound Machine,52,1985-11-23,1999-09-25,true
 a-michael-bolton,Michael Bolton,195,1987-11-07,2000-04-01,true
 a-michael-boton,Michael Boton,1,1994-08-13,1994-08-13,true
@@ -2291,8 +2289,8 @@ a-michael-stanley-band,Michael Stanley Band,6,1981-01-10,1983-11-12,true
 a-michael-w-smith,Michael W. Smith,38,1991-05-25,1996-06-22,true
 a-michael-zager-band,Michael Zager Band,4,1978-04-29,1978-05-20,true
 a-micheael-murphey,Micheael Murphey,1,1972-10-14,1972-10-14,true
-a-michel-le,Michel'le,17,1990-01-13,1990-06-16,true
-a-michel-le,Michel'Le,1,1990-02-17,1990-02-17,false
+a-michelle,Michel'le,17,1990-01-13,1990-06-16,true
+a-michelle,Michel'Le,1,1990-02-17,1990-02-17,false
 a-michelle-branch,Michelle Branch,96,2001-08-11,2004-01-03,true
 a-mick-jagger,Mick Jagger,14,1985-02-16,1987-10-24,true
 a-mick-jagger-david-bowie,Mick Jagger & David Bowie,11,1985-09-07,1989-07-08,true
@@ -2327,6 +2325,8 @@ a-missy-elliott-featuring-ludacris-trina,Missy Elliott Featuring Ludacris & Trin
 a-mister-big,Mister Big,2,1992-01-25,1992-02-22,true
 a-mitch-malloy,Mitch Malloy,12,1992-05-02,1992-09-12,true
 a-mitch-ryder-the-detroit-wheels,Mitch Ryder & The Detroit Wheels,1,1977-07-02,1977-07-02,true
+a-mm-bosstone,M.M. Bosstone,1,1997-09-27,1997-09-27,true
+a-mm-bosstones,M.M. Bosstones,17,1997-08-09,1997-12-06,true
 a-moby,Moby,12,2001-02-10,2001-05-05,true
 a-moby-featuring-gwen-stefani,Moby Featuring Gwen Stefani,6,2001-02-24,2001-12-29,true
 a-mocedades,Mocedades,12,1974-02-16,1980-05-31,true
@@ -2375,7 +2375,6 @@ a-mya-featuring-john-doe,Mya Featuring John Doe,6,2003-08-30,2003-10-04,true
 a-mysikal,Mysikal,1,2000-12-09,2000-12-09,true
 a-mystical,Mystical,1,2000-10-28,2000-10-28,true
 a-mystikal,Mystikal,5,2000-11-04,2000-12-02,true
-a-n-o-r-e,N.O.R.E.,1,2002-10-12,2002-10-12,true
 a-n-sync,N Sync,168,1998-03-28,2003-07-12,true
 a-n-sync,'N Sync,8,1998-01-31,1998-03-21,false
 a-n-sync,N-Sync,1,1998-11-07,1998-11-07,false
@@ -2416,7 +2415,7 @@ a-nelly-featuring-kelly-rowland,Nelly Featuring Kelly Rowland,24,2002-07-20,2003
 a-nelly-featuring-keyy-rowland,Nelly Featuring Keyy Rowland,1,2002-07-27,2002-07-27,true
 a-nelly-featuring-p-diddy-murphy-lee,Nelly Featuring P. Diddy & Murphy Lee,23,2003-07-05,2003-12-27,true
 a-nelly-featuring-p-diddy-murphy-lee,Nelly Featuring P. Diddy  & Murphy Lee,1,2003-10-11,2003-10-11,false
-a-nelly-featuring-p-diddy-murphy-lee,Nelly Featuring P.Diddy & Murphy Lee,1,2003-10-04,2003-10-04,false
+a-nelly-featuring-pdiddy-murphy-lee,Nelly Featuring P.Diddy & Murphy Lee,1,2003-10-04,2003-10-04,true
 a-nelly-furtado,Nelly Furtado,66,2001-02-10,2003-12-13,true
 a-nelson,Nelson,51,1990-08-04,1995-07-15,true
 a-nelson-riddle-orchestra,Nelson Riddle & Orchestra,1,1971-03-13,1971-03-13,true
@@ -2472,14 +2471,14 @@ a-no-doubt-featuring-lasy-saw,No Doubt Featuring Lasy Saw,1,2002-11-30,2002-11-3
 a-no-mercy,No Mercy,49,1996-06-29,1997-12-27,true
 a-none-days,None Days,1,2000-12-09,2000-12-09,true
 a-norah-jones,Norah Jones,7,2002-11-16,2003-03-15,true
+a-nore,N.O.R.E.,1,2002-10-12,2002-10-12,true
 a-norman-connors,Norman Connors,9,1976-10-09,1976-12-04,true
 a-norman-greenbaum,Norman Greenbaum,1,1971-01-09,1971-01-09,true
 a-notorious-big,Notorious BIG,25,1997-09-13,1998-03-07,true
 a-nu-flavor,Nu Flavor,14,1997-11-29,1998-12-26,true
 a-nu-shooz,Nu Shooz,24,1986-04-05,1987-01-03,true
 a-nylons,Nylons,10,1987-06-13,1987-08-15,true
-a-o-jays,O'Jays,82,1972-08-12,1980-02-02,true
-a-o-jays,O' Jays,1,1974-06-22,1974-06-22,false
+a-o-jays,O' Jays,1,1974-06-22,1974-06-22,true
 a-o-town,O-Town,53,2000-12-16,2003-01-25,true
 a-o-town,O- Town,1,2002-12-07,2002-12-07,false
 a-oak-ridge-boys,Oak Ridge Boys,23,1981-06-06,1982-04-10,true
@@ -2488,6 +2487,7 @@ a-ocean,Ocean,13,1971-03-27,1972-01-01,true
 a-odyssey,Odyssey,11,1977-12-17,1978-12-23,true
 a-offspring,Offspring,32,1994-08-06,2001-01-06,true
 a-ohio-players,Ohio Players,66,1973-04-14,1979-11-03,true
+a-ojays,O'Jays,82,1972-08-12,1980-02-02,true
 a-oleta-adams,Oleta Adams,12,1991-02-02,1994-12-03,true
 a-olive,Olive,1,1998-01-10,1998-01-10,true
 a-oliver,Oliver,1,1978-04-01,1978-04-01,true
@@ -2525,16 +2525,13 @@ a-oxo,Oxo,6,1983-04-02,1983-05-07,true
 a-ozark-mountain-daredevils,Ozark Mountain Daredevils,17,1974-06-08,1977-07-02,true
 a-ozzy-osbourne,Ozzy Osbourne,7,1992-03-14,1992-04-25,true
 a-p-diddy,P. Diddy,1,2003-11-15,2003-11-15,true
-a-p-diddy-and-ginuwine-featuring-loon-mario-winans-and-tammy-ruggeri,"P. Diddy And Ginuwine Featuring Loon, Mario Winans, And Tammy Ruggeri`",10,2002-09-07,2002-11-09,true
-a-p-diddy-and-ginuwine-featuring-loon-mario-winans-and-tammy-ruggeri,"P. Diddy And Ginuwine Featuring Loon, Mario Winans, And Tammy Ruggeri",7,2002-07-27,2002-12-21,false
 a-p-diddy-featuring-ginuwine,P. Diddy Featuring Ginuwine,1,2002-11-16,2002-11-16,true
 a-p-diddy-featuring-ginuwine-loon,P. Diddy Featuring Ginuwine & Loon,3,2002-08-24,2002-11-30,true
 a-p-diddy-featuring-usher,P. Diddy Featuring Usher,1,2002-04-27,2002-04-27,true
-a-p-diddy-featuring-usher-and-loon,P. Diddy Featuring Usher And Loon,1,2002-12-28,2002-12-28,true
 a-p-diddy-featuring-usher-loon,P. Diddy Featuring Usher & Loon,16,2002-05-11,2002-08-31,true
-a-p-diddy-featuring-usher-loon,P.Diddy Featuring Usher & Loon,1,2002-05-04,2002-05-04,false
-a-p-m-dawn,P.M. Dawn,5,1993-01-09,1993-04-24,true
-a-p-o-d,P.O.D.,12,2002-03-09,2002-12-21,true
+a-p-diddy-featuring-usher-loon,P. Diddy Featuring Usher And Loon,1,2002-12-28,2002-12-28,false
+a-p-diddy-ginuwine-featuring-loon-mario-winans-tammy-ruggeri,"P. Diddy And Ginuwine Featuring Loon, Mario Winans, And Tammy Ruggeri`",10,2002-09-07,2002-11-09,true
+a-p-diddy-ginuwine-featuring-loon-mario-winans-tammy-ruggeri,"P. Diddy And Ginuwine Featuring Loon, Mario Winans, And Tammy Ruggeri",7,2002-07-27,2002-12-21,false
 a-pablo-cruise,Pablo Cruise,54,1977-06-11,1981-12-26,true
 a-pacific-gas-electric,Pacific Gas & Electric,7,1970-07-11,1975-07-05,true
 a-papa-roach,Papa Roach,3,2000-10-21,2000-11-04,true
@@ -2569,7 +2566,6 @@ a-patty-duke,Patty Duke,2,1970-08-15,1986-07-12,true
 a-patty-smyth,Patty Smyth,15,1993-01-16,1993-07-10,true
 a-patty-smyth-don-henley,Patty Smyth & Don Henley,2,1992-08-29,1994-08-13,true
 a-patty-smyth-with-don-henley,Patty Smyth with Don Henley,17,1992-08-08,1992-12-26,true
-a-paul-and-linda-mccartney,Paul and Linda McCartney,1,1971-10-09,1971-10-09,true
 a-paul-anka,Paul Anka,54,1970-09-12,1985-03-23,true
 a-paul-anka-odia-coates,Paul Anka & Odia Coates,7,1974-12-28,1975-09-27,true
 a-paul-anka-with-odia-coates,Paul Anka with Odia Coates,10,1974-11-30,1975-12-27,true
@@ -2579,6 +2575,7 @@ a-paul-hardcastle,Paul Hardcastle,9,1985-06-22,1987-02-07,true
 a-paul-humphrey-his-cool-aid-chemists,Paul Humphrey & His Cool Aid Chemists,5,1971-05-15,1971-06-26,true
 a-paul-humphries-his-cool-aid-chemists,Paul Humphries & His Cool Aid Chemists,2,1971-06-05,1971-06-12,true
 a-paul-linda-mccartney,Paul & Linda McCartney,15,1971-08-21,1981-07-04,true
+a-paul-linda-mccartney,Paul and Linda McCartney,1,1971-10-09,1971-10-09,false
 a-paul-mauriat,Paul Mauriat,5,1970-10-10,1981-09-19,true
 a-paul-mccartney,Paul McCartney,73,1971-03-13,1990-11-24,true
 a-paul-mccartney-michael-jackson,Paul McCartney & Michael Jackson,22,1983-10-15,1989-12-18,true
@@ -2603,21 +2600,22 @@ a-paula-cole,Paula Cole,68,1997-03-01,1999-05-22,true
 a-paula-cole-band,Paula Cole Band,5,1999-10-09,1999-11-06,true
 a-paulina-rubia,Paulina Rubia,1,2002-07-13,2002-07-13,true
 a-paulina-rubio,Paulina Rubio,10,2002-05-04,2002-07-06,true
+a-pdiddy-featuring-usher-loon,P.Diddy Featuring Usher & Loon,1,2002-05-04,2002-05-04,true
 a-peabo-bryson,Peabo Bryson,16,1984-06-30,2002-09-21,true
 a-peabo-bryson-regina-belle,Peabo Bryson & Regina Belle,15,1993-01-09,2001-01-06,true
 a-peabo-bryson-regine-belle,Peabo Bryson & Regine Belle,1,1994-01-01,1994-01-01,true
 a-peabo-bryson-roberta-flack,Peabo Bryson & Roberta Flack,16,1983-09-03,1983-12-31,true
 a-peach-union,Peach Union,11,1997-09-06,1997-12-27,true
-a-peaches-and-herb,Peaches and Herb,1,1978-04-15,1978-04-15,true
 a-peaches-herb,Peaches & Herb,39,1979-01-27,1987-01-24,true
+a-peaches-herb,Peaches and Herb,1,1978-04-15,1978-04-15,false
 a-pearl-jam,Pearl Jam,48,1993-12-04,2002-11-02,true
 a-pebbles,Pebbles,39,1988-02-27,1991-06-15,true
 a-pebbles-babyface,Pebbles & Babyface,1,1991-03-09,1991-03-09,true
 a-pebbles-featuring-babyface,Pebbles featuring Babyface,4,1991-01-26,1991-02-23,true
 a-pebbles-with-babyface,Pebbles with Babyface,1,1991-03-02,1991-03-02,true
 a-penguins,Penguins,2,1973-07-07,1975-04-05,true
-a-people-s-choice,People's Choice,10,1971-09-04,1975-11-22,true
-a-peoples-choice,Peoples Choice,2,1975-11-01,1975-11-08,true
+a-peoples-choice,People's Choice,10,1971-09-04,1975-11-22,true
+a-peoples-choice,Peoples Choice,2,1975-11-01,1975-11-08,false
 a-percy-faith,Percy Faith,3,1972-07-01,1980-07-12,true
 a-percy-faith-his-orchestra,Percy Faith & His Orchestra,1,1971-01-30,1971-01-30,true
 a-percy-faith-orchestra-with-felicia-sanders,Percy Faith Orchestra with Felicia Sanders,1,1976-07-03,1976-07-03,true
@@ -2674,13 +2672,15 @@ a-pink,pink,1,2001-11-03,2001-11-03,false
 a-pink-featuring-william-orbit,Pink Featuring William Orbit,7,2003-06-14,2003-08-02,true
 a-pink-floyd,Pink Floyd,38,1973-06-23,1999-08-28,true
 a-pink-lady,Pink Lady,3,1979-07-21,1979-08-04,true
-a-pipes-and-drum-royal-scots-dragoon,Pipes And Drum Royal Scots Dragoon,1,1972-08-05,1972-08-05,true
+a-pipes-drum-royal-scots-dragoon,Pipes And Drum Royal Scots Dragoon,1,1972-08-05,1972-08-05,true
 a-pipkins,Pipkins,6,1970-07-11,1975-07-05,true
 a-platters,Platters,6,1971-01-16,1975-10-04,true
 a-player,Player,32,1977-11-19,1980-03-15,true
 a-pm-dawn,PM Dawn,76,1991-10-19,1998-11-07,true
+a-pm-dawn,P.M. Dawn,5,1993-01-09,1993-04-24,false
 a-po-folks,Po' Folks,1,2002-11-23,2002-11-23,true
 a-poco,Poco,23,1979-02-10,1989-11-11,true
+a-pod,P.O.D.,12,2002-03-09,2002-12-21,true
 a-point-blank,Point Blank,2,1981-08-29,1981-09-05,true
 a-pointer-sisters,Pointer Sisters,178,1973-09-08,1990-07-04,true
 a-poison,Poison,82,1987-04-11,1993-03-20,true
@@ -2705,13 +2705,13 @@ a-pretenders,Pretenders,94,1980-04-12,2001-09-29,true
 a-pretty-poison,Pretty Poison,17,1987-10-31,1988-05-28,true
 a-primitive-radio-gods,Primitive Radio Gods,19,1996-07-20,1997-01-04,true
 a-prince,Prince,207,1979-12-08,2000-01-02,true
-a-prince-and-the-new-power-generation,Prince and the New Power Generation,1,1991-11-09,1991-11-09,true
 a-prince-featuring-sheena-easton,Prince featuring Sheena Easton,3,1989-11-18,1989-12-16,true
 a-prince-sheena-easton,Prince & Sheena Easton,1,1989-12-23,1989-12-23,true
-a-prince-the-n-p-g,Prince & The N.P.G.,21,1991-12-14,1994-01-01,true
-a-prince-the-n-p-g,Prince & The N.P.G,2,1992-01-11,1992-02-08,false
 a-prince-the-new-generation,Prince & The New Generation,1,1992-01-18,1992-01-18,true
 a-prince-the-new-power-generation,Prince & The New Power Generation,10,1991-09-28,1992-01-25,true
+a-prince-the-new-power-generation,Prince and the New Power Generation,1,1991-11-09,1991-11-09,false
+a-prince-the-npg,Prince & The N.P.G.,21,1991-12-14,1994-01-01,true
+a-prince-the-npg,Prince & The N.P.G,2,1992-01-11,1992-02-08,false
 a-prince-the-revoltion,Prince & The Revoltion,1,1984-11-03,1984-11-03,true
 a-prince-the-revolution,Prince & The Revolution,73,1984-08-11,1990-03-19,true
 a-prince-the-revolution-with-apollonia,Prince & The Revolution with Apollonia,4,1985-03-02,1985-04-06,true
@@ -2728,8 +2728,8 @@ a-puff-daddy-faith-evans,Puff Daddy & Faith Evans,22,1997-07-05,1997-11-29,true
 a-pure-prairie-league,Pure Prairie League,24,1975-04-12,1981-06-27,true
 a-q,Q,7,1977-04-09,1977-05-21,true
 a-qkumba-zoo,Qkumba Zoo,3,1996-10-19,1996-11-02,true
-a-quad-city-dj-s,Quad City DJ's,20,1996-07-13,1996-12-14,true
-a-quad-city-djs,Quad City DJs,4,1996-10-26,1997-01-04,true
+a-quad-city-djs,Quad City DJ's,20,1996-07-13,1996-12-14,true
+a-quad-city-djs,Quad City DJs,4,1996-10-26,1997-01-04,false
 a-quarterflash,Quarterflash,33,1981-11-07,1983-09-10,true
 a-queen,Queen,144,1975-03-29,1992-12-19,true
 a-queen-david-bowie,Queen & David Bowie,6,1981-12-05,1982-01-23,true
@@ -2742,7 +2742,6 @@ a-quincy-jones-featuring-james-ingram,Quincy Jones featuring James Ingram,4,1981
 a-quincy-jones-featuring-ray-charles-chaka-khan,Quincy Jones featuring Ray Charles & Chaka Khan,1,1989-12-23,1989-12-23,true
 a-quincy-jones-with-james-ingram,Quincy Jones with James Ingram,18,1981-10-03,1982-04-17,true
 a-r-dean-taylor,R. Dean Taylor,14,1970-09-19,1971-01-02,true
-a-r-e-m,R.E.M.,126,1987-10-17,2000-02-05,true
 a-r-kelley,R. Kelley,2,1994-04-09,1998-01-03,true
 a-r-kelly,R. Kelly,103,1994-03-05,2003-12-27,true
 a-r-kelly,R Kelly,14,1998-03-28,2001-03-24,false
@@ -2767,13 +2766,13 @@ a-ray-charles,Ray Charles,14,1970-08-29,1986-07-04,true
 a-ray-charles-orchestra,Ray Charles Orchestra,2,1971-05-15,1971-05-22,true
 a-ray-coniff,Ray Coniff,1,1971-05-08,1971-05-08,true
 a-ray-conniff,Ray Conniff,1,1973-01-27,1973-01-27,true
-a-ray-conniff-s-orchestra-chorus,Ray Conniff's Orchestra & Chorus,2,1971-12-25,1976-12-24,true
-a-ray-goodman-and-brown,"Ray, Goodman and Brown",1,1980-03-01,1980-03-01,true
+a-ray-conniffs-orchestra-chorus,Ray Conniff's Orchestra & Chorus,2,1971-12-25,1976-12-24,true
 a-ray-goodman-brown,"Ray, Goodman & Brown",18,1980-02-16,1989-05-13,true
+a-ray-goodman-brown,"Ray, Goodman and Brown",1,1980-03-01,1980-03-01,false
 a-ray-parker-jr,"Ray Parker, Jr.",67,1981-04-25,1990-11-24,true
 a-ray-parker-jr,"Ray Parker, Jr",1,1990-03-19,1990-03-19,false
-a-ray-parker-jr-and-raydio,"Ray Parker, Jr. And Raydio",1,1981-07-11,1981-07-11,true
 a-ray-parker-jr-raydio,"Ray Parker, Jr. & Raydio",19,1980-06-14,1982-01-02,true
+a-ray-parker-jr-raydio,"Ray Parker, Jr. And Raydio",1,1981-07-11,1981-07-11,false
 a-ray-price,Ray Price,12,1970-11-07,1971-02-06,true
 a-ray-sharp,Ray Sharp,1,1973-07-07,1973-07-07,true
 a-ray-stevens,Ray Stevens,31,1970-07-11,1979-06-09,true
@@ -2794,6 +2793,7 @@ a-redeye,Redeye,5,1970-12-26,1971-02-06,true
 a-rednex,Rednex,6,1995-04-01,1995-05-06,true
 a-regina,Regina,13,1986-07-19,1987-01-03,true
 a-regina-belle-peabo-bryson,Regina Belle & Peabo Bryson,1,1993-05-08,1993-05-08,true
+a-rem,R.E.M.,126,1987-10-17,2000-02-05,true
 a-rembrandt,Rembrandt,1,1991-03-09,1991-03-09,true
 a-rembrandts,Rembrandts,49,1991-03-02,2003-05-03,true
 a-reo-speedwagon,REO Speedwagon,111,1981-01-10,1992-04-25,true
@@ -2926,9 +2926,9 @@ a-rufus-featuring-chaka-khan,Rufus featuring Chaka Khan,28,1974-11-16,1978-06-10
 a-rufus-featuring-chaka-khan,Rufus Featuring Chaka Khan,12,1974-11-02,1977-04-09,false
 a-rufus-thomas,Rufus Thomas,12,1971-01-23,1971-10-09,true
 a-rufus-with-chaka-khan,Rufus with Chaka Khan,8,1978-05-27,1983-12-24,true
-a-run-d-m-c,Run D.M.C.,9,1986-08-16,1986-12-27,true
-a-run-d-m-c,Run-D.M.C.,7,1986-09-20,1987-01-10,false
-a-run-d-m-c,Run D.M.C,1,1987-01-03,1987-01-03,false
+a-run-dmc,Run D.M.C.,9,1986-08-16,1986-12-27,true
+a-run-dmc,Run-D.M.C.,7,1986-09-20,1987-01-10,false
+a-run-dmc,Run D.M.C,1,1987-01-03,1987-01-03,false
 a-runt,Runt,7,1970-12-26,1971-02-20,true
 a-rupert-holmes,Rupert Holmes,28,1979-11-10,1981-01-03,true
 a-rush,Rush,6,1982-10-09,1982-11-13,true
@@ -2936,10 +2936,6 @@ a-russ-irwin,Russ Irwin,3,1991-10-26,1991-11-09,true
 a-rusted-root,Rusted Root,1,1995-09-09,1995-09-09,true
 a-ryan-seacrest-busta-rhymes-featuring-mariah-carey-the-flipmode-squad,Ryan Seacrest/Busta Rhymes Featuring Mariah Carey & The Flipmode Squad,1,2003-09-06,2003-09-06,true
 a-s-club-7,S Club 7,20,2001-02-17,2003-11-08,true
-a-s-o-a-p,S.O.A.P.,8,1998-04-11,1998-06-06,true
-a-s-o-a-p,"S.O,A,P.",1,1998-04-25,1998-04-25,false
-a-s-o-s-band,S.O.S. Band,15,1980-06-28,1983-08-27,true
-a-s-o-u-l-system,S.O.U.L. System,7,1992-12-12,1993-02-06,true
 a-sa-fire,Sa-Fire,15,1989-03-18,1992-07-25,true
 a-sade,Sade,50,1985-03-30,1993-02-27,true
 a-saga,Saga,8,1983-01-29,1983-03-19,true
@@ -3008,8 +3004,8 @@ a-semisonic,Semisonic,24,1998-06-13,1999-01-02,true
 a-senorita,Senorita,1,2003-11-08,2003-11-08,true
 a-serena,Serena,1,1995-09-30,1995-09-30,true
 a-sergio-mendes,Sergio Mendes,23,1983-05-14,1986-06-14,true
-a-seven-and-the-sun,Seven And The Sun,9,2002-07-06,2002-08-31,true
 a-seven-mary-three,Seven Mary Three,1,1996-03-16,1996-03-16,true
+a-seven-the-sun,Seven And The Sun,9,2002-07-06,2002-08-31,true
 a-sewan-paul,Sewan Paul,1,2002-12-14,2002-12-14,true
 a-sgt-barry-sadler,Sgt. Barry Sadler,1,1976-10-02,1976-10-02,true
 a-shabba-ranks,Shabba Ranks,3,1991-11-30,1992-01-04,true
@@ -3017,8 +3013,8 @@ a-shaggy,Shaggy,54,1998-11-07,2003-05-31,true
 a-shaggy-janet,Shaggy & Janet,17,1998-10-31,1999-04-10,true
 a-shaggy-janet,Shaggy $ Janet,1,1999-01-23,1999-01-23,false
 a-shai,Shai,51,1992-10-31,1994-07-23,true
-a-shakespear-s-sister,Shakespear's Sister,21,1992-07-18,1993-01-30,true
-a-shakespeare-s-sister,Shakespeare's Sister,1,1992-08-29,1992-08-29,true
+a-shakespeares-sister,Shakespeare's Sister,1,1992-08-29,1992-08-29,true
+a-shakespears-sister,Shakespear's Sister,21,1992-07-18,1993-01-30,true
 a-shakira,Shakira,49,2001-11-10,2002-12-28,true
 a-shalamar,Shalamar,42,1977-04-16,1984-06-16,true
 a-shamen,Shamen,5,1992-02-08,1992-03-07,true
@@ -3058,14 +3054,14 @@ a-silver-connection,Silver Connection,1,1976-06-05,1976-06-05,true
 a-silver-convention,Silver Convention,27,1975-10-25,1979-10-20,true
 a-silverchair,Silverchair,1,1995-10-21,1995-10-21,true
 a-silvetti,Silvetti,3,1977-03-19,1977-04-16,true
-a-simon-and-garfunkel,Simon and Garfunkel,1,1971-05-01,1971-05-01,true
 a-simon-garfunkel,Simon & Garfunkel,48,1970-09-26,1988-05-07,true
+a-simon-garfunkel,Simon and Garfunkel,1,1971-05-01,1971-05-01,false
 a-simple-kind-of-life,Simple Kind Of Life,1,2000-07-15,2000-07-15,true
 a-simple-minds,Simple Minds,59,1985-03-23,1995-04-08,true
 a-simple-plan,Simple Plan,49,2003-01-11,2004-01-03,true
 a-simply-red,Simply Red,59,1986-05-10,1994-04-23,true
 a-simply-ree,Simply Ree,1,1989-07-01,1989-07-01,true
-a-sinead-o-connor,Sinead O'Connor,19,1990-03-24,2000-01-01,true
+a-sinead-oconnor,Sinead O'Connor,19,1990-03-24,2000-01-01,true
 a-singing-nun,Singing Nun,4,1970-09-05,1981-01-24,true
 a-sinuwine,Sinuwine,1,2002-02-02,2002-02-02,true
 a-siouxie-the-banshees,Siouxie & The Banshees,1,1991-10-12,1991-10-12,true
@@ -3093,7 +3089,7 @@ a-sly-the-family-stone,Sly & The Family Stone,41,1971-01-09,1982-03-13,true
 a-smash-mouth,Smash Mouth,116,1997-09-27,2003-09-06,true
 a-smash-mouth,Smash mOuth,1,2001-12-15,2001-12-15,false
 a-smashing-pumpkins,Smashing Pumpkins,33,1994-04-16,1999-08-14,true
-a-smilez-and-southstar,Smilez And Southstar,11,2003-02-08,2003-12-20,true
+a-smilez-southstar,Smilez And Southstar,11,2003-02-08,2003-12-20,true
 a-smithereens,Smithereens,13,1990-03-03,1992-04-18,true
 a-smokety-robinson,Smokety Robinson,1,1980-05-03,1980-05-03,true
 a-smokey-robinson,Smokey Robinson,81,1973-10-06,1988-07-04,true
@@ -3106,10 +3102,12 @@ a-sneaker,Sneaker,5,1981-12-19,1983-12-10,true
 a-sniff-n-the-tears,Sniff 'N' The Tears,7,1979-08-18,1979-10-13,true
 a-sniff-n-the-tears,Sniff 'N The Tears,1,1979-09-29,1979-09-29,false
 a-sniff-n-the-tears,Sniff N' The Tears,1,1979-09-22,1979-09-22,false
-a-snoop-dogg-featuring-pharrell-williams-and-uncle-charlie-wilson,Snoop Dogg Featuring Pharrell Williams And Uncle Charlie Wilson,9,2003-04-26,2003-06-21,true
+a-snoop-dogg-featuring-pharrell-williams-uncle-charlie-wilson,Snoop Dogg Featuring Pharrell Williams And Uncle Charlie Wilson,9,2003-04-26,2003-06-21,true
 a-snoop-doggy-dog,Snoop Doggy Dog,7,1993-11-13,1994-03-19,true
 a-snoop-doggy-dogg,Snoop Doggy Dogg,12,1994-01-08,1994-04-23,true
 a-snow,Snow,25,1993-02-20,1994-01-01,true
+a-so-a-p,"S.O,A,P.",1,1998-04-25,1998-04-25,true
+a-soap,S.O.A.P.,8,1998-04-11,1998-06-06,true
 a-sofia-shinas,Sofia Shinas,4,1992-10-17,1992-11-07,true
 a-soft-cell,Soft Cell,17,1982-05-22,1983-01-01,true
 a-soho,Soho,7,1990-10-13,1990-12-01,true
@@ -3118,19 +3116,21 @@ a-soluna,Soluna,12,2002-06-01,2002-08-24,true
 a-somethin-for-the-people,Somethin' For The People,9,1997-12-06,1998-02-14,true
 a-song-spinners,Song Spinners,1,1976-07-03,1976-07-03,true
 a-sonique,Sonique,22,2000-01-29,2000-12-30,true
-a-sonny-and-cher,Sonny and Cher,1,1971-12-04,1971-12-04,true
 a-sonny-bono,Sonny Bono,1,1984-05-19,1984-05-19,true
 a-sonny-charles,Sonny Charles,2,1983-01-22,1983-01-29,true
 a-sonny-cher,Sonny & Cher,28,1970-08-29,1981-10-24,true
+a-sonny-cher,Sonny and Cher,1,1971-12-04,1971-12-04,false
 a-sonny-james,Sonny James,3,1970-10-03,1980-07-05,true
 a-sophia-b-hawkins,Sophia B. Hawkins,4,1992-07-04,1996-03-30,true
 a-sophie-b-hawkins,Sophie B. Hawkins,65,1992-04-25,1999-07-03,true
 a-sophie-b-hawkins,Sophie B Hawkins,1,1998-08-08,1998-08-08,false
+a-sos-band,S.O.S. Band,15,1980-06-28,1983-08-27,true
 a-soul-4-real,Soul 4 Real,4,1995-05-06,1995-06-03,true
 a-soul-asylum,Soul Asylum,42,1993-06-19,1999-11-20,true
 a-soul-children,Soul Children,2,1974-03-23,1974-03-30,true
 a-soul-for-real,Soul For Real,22,1995-04-08,1995-12-23,true
 a-soul-ii-soul,Soul II Soul,24,1989-07-29,1990-11-24,true
+a-soul-system,S.O.U.L. System,7,1992-12-12,1993-02-06,true
 a-souldecision,SoulDecision,37,2000-07-01,2001-12-29,true
 a-soulsister,Soulsister,5,1989-10-14,1989-11-11,true
 a-soundgarden,Soundgarden,15,1994-07-16,1994-12-24,true
@@ -3153,7 +3153,7 @@ a-splender,Splender,15,2000-04-29,2000-08-05,true
 a-spyro-gyra,Spyro Gyra,7,1979-07-28,1979-09-15,true
 a-squeeze,Squeeze,14,1987-10-17,1988-02-20,true
 a-sr-71,SR-71,10,2000-10-14,2000-12-16,true
-a-ssmilez-and-southstar,SSmilez And Southstar,1,2003-03-29,2003-03-29,true
+a-ssmilez-southstar,SSmilez And Southstar,1,2003-03-29,2003-03-29,true
 a-st-paul,St. Paul,2,1990-08-18,1990-08-25,true
 a-stacey-q,Stacey Q,16,1986-08-16,1987-03-14,true
 a-stacie-orrico,Stacie Orrico,40,2003-03-08,2004-01-03,true
@@ -3179,8 +3179,8 @@ a-stars-on-45,Stars On 45,13,1981-05-02,1982-04-24,true
 a-starship,Starship,81,1985-09-28,2002-12-14,true
 a-starz,Starz,2,1977-04-30,1977-05-07,true
 a-statirsteps,Statirsteps,1,1975-07-05,1975-07-05,true
-a-stealer-s-wheel,Stealer's Wheel,1,1974-03-23,1974-03-23,true
 a-stealers-wheel,Stealers Wheel,13,1973-03-31,1974-03-16,true
+a-stealers-wheel,Stealer's Wheel,1,1974-03-23,1974-03-23,false
 a-steam,Steam,1,1981-11-21,1981-11-21,true
 a-stecy-lattisaw,Stecy Lattisaw,1,1980-11-15,1980-11-15,true
 a-steel-breeze,Steel Breeze,18,1982-09-18,1983-03-26,true
@@ -3193,7 +3193,7 @@ a-stephen-bishop,Stephen Bishop,37,1977-01-22,1983-08-27,true
 a-stephen-stills,Stephen Stills,10,1970-12-26,1972-08-05,true
 a-steppenwolf,Steppenwolf,2,1974-10-19,1989-02-04,true
 a-steppenwolfe,Steppenwolfe,1,1974-10-12,1974-10-12,true
-a-stereo-mc-s,Stereo MC's,21,1993-04-17,1993-12-25,true
+a-stereo-mcs,Stereo MC's,21,1993-04-17,1993-12-25,true
 a-stereos,Stereos,1,1973-07-07,1973-07-07,true
 a-steve-forbert,Steve Forbert,12,1980-01-12,1980-12-27,true
 a-steve-lawrence,Steve Lawrence,2,1980-11-22,1981-05-16,true
@@ -3265,9 +3265,6 @@ a-sylvester,Sylvester,15,1978-09-30,1979-05-12,true
 a-sylvia,Sylvia,22,1973-04-21,1982-12-04,true
 a-sypro-gyra,Sypro Gyra,1,1979-09-08,1979-09-08,true
 a-system,System,12,1987-05-16,1988-01-02,true
-a-t-a-t-u,T.A.T.U.,24,2003-01-04,2003-12-27,true
-a-t-g-sheppard,T.G. Sheppard,2,1981-05-16,1981-05-23,true
-a-t-pau,T'Pau,17,1987-06-06,1988-01-02,true
 a-t-rex,T. Rex,11,1972-01-29,1972-12-23,true
 a-ta-mara-the-seen,Ta Mara & The Seen,9,1985-11-30,1986-02-01,true
 a-taco,Taco,14,1983-07-23,1983-12-31,true
@@ -3285,6 +3282,7 @@ a-tane-cane,Tane Cane,1,1982-09-25,1982-09-25,true
 a-tanya-tucker,Tanya Tucker,2,1975-06-07,1975-06-14,true
 a-tara-kemp,Tara Kemp,28,1991-02-02,1991-12-28,true
 a-tasmin-archer,Tasmin Archer,12,1993-04-24,1993-12-25,true
+a-tatu,T.A.T.U.,24,2003-01-04,2003-12-27,true
 a-tavares,Tavares,54,1973-11-03,1983-01-15,true
 a-taylor-dayne,Taylor Dayne,109,1987-11-14,1997-02-01,true
 a-taylor-wayne,Taylor Wayne,1,1987-12-12,1987-12-12,true
@@ -3303,19 +3301,20 @@ a-tempos,Tempos,2,1973-07-07,1975-04-05,true
 a-temptations,Temptations,94,1970-07-11,2000-01-02,true
 a-ten-years-after,Ten Years After,2,1971-11-20,1971-11-27,true
 a-tennessee-ernie-ford,Tennessee Ernie Ford,2,1970-12-12,1972-07-01,true
-a-terence-trent-d-arby,Terence Trent D'Arby,29,1988-02-27,1993-10-09,true
-a-teri-desario-k-c,Teri DeSario & K.C.,8,1979-12-22,1980-04-05,true
-a-teri-desario-k-c,Teri DeSario & K.C,6,1980-01-12,1980-03-29,false
-a-teri-desario-kc,Teri DeSario & KC,1,1980-03-01,1980-03-01,true
-a-teri-desario-with-k-c,Teri DeSario with K.C.,1,1981-01-03,1981-01-03,true
+a-terence-trent-darby,Terence Trent D'Arby,29,1988-02-27,1993-10-09,true
+a-teri-desario-kc,Teri DeSario & K.C.,8,1979-12-22,1980-04-05,true
+a-teri-desario-kc,Teri DeSario & K.C,6,1980-01-12,1980-03-29,false
+a-teri-desario-kc,Teri DeSario & KC,1,1980-03-01,1980-03-01,false
+a-teri-desario-with-kc,Teri DeSario with K.C.,1,1981-01-03,1981-01-03,true
 a-terri-gibbs,Terri Gibbs,13,1981-02-28,1981-12-26,true
 a-terry-gilkyson,Terry Gilkyson,3,1973-07-07,1977-07-02,true
 a-terry-jacks,Terry Jacks,19,1974-02-09,1987-12-26,true
 a-terry-stafford,Terry Stafford,1,1970-09-19,1970-09-19,true
 a-tesla,Tesla,25,1989-11-18,1991-12-21,true
 a-tevin-campbell,Tevin Campbell,75,1991-02-09,1996-07-27,true
-a-tex-beneke-his-orchestra-roger-williams-don-charles-singing-dogs-ray-conniff-s-orchestra-chorus,"Tex Beneke & His Orchestra, Roger Williams, Don Charles Singing Dogs, Ray Conniff's Orchestra & Chorus",1,1973-12-22,1973-12-22,true
+a-tex-beneke-his-orchestra-roger-williams-don-charles-singing-dogs-ray-conniffs-orchestra-chorus,"Tex Beneke & His Orchestra, Roger Williams, Don Charles Singing Dogs, Ray Conniff's Orchestra & Chorus",1,1973-12-22,1973-12-22,true
 a-tex-williams,Tex Williams,2,1971-04-03,1980-07-19,true
+a-tg-sheppard,T.G. Sheppard,2,1981-05-16,1981-05-23,true
 a-thalia,Thalia,1,2003-08-23,2003-08-23,true
 a-thalia-featuring-50-cent,Thalia Featuring 50 Cent,1,2003-09-20,2003-09-20,true
 a-thalia-featuring-fat-joe,Thalia Featuring Fat Joe,14,2003-06-21,2003-10-04,true
@@ -3342,7 +3341,7 @@ a-the-first-time,The First Time,1,1991-03-09,1991-03-09,true
 a-the-jets,The Jets,4,1987-02-21,1988-06-11,true
 a-the-monkeys,The Monkeys,1,2000-01-02,2000-01-02,true
 a-the-mysterians,? & The Mysterians,2,1971-10-30,1981-07-18,true
-a-the-nortorious-b-i-g-featuring-puff-daddy-mase,The Nortorious B.I G. Featuring Puff Daddy & Mase,1,1998-12-26,1998-12-26,true
+a-the-nortorious-bi-g-featuring-puff-daddy-mase,The Nortorious B.I G. Featuring Puff Daddy & Mase,1,1998-12-26,1998-12-26,true
 a-the-party,The Party,6,1992-01-04,1992-02-08,true
 a-the-seekers,The Seekers,1,1987-03-07,1987-03-07,true
 a-the-storm,The Storm,4,1992-01-11,1992-02-01,true
@@ -3421,7 +3420,7 @@ a-tonic,Tonic,41,1997-07-05,1998-12-26,true
 a-tonly-orlando-dawn,Tonly Orlando & Dawn,1,1974-10-26,1974-10-26,true
 a-tony-bennett,Tony Bennett,1,1971-02-06,1971-02-06,true
 a-tony-bennett-johnny-mathis-jose-feliciano-jackson-five-nat-king-cole,"Tony Bennett, Johnny Mathis, Jose Feliciano, Jackson Five & Nat King Cole",1,1973-12-22,1973-12-22,true
-a-tony-camillo-s-bazuka,Tony Camillo's Bazuka,9,1975-06-07,1975-12-27,true
+a-tony-camillos-bazuka,Tony Camillo's Bazuka,9,1975-06-07,1975-12-27,true
 a-tony-carey,Tony Carey,9,1984-04-07,1984-07-21,true
 a-tony-orlando-dawn,Tony Orlando & Dawn,42,1973-12-01,1979-09-08,true
 a-tony-rich,Tony Rich,1,1998-06-13,1998-06-13,true
@@ -3436,6 +3435,7 @@ a-tornadoes,Tornadoes,3,1970-10-10,1980-11-22,true
 a-toto,Toto,103,1978-11-11,1991-02-23,true
 a-tower-of-power,Tower Of Power,19,1972-08-26,1974-09-14,true
 a-toya,Toya,37,2001-08-11,2002-12-28,true
+a-tpau,T'Pau,17,1987-06-06,1988-01-02,true
 a-tracey-ullman,Tracey Ullman,9,1984-03-17,1984-05-26,true
 a-tracie-spencer,Tracie Spencer,14,1991-01-26,1991-12-28,true
 a-tracy-chapman,Tracy Chapman,36,1988-07-16,2001-11-10,true
@@ -3443,7 +3443,7 @@ a-tracy-ullman,Tracy Ullman,3,1984-03-31,1984-12-29,true
 a-train,Train,81,1999-08-28,2003-12-20,true
 a-trammps,Trammps,21,1976-02-21,1979-07-07,true
 a-trapt,Trapt,18,2003-08-23,2004-01-03,true
-a-travis-and-bob,Travis And Bob,1,1973-07-07,1973-07-07,true
+a-travis-bob,Travis And Bob,1,1973-07-07,1973-07-07,true
 a-travis-wammack,Travis Wammack,1,1975-08-16,1975-08-16,true
 a-travis-wommack,Travis Wommack,1,1975-08-09,1975-08-09,true
 a-trey-lenz,Trey Lenz,1,1992-10-31,1992-10-31,true
@@ -3471,8 +3471,6 @@ a-tymes,Tymes,8,1974-09-07,1981-01-10,true
 a-tyrese,Tyrese,25,1999-05-01,2003-12-20,true
 a-tyrone-davis,Tyrone Davis,8,1971-01-02,1976-11-20,true
 a-u-krew,U-Krew,6,1990-04-07,1990-05-12,true
-a-u-n-v,U.N.V.,3,1993-08-21,1993-09-04,true
-a-u-s-a-for-africa,U.S.A. For Africa,1,1989-12-18,1989-12-18,true
 a-u2,U2,178,1984-12-01,2003-09-20,true
 a-ub-40,UB 40,1,1984-03-24,1984-03-24,true
 a-ub40,UB40,59,1984-03-17,1995-03-25,true
@@ -3484,12 +3482,14 @@ a-uncle-sam,Uncle Sam,13,1998-02-07,1998-12-26,true
 a-undisputed-truth,Undisputed Truth,15,1971-07-31,1974-10-05,true
 a-union-gap,Union Gap,1,1972-09-30,1972-09-30,true
 a-unknown-artist,Unknown Artist,12,1979-04-21,1997-12-06,true
+a-unv,U.N.V.,3,1993-08-21,1993-09-04,true
 a-urban-dance-squad,Urban Dance Squad,2,1991-02-16,1991-02-23,true
 a-urge-overkill,Urge Overkill,1,1994-12-17,1994-12-17,true
 a-uriah-heep,Uriah Heep,2,1972-09-16,1972-09-23,true
 a-us-3,US 3,1,1994-04-09,1994-04-09,true
 a-us3,US3,19,1994-01-08,1994-12-31,true
 a-usa-for-africa,USA For Africa,23,1985-03-23,2001-09-29,true
+a-usa-for-africa,U.S.A. For Africa,1,1989-12-18,1989-12-18,false
 a-usher,Usher,107,1997-10-25,2002-12-28,true
 a-usher,usher,3,1998-12-26,2002-06-22,false
 a-utopia,Utopia,5,1980-03-29,1980-04-26,true
@@ -3597,8 +3597,8 @@ a-wilson-phillips,Wilson Phillips,87,1990-03-31,1995-03-11,true
 a-wilson-pickett,Wilson Pickett,37,1970-07-11,1975-07-05,true
 a-wilton-place-street-band,Wilton Place Street Band,7,1977-03-12,1977-04-23,true
 a-wing-a-prayer-fife-drum-corps,Wing & A Prayer Fife & Drum Corps,8,1975-12-20,1976-12-25,true
+a-wing-a-prayer-fife-drum-corps,Wing And A Prayer Fife And Drum Corps,2,1976-01-10,1976-01-17,false
 a-wing-a-prayer-fife-drump-corps,Wing & A Prayer Fife & Drump Corps,1,1976-01-31,1976-01-31,true
-a-wing-and-a-prayer-fife-and-drum-corps,Wing And A Prayer Fife And Drum Corps,2,1976-01-10,1976-01-17,true
 a-winger,Winger,34,1989-04-08,1991-09-07,true
 a-wings,Wings,124,1972-03-25,1982-06-26,true
 a-wiseguys,Wiseguys,13,2001-07-21,2001-12-22,true
@@ -3614,15 +3614,15 @@ a-yaki-da,Yaki-Da,9,1995-06-03,1995-12-23,true
 a-yarbrough-peoples,Yarbrough & Peoples,7,1981-03-14,1981-04-25,true
 a-yes,Yes,44,1971-12-04,1990-09-02,true
 a-yogi-yorgesson,Yogi Yorgesson,2,1971-12-25,1973-12-22,true
-a-young-m-c,Young M.C.,6,1989-10-21,1989-12-02,true
-a-young-m-c,Young M.C..,1,1989-11-25,1989-11-25,false
-a-young-mc,Young MC,3,1989-09-30,1989-10-14,true
+a-young-mc,Young M.C.,6,1989-10-21,1989-12-02,true
+a-young-mc,Young MC,3,1989-09-30,1989-10-14,false
+a-young-mc,Young M.C..,1,1989-11-25,1989-11-25,false
 a-young-rascals,Young Rascals,4,1971-05-01,1981-08-22,true
 a-youngbloods,Youngbloods,1,1989-05-27,1989-05-27,true
 a-yvonne-elliman,Yvonne Elliman,48,1971-05-01,1980-08-23,true
 a-yvonne-williams,Yvonne Williams,1,1979-12-08,1979-12-08,true
-a-zager-and-evans,Zager and Evans,2,1973-04-07,1990-07-28,true
 a-zager-evans,Zager & Evans,6,1970-11-21,1981-11-07,true
+a-zager-evans,Zager and Evans,2,1973-04-07,1990-07-28,false
 a-zapp-roger,Zapp & Roger,4,1993-12-04,1994-01-08,true
 a-zhane,Zhane,32,1993-10-09,1995-01-28,true
 a-ziggy-marley-the-melody-makers,Ziggy Marley & The Melody Makers,1,1988-07-09,1988-07-09,true
