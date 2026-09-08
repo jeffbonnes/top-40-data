@@ -4,3 +4,12 @@ This contains a list of all songs played on American Top 40 (the Casey era) and 
 the MP3s of [American Top 40 (70s & 80s)](http://www.charismusicgroup.com/Calendar.htm) and [Caseys Top 40](http://www.charismusicgroup.com/CT40_calendar.htm) purchased from [Charis Music Group](http://www.charismusicgroup.com/).
 
 There may be mistakes so please feel free to contibute to help clean it up.
+
+## Files
+
+- `allSongs.csv` — weekly appearance log as tagged on the original MP3s (raw title/artist strings)
+- `shows.json` — one record per show date
+- `artists.csv` / `artist_aliases.csv` — one row per artist after mechanical clustering (case, spacing, punctuation). Aliases map raw MP3 spellings to that artist
+- `songs.csv` / `song_aliases.csv` — one row per song after the same clustering. Aliases map raw title+artist strings to that song
+
+Canonical names are the spelling that appears on the most weeks. `&` vs `and`, leading `The`, and featured-credit wording are not merged yet.
