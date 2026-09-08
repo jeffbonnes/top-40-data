@@ -1,0 +1,379 @@
+keep_id,merge_id,keep_title,merge_title,artist,spotify_track_id,reason
+s-because-you-loved-me--celine-dion,s-because-you-love-me--celine-dion,Because You Loved Me,Because You Love Me,Celine Dion,4WrUZTGFXeZNxpRDKU18Y1,spotify-same-track
+s-the-living-years--mike-the-mechanics,s-living-years--mike-the-mechanics,The Living Years,Living Years,Mike & The Mechanics,7tJnjRY2js0yXtNUWE4fgF,spotify-same-track
+s-the-power-of-love--celine-dion,s-power-of-love--celine-dion,The Power Of Love,Power Of Love,Celine Dion,5kK1Iru9ogP3Iy1zsANU1n,spotify-same-track
+s-december-1963-oh-what-a-night--four-seasons,s-december-63-oh-what-a-night--four-seasons,"December, 1963 (Oh, What A Night)",December '63 (Oh What A Night),Four Seasons,1hQFF33xi8ruavZNyovtUN,spotify-same-track
+s-back-2-good--matchbox-20,s-back-to-good--matchbox-20,Back 2 Good,Back To Good,Matchbox 20,64XSAtXpCJUmadm3fkpH4z,spotify-same-track
+s-as-long-as-you-love-me--backstreet-boys,s-as-long-a-you-love-me--backstreet-boys,As Long As You Love Me,As Long A You Love Me,Backstreet Boys,00WvmRXTkPBZNhhRK3xfdy,spotify-same-track
+s-walkin-on-the-sun--smash-mouth,s-walking-on-the-sun--smash-mouth,Walkin' On The Sun,Walking On The Sun,Smash Mouth,4TQeNHx85xcP9YRkvJC6K1,spotify-same-track
+s-steal-my-sunshine--len,s-steal-my-sunshin--len,Steal My Sunshine,Steal My Sunshin,Len,4agp6oHofabdUedr0B1krj,spotify-same-track
+s-tearin-up-my-heart--n-sync,s-tear-in-up-my-heart--n-sync,Tearin' Up My Heart,Tear In Up My Heart,N Sync,73q3FpQVXWk5eSUnyo83E4,spotify-same-track
+s-baby-i-love-your-way--big-mountain,s-baby-i-love-you-way--big-mountain,"Baby, I Love Your Way","Baby, I Love You Way",Big Mountain,2le9fblYnfoLr9dkZIsJUa,spotify-same-track
+s-i-wanna-b-with-u--fun-factory,s-i-wanna-be-with-u--fun-factory,I Wanna B With U,I Wanna Be With U,Fun Factory,21ppXSj8KOGXWmLu35tKMd,spotify-same-track
+s-hurts-so-good--john-cougar,s-hurt-so-good--john-cougar,Hurts So Good,Hurt So Good,John Cougar,67eX1ovaHyVPUinMHeUtIM,spotify-same-track
+s-hey-leonardo-she-likes-me-for-me--blessid-union-of-souls,s-hey-leonard-she-likes-me-for-me--blessid-union-of-souls,Hey Leonardo (She Likes Me For Me),Hey Leonard (She Likes Me For Me),Blessid Union Of Souls,28Wn8iIMnBiZ60V5HkQyFm,spotify-same-track
+s-i-love-rock-n-roll--joan-jett-the-blackhearts,s-i-love-rock-and-roll--joan-jett-the-blackhearts,I Love Rock 'N' Roll,I Love Rock And Roll,Joan Jett & The Blackhearts,4jTqsgDaffdNH0BMBwhjFv,spotify-same-track
+s-dont-let-me-get-me--pink,s-dont-le-me-get-me--pink,Don't Let Me Get Me,Don't Le Me Get Me,Pink,1BfRdnfPYrni7zj4ANodBX,spotify-same-track
+s-jessies-girl--rick-springfield,s-jesses-girl--rick-springfield,Jessie's Girl,Jesse's Girl,Rick Springfield,5RsUlxLto4NZbhJpqJbHfN,spotify-same-track
+s-breathe--faith-hill,s-breath--faith-hill,Breathe,Breath,Faith Hill,3y4LxiYMgDl4RethdzpmNe,spotify-same-track
+s-cats-in-the-cradle--harry-chapin,s-the-cats-in-the-cradle--harry-chapin,Cat's In The Cradle,The Cat's In The Cradle,Harry Chapin,2obblQ6tcePeOEVJV6nEGD,spotify-same-track
+s-allison-road--gin-blossoms,s-alison-road--gin-blossoms,Allison Road,Alison Road,Gin Blossoms,1HC74E8tthM7RQn1wuFXU7,spotify-same-track
+s-place-in-this-world--michael-w-smith,s-place-in-the-world--michael-w-smith,Place In This World,Place In The World,Michael W. Smith,5EFy628DSPL8FpuOLavfCl,spotify-same-track
+s-run-away--real-mccoy,s-runaway--real-mccoy,Run Away,Runaway,Real McCoy,2eXEzzZH5lqopZ5XgActM0,spotify-same-track
+s-i-love-the-night-life--alicia-bridges,s-i-love-the-nightlife--alicia-bridges,I Love The Night Life,I Love The Nightlife,Alicia Bridges,3ChXTNUIdmlFStxCtM3Q6a,spotify-same-track
+s-dont-go-breaking-my-heart--elton-john-kiki-dee,s-dont-go-breakin-my-heart--elton-john-kiki-dee,Don't Go Breaking My Heart,Don't Go Breakin' My Heart,Elton John & Kiki Dee,7HW5WIw7ZgZORCzUxv5gW5,spotify-same-track
+s-black-balloon--goo-goo-dolls,s-black-ballon--goo-goo-dolls,Black Balloon,Black Ballon,Goo Goo Dolls,5zmaypMaWb21FUGBxbw8hT,spotify-same-track
+s-someone-to-call-my-lover--janet,s-someone-to-cal-my-lover--janet,Someone To Call My Lover,Someone to Cal My Lover,Janet,43zr9kKkeiQrshvYuvNtfM,spotify-same-track
+s-any-time-any-place--janet-jackson,s-anytime-any-place--janet-jackson,"Any Time, Any Place",Anytime Any Place,Janet Jackson,2yOm4lN7aTygtXanJFNFWU,spotify-same-track
+s-love-takes-time--mariah-carey,s-love-take-time--mariah-carey,Love Takes Time,Love Take Time,Mariah Carey,48l7PNpT2fBoT4cdLW6EzP,spotify-same-track
+s-dont-think-im-not--kandi,s-i-dont-think-im-not--kandi,Don't Think I'm Not,I Don't Think I'm Not,Kandi,487Dyzs7Xbbk4hIWYyYT80,spotify-same-track
+s-the-first-time-ever-i-saw-your-face--roberta-flack,s-first-time-ever-i-saw-your-face--roberta-flack,The First Time Ever I Saw Your Face,First Time Ever I Saw Your Face,Roberta Flack,0SxFyA4FqmEQqZVuAlg8lf,spotify-same-track
+s-candy-man--sammy-davis-jr,s-the-candy-man--sammy-davis-jr,Candy Man,The Candy Man,"Sammy Davis, Jr.",5X3XrHlCFVGqNKpGp85xVC,spotify-same-track
+s-when-the-going-gets-tough-the-tough-get-going--billy-ocean,s-when-the-going-get-tough-the-tough-get-going--billy-ocean,"When The Going Gets Tough, The Tough Get Going","When The Going Get Tough, The Tough Get Going",Billy Ocean,5UU5FbITNm5OunvHQdsKME,spotify-same-track
+s-how-am-i-supposed-to-live-without-you--michael-bolton,s-how-am-i-suppose-to-live-without-you--michael-bolton,How Am I Supposed To Live Without You,How Am I Suppose To Live Without You,Michael Bolton,3RMeOetCdXttthQK0clPuz,spotify-same-track
+s-said-i-loved-youbut-i-lied--michael-bolton,s-said-i-loved-you-but-i-lied--michael-bolton,Said I Loved You...But I Lied,Said I Loved you But I Lied,Michael Bolton,2nfMrwg3aRhSAv4HX7IzJL,spotify-same-track
+s-somewhere-out-there--our-lady-peace,s-somewhere-ou-there--our-lady-peace,Somewhere Out There,Somewhere Ou There,Our Lady Peace,6fQJg7MdQssgZJDhTJtFtd,spotify-same-track
+s-nothing-compares-2-u--sinead-oconnor,s-nothing-compares-to-u--sinead-oconnor,Nothing Compares 2 U,Nothing Compares To U,Sinead O'Connor,5GHY1DFWKz3Prg2V0Iodqo,spotify-same-track
+s-the-rubberband-man--spinners,s-rubberband-man--spinners,The Rubberband Man,Rubberband Man,Spinners,13Mzsb8VzRSZ5w3pM48cn6,spotify-same-track
+s-no-more-baby-ima-do-right--3lw,s-no-more-baby-im-do-right--3lw,No More (Baby I'ma Do Right),No More (Baby I'm Do Right),3LW,5zn1hpm9N0ylKB7kOtpCw2,spotify-same-track
+s-sexual-li-da-di--amber,s-sexual-li-dadi--amber,Sexual (Li Da Di),Sexual (Li DaDi),Amber,5yRvJXuUOPuXrT6VxiewXk,spotify-same-track
+s-here-comes-the-hotstepper--ini-kamoze,s-here-comes-the-hot-stepper--ini-kamoze,Here Comes The Hotstepper,Here Comes The Hot Stepper,Ini Kamoze,1G88BbuMts7HC0nHGoHmhv,spotify-same-track
+s-whats-going-on--marvin-gaye,s-whats-goin-on--marvin-gaye,What's Going On,What's Goin' On,Marvin Gaye,3Um9toULmYFGCpvaIPFw7l,spotify-same-track
+s-loves-me-like-a-rock--paul-simon,s-love-me-like-a-rock--paul-simon,Loves Me Like A Rock,Love Me Like A Rock,Paul Simon,5F4ksIKmuXEtgBf6SfEQRr,spotify-same-track
+s-the-wreck-of-the-edmund-fitzgerald--gordon-lightfoot,s-wreck-of-the-edmund-fitzgerald--gordon-lightfoot,The Wreck Of The Edmund Fitzgerald,Wreck Of The Edmund Fitzgerald,Gordon Lightfoot,536L9C0N7vhYdibCJx3cI2,spotify-same-track
+s-the-heart-of-rock-n-roll--huey-lewis-the-news,s-the-heart-of-rock-and-roll--huey-lewis-the-news,The Heart Of Rock 'N' Roll,The Heart Of Rock And Roll,Huey Lewis & The News,0o4e5Tt4vorx2012FrGIjV,spotify-same-track
+s-blowin-me-up-with-her-love--jc-chasez,s-blowin-me-up-with-he-love--jc-chasez,Blowin' Me Up (With Her Love),Blowin' Me Up (With He Love),J.C. Chasez,5nOMJVZ4rsY5PpYiKD15BS,spotify-same-track
+s-carry-on-wayward-son--kansas,s-carry-on-wayward-song--kansas,Carry On Wayward Son,Carry On Wayward Song,Kansas,4DMKwE2E2iYDKY01C335Uw,spotify-same-track
+s-your-wildest-dreams--moody-blues,s-you-wildest-dreams--moody-blues,Your Wildest Dreams,You Wildest Dreams,Moody Blues,1T4iwEA2ySieXjWxjiMVWs,spotify-same-track
+s-if-ever-youre-in-my-arms-again--peabo-bryson,s-if-ever-your-in-my-arms-again--peabo-bryson,If Ever You're In My Arms Again,If Ever Your In My Arms Again,Peabo Bryson,6zWSB11sqCRMTAuWYkccCt,spotify-same-track
+s-no-more-baby-ima-do-right--3lw,s-mo-more-baby-ima-do-right--3lw,No More (Baby I'ma Do Right),Mo More (Baby I'ma Do Right),3LW,5zn1hpm9N0ylKB7kOtpCw2,spotify-same-track
+s-secret-lovers--atlantic-starr,s-secret-lover--atlantic-starr,Secret Lovers,Secret Lover,Atlantic Starr,4nKPgKXfFiPW7cNex5oDtt,spotify-same-track
+s-loverboy--billy-ocean,s-lover-boy--billy-ocean,Loverboy,Lover Boy,Billy Ocean,1rG2EZw9GJuBPleLhS64sn,spotify-same-track
+s-lookin-out-my-back-door--creedence-clearwater-revival,s-lookin-out-my-backdoor--creedence-clearwater-revival,Lookin' Out My Back Door,Lookin' Out My Backdoor,Creedence Clearwater Revival,1YqJSpIxdavjQ8BxAttU0r,spotify-same-track
+s-one-of-these-nights--eagles,s-one-of-these-night--eagles,One Of These Nights,One Of These Night,Eagles,608xszaAxVh4m7NcKJiAbF,spotify-same-track
+s-sunshine-on-my-shoulder--john-denver,s-sunshine-on-my-shoulders--john-denver,Sunshine On My Shoulder,Sunshine On My Shoulders,John Denver,3m8lTUL5GxGUNSaycI77ND,spotify-same-track
+s-st-elmos-fire-man-in-motion--john-parr,s-st-elmos-fire-a-man-in-motion--john-parr,St. Elmo's Fire (Man In Motion),St. Elmo's Fire (A Man In Motion),John Parr,1A2PWRltFrX8iB8IP3CUgo,spotify-same-track
+s-dancing-on-the-ceiling--lionel-richie,s-dancing-on-the-celing--lionel-richie,Dancing On The Ceiling,Dancing On The Celing,Lionel Richie,0snPJPxkk0MbTc0xeUvAPt,spotify-same-track
+s-ill-be-loving-you-forever--new-kids-on-the-block,s-ill-be-lovin-you-forever--new-kids-on-the-block,I'll Be Loving You Forever,I'll Be Lovin' You Forever,New Kids On The Block,1cy5US2dffz6QGBAIzOGkq,spotify-same-track
+s-telefone-long-distance-love-affair--sheena-easton,s-telefone-long-distance-long-affair--sheena-easton,Telefone (Long Distance Love Affair),Telefone (Long Distance Long Affair),Sheena Easton,1RYbxVnY5726RJwJbg9Z8Q,spotify-same-track
+s-change-your-mind--sister-hazel,s-change-you-mind--sister-hazel,Change Your Mind,Change You Mind,Sister Hazel,3PuoEoC2QYXUJPk1DObFsU,spotify-same-track
+s-u-dont-have-to-call--usher,s-u-dont-have-to-cal--usher,U Don't Have To Call,U Don't Have To Cal,Usher,5PCJldueshnwqQVjS16543,spotify-same-track
+s-mr-vain--culture-beat,s-mrvain--culture-beat,Mr. Vain,Mr.Vain,Culture Beat,2rTYgHxgcndkUrRoU7x0Sv,spotify-same-track
+s-dont-stop-til-you-get-enough--michael-jackson,s-dont-stop-till-you-get-enough--michael-jackson,Don't Stop 'Til You Get Enough,Don't Stop Till You Get Enough,Michael Jackson,46eu3SBuFCXWsPT39Yg3tJ,spotify-same-track
+s-the-second-time-around--shalamar,s-second-time-around--shalamar,The Second Time Around,Second Time Around,Shalamar,6yh8yf1jpPrTMA5cezYpbi,spotify-same-track
+s-lovergirl--teena-marie,s-lover-girl--teena-marie,Lovergirl,Lover Girl,Teena Marie,13xKh7WqwxzEFYhYCJJwHg,spotify-same-track
+s-swing-swing--all-american-rejects,s-swing-swin--all-american-rejects,Swing Swing,Swing Swin,All-American Rejects,003FTlCpBTM4eSqYSWPv4H,spotify-same-track
+s-no-more-i-love-yous--annie-lennox,s-no-more-i-love-you--annie-lennox,No More 'I Love You's',No More I Love You,Annie Lennox,2Pn5gvVioma5LHPxgEBBmD,spotify-same-track
+s-whos-zoomin-who--aretha-franklin,s-whos-zoomi-who--aretha-franklin,Who's Zoomin' Who,Who's Zoomi ' Who,Aretha Franklin,2kDMh0Imubeo6BkV1mY7vm,spotify-same-track
+s-the-boys-of-summer--ataris,s-the-boys-of-summe--ataris,The Boys Of Summer,The Boys Of Summe,Ataris,5BmagRD7Thki6O1zZwbxBy,spotify-same-track
+s-i-just-cant-help-believing--bj-thomas,s-i-just-cant-help-believin--bj-thomas,I Just Can't Help Believing,I Just Can't Help Believin',B.J. Thomas,0DIF85F0ZDQLTUfFn8NJxM,spotify-same-track
+s-you-aint-seen-nothing-yet--bachman-turner-overdrive,s-you-aint-seen-nothin-yet--bachman-turner-overdrive,You Ain't Seen Nothing Yet,You Ain't Seen Nothin' Yet,Bachman-Turner Overdrive,0HOrDVS349XFcpCYsO2hAP,spotify-same-track
+s-end-of-the-innocence--don-henley,s-the-end-of-the-innocence--don-henley,End Of The Innocence,The End Of The Innocence,Don Henley,2vny7GArzMVheG4Ovd7Bbk,spotify-same-track
+s-think-im-in-love--eddie-money,s-i-think-im-in-love--eddie-money,Think I'm In Love,I Think I'm In Love,Eddie Money,6mJQe0vTIojlxwyMwwy6YR,spotify-same-track
+s-the-loco-motion--grand-funk,s-loco-motion--grand-funk,The Loco-Motion,Loco-Motion,Grand Funk,6saMwrHYHbgSm8WiAbH5RV,spotify-same-track
+s-meet-me-half-way--kenny-loggins,s-meet-me-halfway--kenny-loggins,Meet Me Half Way,Meet Me Halfway,Kenny Loggins,5CdX4HXMRxyldTVxXDrzSA,spotify-same-track
+s-ive-been-thinking-about-you--londonbeat,s-i-been-thinking-about-you--londonbeat,I've Been Thinking About You,I Been Thinking About You,Londonbeat,3FH8EmgtPmFUa1MDkrASu1,spotify-same-track
+s-roll-out-my-business--ludacris,s-rollout-my-business--ludacris,Roll Out (My Business),Rollout (My Business),Ludacris,4SyadrABZJIjeND1HPJS31,spotify-same-track
+s-i-can-only-imagine--mercyme,s-i-can-only-imagin--mercyme,I Can Only Imagine,I Can Only Imagin,Mercyme,1G5S1rEr4L57ftizRHcYDP,spotify-same-track
+s-cum-on-feel-the-noize--quiet-riot,s-cum-on-feel-the-noise--quiet-riot,Cum On Feel The Noize,Cum On Feel The Noise,Quiet Riot,3vV3cr2TpPqFk07zxYUbla,spotify-same-track
+s-lion-sleeps-tonight--robert-john,s-the-lion-sleeps-tonight--robert-john,Lion Sleeps Tonight,The Lion Sleeps Tonight,Robert John,1FWIlcATRGvq2b7A4R0hXq,spotify-same-track
+s-the-sweetest-taboo--sade,s-sweetest-taboo--sade,The Sweetest Taboo,Sweetest Taboo,Sade,0sKfhhj6hYyJIXnTiZV9vf,spotify-same-track
+s-naughty-girls-need-love-too--samantha-fox,s-naughty-girls-need-love-to--samantha-fox,Naughty Girls (Need Love Too),Naughty Girls (Need Love To),Samantha Fox,4FGAOmf2vxT7FF8w2vL6R6,spotify-same-track
+s-tears-of-a-clown--smokey-robinson-the-miracles,s-the-tears-of-a-clown--smokey-robinson-the-miracles,Tears Of A Clown,The Tears Of A Clown,Smokey Robinson & The Miracles,4Dq749x2QP6OXTURJ9GGY8,spotify-same-track
+s-damn-i-wish-i-was-your-lover--sophie-b-hawkins,s-damn-i-wish-i-was-your-love--sophie-b-hawkins,"Damn, I Wish I Was Your Lover",Damn I Wish I Was Your Love,Sophie B. Hawkins,7kmfQ2QHwGqRCxVHDv5mzo,spotify-same-track
+s-send-one-your-love--stevie-wonder,s-send-one-you-love--stevie-wonder,Send One Your Love,Send One You Love,Stevie Wonder,3GcHkmz4horYIEPYvdB0xF,spotify-same-track
+s-the-logical-song--supertramp,s-logical-song--supertramp,The Logical Song,Logical Song,Supertramp,5Z4EgTCCoObfO1WfrvrQ9v,spotify-same-track
+s-couldve-been--tiffany,s-couldbe-been--tiffany,Could've Been,Could'be Been,Tiffany,1xvGuRbLxTkpb5UdUG7HME,spotify-same-track
+s-the-night-the-lights-went-out-in-georgia--vicki-lawrence,s-the-night-the-light-went-out-in-georgia--vicki-lawrence,The Night The Lights Went Out In Georgia,The Night The Light Went Out In Georgia,Vicki Lawrence,4ZObql2ASJn1bvasBzjlyI,spotify-same-track
+s-a-womans-worth--alicia-keys,s-a-womanss-worth--alicia-keys,A Woman's Worth,A Womans's Worth,Alicia Keys,0rimetBQIYXE3uMCbuXBUa,spotify-same-track
+s-the-beach-boys-medley--beach-boys,s-beach-boys-medley--beach-boys,The Beach Boys Medley,Beach Boys Medley,Beach Boys,4u0qq5yZ4KkMzulZPW9igE,spotify-same-track
+s-girl-all-the-bad-guys-want--bowling-for-soup,s-girl-all-the-bad-guys-wan--bowling-for-soup,Girl All The Bad Guys Want,Girl All The Bad Guys Wan,Bowling For Soup,0KqyBk4aVT88TEqBIC8mAP,spotify-same-track
+s-beginnings--chicago,s-beginning--chicago,Beginnings,Beginning,Chicago,31IBsxTgHHKRGSEjgYEUdp,spotify-same-track
+s-the-heart-of-the-matter--don-henley,s-heart-of-the-matter--don-henley,The Heart Of The Matter,Heart Of The Matter,Don Henley,22iMoEvjsz48WbvON74KHC,spotify-same-track
+s-rockafeller-skank--fatboy-slim,s-the-rockafeller-skank--fatboy-slim,Rockafeller Skank,The Rockafeller Skank,Fatboy Slim,7mCQK9YB25WZw1saUjfL4e,spotify-same-track
+s-easy-loving--freddie-hart,s-easy-lovin--freddie-hart,Easy Loving,Easy Lovin',Freddie Hart,0Ngg6y9pTMkltXFSIAHfMI,spotify-same-track
+s-ive-found-someone-of-my-own--free-movement,s-i-found-someone-of-my-own--free-movement,I've Found Someone Of My Own,I Found Someone Of My Own,Free Movement,4f01Vg5ijzmTu9CI9jPTAR,spotify-same-track
+s-i-cant-dance--genesis,s-i-can-dance--genesis,I Can't Dance,I Can Dance,Genesis,5VwQYHpyQPhiToPKWJaHiO,spotify-same-track
+s-i-heard-it-through-the-grapevine--marvin-gaye,s-heard-it-through-the-grapevine--marvin-gaye,I Heard It Through The Grapevine,Heard It Through The Grapevine,Marvin Gaye,1tqT6DhmsrtQgyCKUwotiw,spotify-same-track
+s-ms-jackson--outkast,s-miss-jackson--outkast,Ms Jackson,Miss Jackson,Outkast,0I3q5fE6wg7LIfHGngUTnV,spotify-same-track
+s-youth-of-the-nation--pod,s-the-youth-of-the-nation--pod,Youth Of The Nation,The Youth Of The Nation,P.O.D.,0UrWr7Jnu1heq1o99ZwUd0,spotify-same-track
+s-i-want-to-be-your-man--roger,s-i-want-to-me-your-man--roger,I Want To Be Your Man,I Want To Me Your Man,Roger,3C6xVHlZ8Z7cAzt63xdxH3,spotify-same-track
+s-chevy-van--sammy-johns,s-chevy-fan--sammy-johns,Chevy Van,Chevy Fan,Sammy Johns,31S6oGx81hVIjWz6cu5oNw,spotify-same-track
+s-i-aint-gonna-stand-for-it--stevie-wonder,s-aint-gonna-stand-for-it--stevie-wonder,I Ain't Gonna Stand For It,Ain't Gonna Stand For It,Stevie Wonder,4bHyimydtSofP9RFMdUCJq,spotify-same-track
+s-rockin-roll-baby--stylistics,s-rock-n-roll-baby--stylistics,Rockin' Roll Baby,Rock 'N' Roll Baby,Stylistics,4WScXh1GTrqG6u8TGcRE9G,spotify-same-track
+s-every-time-i-think-of-you--babys,s-everytime-i-think-of-you--babys,Every Time I Think Of You,Everytime I Think Of You,Babys,3B5fh1wwkn4tx6qt6RqaF4,spotify-same-track
+s-feel-like-makin-love--bad-company,s-feel-like-making-love--bad-company,Feel Like Makin' Love,Feel Like Making Love,Bad Company,6trn2Smoif7ejl3SyEbBJu,spotify-same-track
+s-still-water-love--four-tops,s-still-waters-love--four-tops,Still Water (Love),Still Waters (Love),Four Tops,5feUxmo1qphxusEo1N9GRt,spotify-same-track
+s-dont-pull-your-love--hamilton-joe-frank-reynolds,s-dont-pull-youre-love--hamilton-joe-frank-reynolds,Don't Pull Your Love,Don't Pull You're Love,"Hamilton, Joe Frank & Reynolds",6ARbqGM8t1AYwZMMHQ8E8t,spotify-same-track
+s-50-ways-to-leave-your-lover--paul-simon,s-50-ways-to-leave-your-love--paul-simon,50 Ways To Leave Your Lover,50 Ways To Leave Your Love,Paul Simon,6Qb7gtV6Q4MnUjSbkFcopl,spotify-same-track
+s-diamonds-and-pearls--prince-the-npg,s-diamond-and-pearls--prince-the-npg,Diamonds And Pearls,Diamond And Pearls,Prince & The N.P.G.,40rVLjYfsdHCANX7oUGCsF,spotify-same-track
+s-whoomp-there-it-is--tag-team,s-whoomp-there-is-is--tag-team,Whoomp! (There It Is),Whoomp! (There Is Is),Tag Team,0SuYcbenEg2MdkZunyqtwN,spotify-same-track
+s-at-this-moment--billy-vera-the-beaters,s-at-the-moment--billy-vera-the-beaters,At This Moment,At The Moment,Billy Vera & The Beaters,2ys7ertrMVHK0z1oTj1Ujv,spotify-same-track
+s-youll-accompny-me--bob-seger,s-youll-accompany-me--bob-seger,You'll Accomp'ny Me,You'll Accompany Me,Bob Seger,5pKo2ed3oEdFFV5L8xUA04,spotify-same-track
+s-things-that-make-you-go--c-c-music-factory,s-thing-that-make-you-go--c-c-music-factory,Things That Make You Go,Thing That Make You Go,C & C Music Factory,4QWU4b9viti7aUefIHrccZ,spotify-same-track
+s-sayif-you-feel-alright--crystal-waters,s-saif-you-feel-alright--crystal-waters,Say...If You Feel Alright,Sa...If You Feel Alright,Crystal Waters,4oTc2D2xWW3FoNhFzjHSZb,spotify-same-track
+s-just-a-gigolo-i-aint-got-nobody--david-lee-roth,s-just-a-gigolo-aint-got-nobody--david-lee-roth,Just A Gigolo - I Ain't Got Nobody,Just A Gigolo-Ain't Got Nobody,David Lee Roth,7KB4SeLfd4Ko7rjByIuiOx,spotify-same-track
+s-heartbeat-its-a-lovebeat--defranco-family,s-heartbeat-its-a-love-beat--defranco-family,"Heartbeat, It's A Lovebeat","Heartbeat, It's A Love Beat",DeFranco Family,2nmcstJm068qfoxC51c3al,spotify-same-track
+s-ive-got-a-rock-n-roll-heart--eric-clapton,s-ive-got-a-rock-roll-heart--eric-clapton,I've Got A Rock 'N' Roll Heart,I've Got A Rock & Roll Heart,Eric Clapton,1dU1ciBoYfbP1fqZKgqHRG,spotify-same-track
+s-the-pleasure-principle--janet-jackson,s-pleasure-principle--janet-jackson,The Pleasure Principle,Pleasure Principle,Janet Jackson,1krKp0OXeCH6SI5SXl8tu5,spotify-same-track
+s-lovethy-will-be-done--martika,s-love-thy-will-be-done--martika,Love...Thy Will Be Done,"Love, Thy Will Be Done",Martika,61n0HIKhgIXOGusfWBIyEI,spotify-same-track
+s-i-am-i-said--neil-diamond,s-i-ami-said--neil-diamond,"I Am, I Said",I Am...I Said,Neil Diamond,67nKQBktGIafE3DBW3Cbe4,spotify-same-track
+s-stoned-love--supremes,s-stone-love--supremes,Stoned Love,Stone Love,Supremes,5p2XusrbkhI52jQy4oaKpZ,spotify-same-track
+s-blue-eyes-crying-in-the-rain--willie-nelson,s-blue-eyes-cryin-in-the-rain--willie-nelson,Blue Eyes Crying In The Rain,Blue Eyes Cryin' In The Rain,Willie Nelson,2uRVPeQbsEpRQD0DKr1WTo,spotify-same-track
+s-you-aint-seen-nothing-yet--bachman-turner-overdrive,s-you-aint-see-nothin-yet--bachman-turner-overdrive,You Ain't Seen Nothing Yet,You Ain't See Nothin' Yet,Bachman-Turner Overdrive,0HOrDVS349XFcpCYsO2hAP,spotify-same-track
+s-lovesong--cure,s-love-song--cure,Lovesong,Love Song,Cure,7K71priwuwcWwbgfHVQJdq,spotify-same-track
+s-brand-new-lover--dead-or-alive,s-brand-new-love--dead-or-alive,Brand New Lover,Brand New Love,Dead Or Alive,6IM0YkmoSfaKuVadipKFCT,spotify-same-track
+s-i-believe-in-you--don-williams,s-i-belive-in-you--don-williams,I Believe In You,I Belive In You,Don Williams,1PpbrbgsXRXeKw1GnZMEv7,spotify-same-track
+s-the-happiest-girl-in-the-whole-usa--donna-fargo,s-happiest-girl-in-the-whole-usa--donna-fargo,The Happiest Girl In The Whole U.S.A.,Happiest Girl In The Whole U.S.A.,Donna Fargo,60ut42dYikYXfCZQcvVXYV,spotify-same-track
+s-free-bird--lynyrd-skynyrd,s-freebird--lynyrd-skynyrd,Free Bird,Freebird,Lynyrd Skynyrd,5EWPGh7jbTNO2wakv8LjUI,spotify-same-track
+s-wildside--marky-mark-the-funky-bunch,s-wild-side--marky-mark-the-funky-bunch,Wildside,Wild Side,Marky Mark & The Funky Bunch,2U25Ne3teRZLF1wsRnjcfW,spotify-same-track
+s-i-live-for-your-love--natalie-cole,s-i-live-for-you-love--natalie-cole,I Live For Your Love,I Live For You Love,Natalie Cole,2F5967tZnDS7onX4ZYgjW5,spotify-same-track
+s-he-aint-heavyhes-my-brother--neil-diamond,s-he-aint-heavy-hes-my-brother--neil-diamond,He Ain't Heavy...He's My Brother,"He Ain't Heavy, He's My Brother",Neil Diamond,3yWv2urJY6ZgkcvrL8mHLM,spotify-same-track
+s-longfellows-serenade--neil-diamond,s-longfellos-serenade--neil-diamond,Longfellow's Serenade,Longfello's Serenade,Neil Diamond,5MhMAWghLuvQMNRf7kPmVg,spotify-same-track
+s-breakintheres-no-stopping-us--ollie-jerry,s-breakintheres-no-stoppin-us--ollie-jerry,Breakin'...There's No Stopping Us,Breakin'...There's No Stoppin' Us,Ollie & Jerry,2BtIXTKrTGQJeFcIukMR9E,spotify-same-track
+s-my-love-is-the-shhh--somethin-for-the-people,s-my-love-is-the-shh--somethin-for-the-people,My Love Is The Shhh,My Love Is The Shh,Somethin' For The People,3TS25nchaYIPb2Y2fw6cbb,spotify-same-track
+s-hooked-on-you--sweet-sensation,s-hooke-on-you--sweet-sensation,Hooked On You,Hooke On You,Sweet Sensation,10YVwkKPhlLgivLOM54IyH,spotify-same-track
+s-tender-lover--babyface,s-tender-love--babyface,Tender Lover,Tender Love,Babyface,00GfGwzlSB8DoA0cDP2Eit,spotify-same-track
+s-its-ecstasy-when-you-lay-down-next-to-me--barry-white,s-its-ecstacy-when-you-lay-down-next-to-me--barry-white,It's Ecstasy When You Lay Down Next To Me,It's Ecstacy When You Lay Down Next To Me,Barry White,3QXNBUYJX2aekx6mHQ14GZ,spotify-same-track
+s-you-make-lovin-fun--fleetwood-mac,s-you-make-loving-fun--fleetwood-mac,You Make Lovin' Fun,You Make Loving Fun,Fleetwood Mac,24HTwhBEeeohReRYPyjaDG,spotify-same-track
+s-another-dumb-blonde--hoku,s-another-dum-blonde--hoku,Another Dumb Blonde,Another Dum Blonde,Hoku,0RhkktMnJyR08vMnE34epK,spotify-same-track
+s-down-so-long--jewel,s-down-son-long--jewel,Down So Long,Down Son Long,Jewel,47f5nT8JIRG43AH0hYbQCJ,spotify-same-track
+s-heat-wave--linda-ronstadt,s-heatwave--linda-ronstadt,Heat Wave,Heatwave,Linda Ronstadt,3OwoQ968t9qJXYxFk7DCvu,spotify-same-track
+s-in-my-pocket--mandy-moore,s-i-my-pocket--mandy-moore,In My Pocket,I My Pocket,Mandy Moore,19MsMKqidf4Iufr9gyu996,spotify-same-track
+s-the-witch-queen-of-new-orleans--redbone,s-witch-queen-of-new-orleans--redbone,The Witch Queen Of New Orleans,Witch Queen Of New Orleans,Redbone,5M3lcfDNGB4S0iDoP9ItcV,spotify-same-track
+s-family-of-man--three-dog-night,s-the-family-of-man--three-dog-night,Family Of Man,The Family Of Man,Three Dog Night,55d46tOy9MQSrU482RtCBh,spotify-same-track
+s-gimme-some-lovin--blues-brothers,s-gimme-so-lovin--blues-brothers,Gimme Some Lovin',Gimme So Lovin',Blues Brothers,53p1SzTC0sBH9HAPD8MOOu,spotify-same-track
+s-too-hot-to-trot--commodores,s-too-hot-ta-trot--commodores,Too Hot To Trot,Too Hot Ta Trot,Commodores,7sP4EhJqFnud6mrG6VbjQx,spotify-same-track
+s-its-a-laugh--daryl-hall-john-oates,s-ita-a-laugh--daryl-hall-john-oates,It's A Laugh,It'a A Laugh,Daryl Hall & John Oates,5N9slLpaxu4JwDXJerRDZF,spotify-same-track
+s-getto-jam--domino,s-ghetto-jam--domino,Getto Jam,Ghetto Jam,Domino,2mGxDOaHdBWnJY7V0In8Vx,spotify-same-track
+s-what-a-difference-a-day-makes--esther-phillips,s-what-a-diffrence-a-day-makes--esther-phillips,What A Difference A Day Makes,What A Diff'rence A Day Makes,Esther Phillips,2zHvRK5rbC09xi2ZKbzf66,spotify-same-track
+s-neither-one-of-us-wants-to-be-the-first-to-say-goodbye--gladys-knight-the-pips,s-neither-one-of-us-want-to-be-the-first-to-say-goodbye--gladys-knight-the-pips,Neither One Of Us (Wants To Be The First To Say Goodbye),Neither One Of Us (Want To Be The First To Say Goodbye),Gladys Knight & The Pips,41lEdf33g9AmaWuVa5Y21r,spotify-same-track
+s-the-bertha-butt-boogie-part-1--jimmy-castor-bunch,s-bertha-butt-boogie-part-1--jimmy-castor-bunch,"The Bertha Butt Boogie, Part 1","Bertha Butt Boogie, Part 1",Jimmy Castor Bunch,4mMaUnF2b4pGm2RBMP0fNP,spotify-same-track
+s-i-wanta-do-something-freaky-to-you--leon-haywood,s-i-wanna-do-something-freaky-to-you--leon-haywood,I Want'a Do Something Freaky To You,I Wanna Do Something Freaky To You,Leon Haywood,4xiVqeo21JSq78pFGojGVY,spotify-same-track
+s-i-belong-to-you--love-unlimited,s-belong-to-you--love-unlimited,I Belong To You,Belong To You,Love Unlimited,2hEEvYikDJKfwQVXGj8mTK,spotify-same-track
+s-theme-from-magnum-pi--mike-post,s-theme-from-magnum-p-i--mike-post,Theme From 'Magnum P.I.',Theme From 'Magnum P. I.',Mike Post,7GtQGAPt0FaK5qJQpc4tpf,spotify-same-track
+s-forget-me-nots--patrice-rushen,s-forget-me-not--patrice-rushen,Forget Me Nots,Forget Me Not,Patrice Rushen,6Jithpe0HyTUq2sI4ulpzr,spotify-same-track
+s-me-and-julio-down-by-the-schoolyard--paul-simon,s-me-and-julio-down-by-the-school-yard--paul-simon,Me And Julio Down By The Schoolyard,Me And Julio Down By The School Yard,Paul Simon,6vxHp3CDNo0afgKGp2yi1E,spotify-same-track
+s-havin-a-party--rod-stewart-with-ronnie-wood,s-having-a-party--rod-stewart-with-ronnie-wood,Havin' A Party,Having A Party,Rod Stewart with Ronnie Wood,2TBnYW00VGuNJk6xVQYEQe,spotify-same-track
+s-skeletons--stevie-wonder,s-skeleton--stevie-wonder,Skeletons,Skeleton,Stevie Wonder,05vHkcYBbTgZ1mmRlzjKd0,spotify-same-track
+s-pieces-of-april--three-dog-night,s-piece-of-april--three-dog-night,Pieces Of April,Piece Of April,Three Dog Night,4hR66kqYvRgKe39XBjGPnn,spotify-same-track
+s-damned-if-i-do--alan-parsons-project,s-damnd-if-i-do--alan-parsons-project,Damned If I Do,Damnd If I Do,Alan Parsons Project,6G18KE6mtFITAOCFxGjk7P,spotify-same-track
+s-you-aint-seen-nothin-yet--bachman-turner-overdrive,s-you-aint-see-nothin-yet--bachman-turner-overdrive,You Ain't Seen Nothin' Yet,You Ain't See Nothin' Yet,Bachman-Turner Overdrive,0HOrDVS349XFcpCYsO2hAP,spotify-same-track
+s-thats-the-way-i-feel-about-cha--bobby-womack,s-thats-that-way-i-feel-about-cha--bobby-womack,That's The Way I Feel About 'Cha,That's That Way I Feel About 'Cha,Bobby Womack,1Bqj5L5Zh3e9Fjmkoq1vaq,spotify-same-track
+s-i-cant-stand-it--eric-clapton,s-cant-stand-it--eric-clapton,I Can't Stand It,Can't Stand It,Eric Clapton,4nn8lowQWN8vQBwE7X4Nt2,spotify-same-track
+s-i-wanna-be-with-u--fun-factory,s-i-wanna-be-with-you--fun-factory,I Wanna Be With U,I Wanna Be With You,Fun Factory,21ppXSj8KOGXWmLu35tKMd,spotify-same-track
+s-nutbush-city-limits--ike-tina-turner,s-nutbush-city-limit--ike-tina-turner,Nutbush City Limits,Nutbush City Limit,Ike & Tina Turner,06yREZ9X92R2e9RJpdzZ2O,spotify-same-track
+s-my-neck-my-back-lick-it--khia,s-my-neck-my-bac-lick-it--khia,"My Neck, My Back (Lick It)","My Neck, My Bac (Lick It)",Khia,5r29mFrurlVBbqJzjr2XW6,spotify-same-track
+s-i-need-a-girl-part-1--p-diddy-featuring-usher-loon,s-i-need-a-girl-part-i--p-diddy-featuring-usher-loon,I Need A Girl (Part 1),I Need A Girl (Part I),P. Diddy Featuring Usher & Loon,7lVNTXkI3cHFvcXiI8damb,spotify-same-track
+s-jimmy-olsens-blues--spin-doctors,s-jimmy-olsens-blue--spin-doctors,Jimmy Olsen's Blues,Jimmy Olsen's Blue,Spin Doctors,0xG0R8KUwRcXgmveVvbnwn,spotify-same-track
+s-mothers-talk--tears-for-fears,s-mother-talk--tears-for-fears,Mothers Talk,Mother Talk,Tears For Fears,1Za0PPza4gKN02sD1Su9s1,spotify-same-track
+s-what-a-difference-a-day-makes--esther-phillips,s-what-a-diffrenc-a-day-makes--esther-phillips,What A Difference A Day Makes,What A Diff'renc A Day Makes,Esther Phillips,2zHvRK5rbC09xi2ZKbzf66,spotify-same-track
+s-cant-deny-it--fabolous-featuring-nate-dogg,s-i-cant-deny-it--fabolous-featuring-nate-dogg,Can't Deny It,I Can't Deny It,Fabolous Featuring Nate Dogg,53BPUhsxJXF4TbVafeR62Y,spotify-same-track
+s-the-honeythief--hipsway,s-the-honey-thief--hipsway,The Honeythief,The Honey Thief,Hipsway,1bkSzATaKPaDglvqKMw3QE,spotify-same-track
+s-on-the-wings-of-love--jeffrey-osborne,s-on-the-wings-on-love--jeffrey-osborne,On The Wings Of Love,On The Wings On Love,Jeffrey Osborne,6AEdWbrFREOUNmI1hMPbyc,spotify-same-track
+s-inseparable--natalie-cole,s-inseperable--natalie-cole,Inseparable,Inseperable,Natalie Cole,0lN3CCQxTSg8hxFHKhuL0B,spotify-same-track
+s-take-me-with-u--prince-the-revolution-with-apollonia,s-take-me-with-you--prince-the-revolution-with-apollonia,Take Me With U,Take Me With You,Prince & The Revolution with Apollonia,0iMYJE4NWjmlAE7e5WS5qS,spotify-same-track
+s-all-youve-got--rtz,s-all-you-got--rtz,All You've Got,All You Got,RTZ,3WPPoxtp863Y3NdyjuT5Vj,spotify-same-track
+s-heavy-makes-you-happy--staple-singers,s-heavy-make-you-happy--staple-singers,Heavy Makes You Happy,Heavy Make You Happy,Staple Singers,1BOumI1T9ZpnumLDDxFliN,spotify-same-track
+s-no-more-baby-im-do-right--3lw,s-mo-more-baby-ima-do-right--3lw,No More (Baby I'm Do Right),Mo More (Baby I'ma Do Right),3LW,5zn1hpm9N0ylKB7kOtpCw2,spotify-same-track
+s-ode-to-billie-joe--bobbie-gentry,s-ode-to-billy-joe--bobbie-gentry,Ode To Billie Joe,Ode To Billy Joe,Bobbie Gentry,4FdDorlbJTVHcH3djLbIfn,spotify-same-track
+s-believe-in-humanity--carole-king,s-i-believe-in-humanity--carole-king,Believe In Humanity,I Believe In Humanity,Carole King,3IGVbtmyromoUCgHTQcToE,spotify-same-track
+s-colour-my-world--chicago,s-color-my-world--chicago,Colour My World,Color My World,Chicago,6F9z8Xe7EKyCSGexzi87ii,spotify-same-track
+s-what-a-diffrence-a-day-makes--esther-phillips,s-what-a-diffrenc-a-day-makes--esther-phillips,What A Diff'rence A Day Makes,What A Diff'renc A Day Makes,Esther Phillips,2zHvRK5rbC09xi2ZKbzf66,spotify-same-track
+s-youre-supposed-to-keep-your-love-for-me--jermaine-jackson,s-youre-suppose-to-keep-your-love-for-me--jermaine-jackson,You're Supposed To Keep Your Love For Me,You're Suppose To Keep Your Love For Me,Jermaine Jackson,2QnZ1rWbZX2qBBaFsRumG6,spotify-same-track
+s-breakdown-part-1--rufus-thomas,s-the-breakdown-part-1--rufus-thomas,"Breakdown, Part 1","The Breakdown, Part 1",Rufus Thomas,3JsG5lLvDChBIDQjTwsy96,spotify-same-track
+s-moneys-too-tight-to-mention--simply-red,s-money-too-tight-to-mention--simply-red,Money's Too Tight (To Mention),Money$ Too Tight To Mention,Simply Red,0G6GYPY4ZWNSAy8qgWuWxY,spotify-same-track
+s-giving-you-the-best-that-i-got--anita-baker,s-giving-you-the-best-that-ive-got--anita-baker,Giving You The Best That I Got,Giving You The Best That I've Got,Anita Baker,3qN37rGyfEs8qnCvRiWEhJ,spotify-same-track
+s-there-ive-said-it-again--bobby-vinton,s-there-i-said-it-again--bobby-vinton,"There, I've Said It Again",There! I Said It Again,Bobby Vinton,3mwiyHBHfAzOe89MwqJeEb,spotify-same-track
+s-i-remember-holding-you--boys-club,s-i-remembe-holding-you--boys-club,I Remember Holding You,I Remembe Holding You,Boys Club,1vg9QIylIW01JyfvDtfd4H,spotify-same-track
+s-i-didnt-know-i-loved-you-til-i-saw-you-rock-and-roll--gary-glitter,s-i-didnt-know-i-loved-you-till-i-saw-you-rock-and-roll--gary-glitter,I Didn't Know I Loved You ('Til I Saw You Rock And Roll),I Didn't Know I Loved You (Till I Saw You Rock And Roll),Gary Glitter,3P8FnWnCCwa10uCzwpog6w,spotify-same-track
+s-longview--green-day,s-long-view--green-day,Longview,Long View,Green Day,3LRJbFT9rKoKv4aW7PuBJC,spotify-same-track
+s-walks-like-a-lady--journey,s-walk-like-a-lady--journey,Walks Like A Lady,Walk Like A Lady,Journey,2ec2PuewSVcTL0TvBpfqav,spotify-same-track
+s-distant-lover--marvin-gaye,s-distant-love--marvin-gaye,Distant Lover,Distant Love,Marvin Gaye,4Yu2vdSKkFrBM5agrx5XRN,spotify-same-track
+s-dr-heckyll-mr-jive--men-at-work,s-dr-hekyll-mr-jive--men-at-work,Dr. Heckyll & Mr. Jive,Dr. Hekyll & Mr. Jive,Men At Work,4hXxnHb8rmmSHW8QPY4egm,spotify-same-track
+s-remember-the-nights--motels,s-remember-the-night--motels,Remember The Nights,Remember The Night,Motels,6ZceMfTAlpxwNcK5C34wPp,spotify-same-track
+s-having-my-baby--paul-anka,s-havin-my-baby--paul-anka,Having My Baby,Havin' My Baby,Paul Anka,6wmmsPZVb0f9fxh8DZyHXl,spotify-same-track
+s-world-without-love--peter-gordon,s-a-world-without-love--peter-gordon,World Without Love,A World Without Love,Peter & Gordon,7fO6hgP2MnAjVtSxResRw2,spotify-same-track
+s-i-dowanna-know--reo-speedwagon,s-i-do-wanna-know--reo-speedwagon,I Do'Wanna Know,I Do 'Wanna Know,REO Speedwagon,1DXB8roW8kLNA928D4DEjU,spotify-same-track
+s-snoopys-christmas--royal-guardsmen,s-snoopy-christmas--royal-guardsmen,Snoopy's Christmas,Snoopy' Christmas,Royal Guardsmen,5UFjc1THXKIRYcMWihvNm0,spotify-same-track
+s-moneys-too-tight-to-mention--simply-red,s-moneys-so-tight-to-mention--simply-red,Money's Too Tight (To Mention),Money's So Tight (To Mention),Simply Red,0G6GYPY4ZWNSAy8qgWuWxY,spotify-same-track
+s-nothing-compares-to-u--sinead-oconnor,s-nothing-compares-to-you--sinead-oconnor,Nothing Compares To U,Nothing Compares To You,Sinead O'Connor,5GHY1DFWKz3Prg2V0Iodqo,spotify-same-track
+s-somethings-goin-on--unv,s-somethings-going-on--unv,Something's Goin' On,Something's Going On,U.N.V.,36VbjASlQ63pjoZnjp58Ok,spotify-same-track
+s-house-of-the-rising-sun--animals,s-the-house-of-the-rising-sun--animals,House Of The Rising Sun,The House Of The Rising Sun,Animals,7BY005dacJkbO6EPiOh2wb,spotify-same-track
+s-rosalia--better-than-ezra,s-rosealia--better-than-ezra,Rosalia,Rosealia,Better Than Ezra,2NlX2HYLvnqpD8v1sBOUyK,spotify-same-track
+s-cant-help-myself--donnie-elbert,s-i-cant-help-myself--donnie-elbert,Can't Help Myself,I Can't Help Myself,Donnie Elbert,3W49k7l49836FMDwqWRcH4,spotify-same-track
+s-rock-roll-part-ii--gary-glitter,s-rock-roll-part-2--gary-glitter,Rock & Roll Part II,"Rock & Roll, Part 2",Gary Glitter,17ebcNznhPl7yf8zCfsNV8,spotify-same-track
+s-all-im-missing-in-you--glenn-medeiros-featuring-ray-parker-jr,s-all-im-missing-is-you--glenn-medeiros-featuring-ray-parker-jr,All I'm Missing In You,All I'm Missing Is You,"Glenn Medeiros featuring Ray Parker, Jr.",5dlHPS3NZMi5pK2bajnQxn,spotify-same-track
+s-midnight-confession--grass-roots,s-midnight-confessions--grass-roots,Midnight Confession,Midnight Confessions,Grass Roots,0Q1perOt9SEwRUp6cHglrC,spotify-same-track
+s-sall-go-round-the-roses--jaynetts,s-sally-go-round-the-roses--jaynetts,"Sall, Go 'Round The Roses","Sally, Go Round The Roses",Jaynetts,31s2mbxcx4LX1EtZg1fUvA,spotify-same-track
+s-poor-side-of-town--johnny-rivers,s-the-poor-side-of-town--johnny-rivers,Poor Side Of Town,The Poor Side Of Town,Johnny Rivers,60DmpUd1BnemzjASiUewnf,spotify-same-track
+s-invisible-hand--kim-carnes,s-invisible-hands--kim-carnes,Invisible Hand,Invisible Hands,Kim Carnes,0G1ZPncHadgxiPMAUJ9wIW,spotify-same-track
+s-game-people-play--spinners,s-games-people-play--spinners,Game People Play,Games People Play,Spinners,53R01ylELwpQO5TBZdqKsM,spotify-same-track
+s-because-you-loved-me--celine-dion,s-because-you-lovedd-me--celine-dion,Because You Loved Me,Because You Lovedd Me,Celine Dion,4WrUZTGFXeZNxpRDKU18Y1,keep-title-spotify
+s-right-here-waiting--richard-marx,s-right-herre-waiting--richard-marx,Right Here Waiting,Right Herre Waiting,Richard Marx,4LFwNJWoj74Yd71fIr1W8x,keep-title-spotify
+s-youre-the-inspiration--chicago,s-youre-the-inspirtation--chicago,You're The Inspiration,You're The Inspirtation,Chicago,1sUQJeihi2iSAQOXtxRjkz,keep-title-spotify
+s-truly-madly-deeply--savage-garden,s-truly-madley-deeply--savage-garden,"Truly, Madly, Deeply","Truly, Madley, Deeply",Savage Garden,2ntpyUU3itxHWcJnOJmVic,keep-title-spotify
+s-ill-remember--madonna,s-illl-remember--madonna,I'll Remember,I'lll Remember,Madonna,71Cemn3KzFsLJBs96JgIin,keep-title-spotify
+s-i-dont-want-to-miss-a-thing--aerosmith,s-i-dont-wnat-to-miss-a-thing--aerosmith,I Don't Want To Miss A Thing,I Dont Wnat To Miss A Thing,Aerosmith,1xEEN1FMnnrJmdhbCWXCQj,keep-title-spotify
+s-my-heart-will-go-on--celine-dion,s-my-heart-will-gone-on--celine-dion,My Heart Will Go On,My Heart Will Gone On,Celine Dion,6e7N7cQ8MuPtu3FweRQYJz,keep-title-spotify
+s-semi-charmed-life--third-eye-blind,s-semi-charmedl-life--third-eye-blind,Semi-Charmed Life,Semi-CharmedL Life,Third Eye Blind,42et6fnHCw1HIPSrdPprMl,keep-title-spotify
+s-drops-of-jupiter--train,s-5-drops-of-jupiter--train,Drops Of Jupiter,5 -Drops Of Jupiter,Train,2hKdd3qO7cWr2Jo0Bcs0MA,keep-title-spotify
+s-angel-of-mine--monica,s-angle-of-mine--monica,Angel Of Mine,Angle Of Mine,Monica,1AM1o0mKbgAK5oMpY8B3Z7,keep-title-spotify
+s-lightning-crashes--live,s-lighting-crashes--live,Lightning Crashes,Lighting Crashes,Live,48iWbsOaBUAGzMdoSmqyg1,keep-title-spotify
+s-carnival--natalie-merchant,s-carival--natalie-merchant,Carnival,Carival,Natalie Merchant,4QXhRjZacZ1gZUeL7Ukktw,keep-title-spotify
+s-everything-you-want--vertical-horizon,s-everythnig-you-want--vertical-horizon,Everything You Want,Everythnig You Want,Vertical Horizon,4cKGldbhGJniI8BrB3K6tb,keep-title-spotify
+s-kryptonite--3-doors-down,s-kyrptonite--3-doors-down,Kryptonite,Kyrptonite,3 Doors Down,6ZOBP3NvffbU4SZcrnt1k6,keep-title-spotify
+s-a-thousand-miles--vanessa-carlton,s-a-thoudsand-miles--vanessa-carlton,A Thousand Miles,A Thoudsand Miles,Vanessa Carlton,4w1lzcaoZ1IC2K5TwjalRP,keep-title-spotify
+s-its-all-coming-back-to-me-now--celine-dion,s-its-all-coming-back-to-me-know--celine-dion,It's All Coming Back To Me Now,It's All Coming Back To Me Know,Celine Dion,5EQzuYfTZt7B2LqlvTF49l,keep-title-spotify
+s-ill-be-there--mariah-carey,s-illl-be-there--mariah-carey,I'll Be There,I'lll Be There,Mariah Carey,5t1OvYkhjQzWrxlE3UcDb6,keep-title-spotify
+s-i-will-survive--gloria-gaynor,s-i-will-surive--gloria-gaynor,I Will Survive,I Will Surive,Gloria Gaynor,7rIovIsXE6kMn629b7kDig,keep-title-spotify
+s-god-must-have-spent-a-little-more-time-on-you--n-sync,s-god-must-have-spent-a-littel-more-time-on-you--n-sync,(God) Must Have Spent A Little More Time On You,(God) Must Have Spent A Littel More Time On You,N Sync,4mljNnZ2eaXKSbEAOzLlLE,keep-title-spotify
+s-lullaby--shawn-mullins,s-lullably--shawn-mullins,Lullaby,Lullably,Shawn Mullins,70L4pGAmYv0pTADrgsIxpI,keep-title-spotify
+s-just-the-two-of-us--will-smith,s-just-the-tow-of-us--will-smith,Just The Two Of Us,Just The Tow Of us,Will Smith,01F8B0dhzGdWvmcSO6vUdi,keep-title-spotify
+s-he-loves-u-not--dream,s-he-lovess-u-not--dream,He Loves U Not,He Lovess U Not,Dream,2ozJmnjqCMJavEKoHqiou0,keep-title-spotify
+s-god-must-have-spent-a-little-more-time-on-you--n-sync,s-god-must-have-spent-a-little-more-tiem-on-you--n-sync,(God) Must Have Spent A Little More Time On You,(God) Must Have Spent A Little More Tiem On You,N Sync,4mljNnZ2eaXKSbEAOzLlLE,keep-title-spotify
+s-tearin-up-my-heart--n-sync,s-7-tearin-up-my-heart--n-sync,Tearin' Up My Heart,7 -Tearin' Up My Heart,N Sync,73q3FpQVXWk5eSUnyo83E4,keep-title-spotify
+s-uninvited--alanis-morissette,s-univited--alanis-morissette,Uninvited,Univited,Alanis Morissette,7c1iI6dwdCpHGYT8DGEfab,keep-title-spotify
+s-what-a-girl-wants--christina-aguilera,s-what-a-gril-wants--christina-aguilera,What A Girl Want's,What A Gril Want's,Christina Aguilera,5bGmuxShUba9maPswDnhCs,keep-title-spotify
+s-counting-blue-cars--dishwalla,s-counting-blues-cars--dishwalla,Counting Blue Cars,Counting Blues Cars,Dishwalla,04DSE6Wlvt8k6Ieda4iJmS,keep-title-spotify
+s-the-remedy-i-wont-worry--jason-mraz,s-the-remedy-i-wonty-worry--jason-mraz,The Remedy (I Won't Worry),The Remedy (I Won'ty Worry),Jason Mraz,4tK4ARuilOrBzwVQK73E0Y,keep-title-spotify
+s-turn-off-the-light--nelly-furtado,s-turn-off-the-lights--nelly-furtado,Turn Off The Light,Turn Off The Lights,Nelly Furtado,4gM2BugovNf4bvXdjZODzG,keep-title-spotify
+s-turn-off-the-light--nelly-furtado,s-turn-offf-the-light--nelly-furtado,Turn Off The Light,Turn Offf The Light,Nelly Furtado,4gM2BugovNf4bvXdjZODzG,keep-title-spotify
+s-nothings-gonna-stop-us-now--starship,s-nohings-gonna-stop-us-now--starship,Nothing's Gonna Stop Us Now,Nohing's Gonna Stop Us Now,Starship,3X7uFMzJrEE0sxn62qd8Ch,keep-title-spotify
+s-i-just-called-to-say-i-love-you--stevie-wonder,s-i-just-caled-to-say-i-love-you--stevie-wonder,I Just Called To Say I Love You,I Just Caled To Say I Love You,Stevie Wonder,6RNDeRnWsRMjPdNVgupZCs,keep-title-spotify
+s-i-just-called-to-say-i-love-you--stevie-wonder,s-i-just-callled-to-say-i-love-you--stevie-wonder,I Just Called To Say I Love You,I Just Callled To Say I Love You,Stevie Wonder,6RNDeRnWsRMjPdNVgupZCs,keep-title-spotify
+s-aint-no-mountain-high-enough--diana-ross,s-aint-no-mountian-high-enough--diana-ross,Ain't No Mountain High Enough,Ain't No Mountian High Enough,Diana Ross,1KbuhBnzMHp4eq1q6flhWd,keep-title-spotify
+s-everyday-is-a-winding-road--sheryl-crow,s-every-day-is-a-winding-road--sheryl-crow,Everyday Is A Winding Road,Every Day Is A Winding Road,Sheryl Crow,0t6DAi9KEiaWOtgTTXGhD2,keep-title-spotify
+s-everyday-is-a-winding-road--sheryl-crow,s-everydsay-is-a-winding-road--sheryl-crow,Everyday Is A Winding Road,Everydsay Is A Winding Road,Sheryl Crow,0t6DAi9KEiaWOtgTTXGhD2,keep-title-spotify
+s-shadow-dancing--andy-gibb,s-shadown-dancing--andy-gibb,Shadow Dancing,Shadown Dancing,Andy Gibb,3unwRUV5qbjMmH3NJtaODy,keep-title-spotify
+s-the-boy-is-mine--brandy-monica,s-the-boys-is-mine--brandy-monica,The Boy Is Mine,The Boys Is Mine,Brandy & Monica,6sHsXIJoEN5JpdkGMQDJxt,keep-title-spotify
+s-miss-you-like-crazy--natalie-cole,s-i-miss-you-like-crazy--natalie-cole,Miss You Like Crazy,I Miss You Like Crazy,Natalie Cole,6d1IYeSfyqOTW61rPgocGD,keep-title-spotify
+s-the-hardest-thing--98-degrees,s-the-harderst-thing--98-degrees,The Hardest Thing,The Harderst Thing,98 Degrees,2cNQV9gfNtps3GRMs5z1EE,keep-title-spotify
+s-show-me-the-meaning-of-being-lonely--backstreet-boys,s-show-me-the-menaing-of-being-lonely--backstreet-boys,Show Me The Meaning Of Being Lonely,Show Me The Menaing Of Being Lonely,Backstreet Boys,3BsaRV5QIulYz2lV9WWa8T,keep-title-spotify
+s-four-seasons-of-loneliness--boyz-ii-men,s-four-seaons-of-loneliness--boyz-ii-men,Four Seasons Of Loneliness,Four Seaons Of Loneliness,Boyz II Men,2JJNwAy005X2euGXipFwDK,keep-title-spotify
+s-sometimes--britney-spears,s-6-sometimes--britney-spears,Sometimes,6 -Sometimes,Britney Spears,1UI0l2L66HJ9AtoEOlHzv4,keep-title-spotify
+s-i-go-blind--hootie-the-blowfish,s-i-got-blind--hootie-the-blowfish,I Go Blind,I Got Blind,Hootie & The Blowfish,43tfGzIfyxAJ0kS5ZTpSHT,keep-title-spotify
+s-only-god-knows-why--kid-rock,s-only-god-knows-wy--kid-rock,Only God Knows Why,Only God Knows Wy,Kid Rock,1rAzW6aco1ZtxLRx4XOagB,keep-title-spotify
+s-family-portrait--pink,s-family-protrait--pink,Family Portrait,Family Protrait,Pink,6VD5vEK2wVfTG7q84pJ6EO,keep-title-spotify
+s-get-the-party-started--pink,s-get-the-partry-started--pink,Get The Party Started,Get The Partry Started,Pink,02jcEwywffn3Tsb48fXmlW,keep-title-spotify
+s-ordinary-day--vanessa-carlton,s-ordianry-day--vanessa-carlton,Ordinary Day,Ordianry Day,Vanessa Carlton,6kcEeXcDca8oe9dlvYeGmI,keep-title-spotify
+s-better-off-alone--alice-deejay,s-beter-off-alone--alice-deejay,Better Off Alone,Beter Off Alone,Alice Deejay,5XVjNRubJUW0iPhhSWpLCj,keep-title-spotify
+s-intuition--jewel,s-intution--jewel,Intuition,Intution,Jewel,1DQEvkPTtRJ4E0Lmk6sfIc,keep-title-spotify
+s-everywhere--michelle-branch,s-everwhere--michelle-branch,Everywhere,Everwhere,Michelle Branch,1u0l8zWpQeMYStFkc2mLD7,keep-title-spotify
+s-ghostbusters--ray-parker-jr,s-ghosrtbusters--ray-parker-jr,Ghostbusters,Ghosrtbusters,"Ray Parker, Jr.",3m0y8qLoznUYi73SUBP8GI,keep-title-spotify
+s-theres-gotta-be-more-to-life--stacie-orrico,s-theres-gotta-be-morte-to-life--stacie-orrico,(There's Gotta Be) More To Life,(There's Gotta Be) Morte To Life,Stacie Orrico,2x5qF66rFO6DERBMNkQAqn,keep-title-spotify
+s-all-the-things-she-said--tatu,s-all-th-ethings-she-said--tatu,All The Things She Said,All Th eThings She Said,T.A.T.U.,4bJygwUKrRgq1stlNXcgMg,keep-title-spotify
+s-heartbreak-hotel--whitney-houston,s-hearbreak-hotel--whitney-houston,Heartbreak Hotel,Hearbreak Hotel,Whitney Houston,4J9u7UsXH7F6sFI32KnYuP,keep-title-spotify
+s-my-love-is-your-love--whitney-houston,s-my-love-is-yoru-love--whitney-houston,My Love Is Your Love,My Love Is Yoru Love,Whitney Houston,1ckU1EhAO0Nr73QYw24SWJ,keep-title-spotify
+s-you-drive-me-crazy--britney-spears,s-yuou-drive-me-crazy--britney-spears,(You Drive Me) Crazy,(Yuou Drive Me) Crazy,Britney Spears,1DSJNBNhGZCigg9ll5VeZv,keep-title-spotify
+s-sing-for-the-moment--eminem,s-7-sing-for-the-moment--eminem,Sing For The Moment,7  -Sing For The Moment,Eminem,3CpoeW0cZSDzIRv5z34F87,keep-title-spotify
+s-sing-for-the-moment--eminem,s-sing-fror-the-moment--eminem,Sing For The Moment,Sing Fror The Moment,Eminem,3CpoeW0cZSDzIRv5z34F87,keep-title-spotify
+s-superman-its-not-easy--five-for-fighting,s-superman-its-nto-easy--five-for-fighting,Superman (It's Not Easy),Superman (It's Nto Easy),Five For Fighting,3TwtrR1yNLY1PMPsrGQpOp,keep-title-spotify
+s-someone-to-call-my-lover--janet,s-someone-to-cal-lmy-lover--janet,Someone To Call My Lover,Someone To Cal lMy Lover,Janet,43zr9kKkeiQrshvYuvNtfM,keep-title-spotify
+s-your-body-is-a-wonderland--john-mayer,s-your-body-is-a-wornderland--john-mayer,Your Body Is A Wonderland,Your Body Is A Wornderland,John Mayer,7vFv0yFGMJW3qVXbAd9BK9,keep-title-spotify
+s-stole--kelly-rowland,s-stolen--kelly-rowland,Stole,Stolen,Kelly Rowland,4CTX9iU2a0Q9vM2T4YMUQL,keep-title-spotify
+s-i-like-dreamin--kenny-nolan,s-i-like-dreaming--kenny-nolan,I Like Dreamin',I Like Dreaming,Kenny Nolan,09Eeqy05Rx6XfkRCuAUBMq,keep-title-spotify
+s-just-a-friend-2002--mario,s-just-a-freind-2002--mario,Just A Friend 2002,Just A Freind 2002,Mario,2cxbxpHrND6i4uvUGVvC9J,keep-title-spotify
+s-miss-you--rolling-stones,s-i-miss-you--rolling-stones,Miss You,I Miss You,Rolling Stones,4TXvJz4TmRI9Bzy4VWNUjl,keep-title-spotify
+s-whenever-wherever--shakira,s-whenver-wherever--shakira,Whenever Wherever,Whenver Wherever,Shakira,2lnzGkdtDj5mtlcOW2yRtG,keep-title-spotify
+s-livin-on-a-prayer--bon-jovi,s-living-on-a-prayer--bon-jovi,Livin' On A Prayer,Living On A Prayer,Bon Jovi,37ZJ0p5Jm13JPevGcx4SkF,keep-title-spotify
+s-nothings-gonna-change-my-love-for-you--glenn-medeiros,s-nothnigs-gonna-change-my-love-for-you--glenn-medeiros,Nothing's Gonna Change My Love For You,Nothnig's Gonna Change My Love For You,Glenn Medeiros,1exLL81vN8mD55M9HMOt1t,keep-title-spotify
+s-boogie-nights--heatwave,s-boogie-nigths--heatwave,Boogie Nights,Boogie Nigths,Heatwave,4NTSDu34al733aIuUWVJHo,keep-title-spotify
+s-romantic--karyn-white,s-romantics--karyn-white,Romantic,Romantics,Karyn White,1eDCizNe4EQMj7okkjIeXo,keep-title-spotify
+s-american-woman--lenny-kravitz,s-amerian-woman--lenny-kravitz,American Woman,Amerian Woman,Lenny Kravitz,3X6iIrFuQoCshIWBseEKPl,keep-title-spotify
+s-somewhere-out-there--our-lady-peace,s-somehere-out-there--our-lady-peace,Somewhere Out There,Somehere Out There,Our Lady Peace,6fQJg7MdQssgZJDhTJtFtd,keep-title-spotify
+s-standing-outside-a-broken-phone-booth-with-money-in-my-hand--primitive-radio-gods,s-standing-outside-a-broken-phone-booth-with-money-in-my-hands--primitive-radio-gods,Standing Outside A Broken Phone Booth With Money In My Hand,Standing Outside A Broken Phone Booth With Money In My Hands,Primitive Radio Gods,5hcer4MP5GeHqtSjDYx5AC,keep-title-spotify
+s-luv-me-luv-me--shaggy-janet,s-luv-me-luve-me--shaggy-janet,"Luv Me, Luv Me","Luv Me, Luve Me",Shaggy & Janet,7a3y3gJtRWXugcxgi8TPNW,keep-title-spotify
+s-youre-a-god--vertical-horizon,s-youe-a-god--vertical-horizon,You're A God,You'e A God,Vertical Horizon,758wp6xs3ADdgIwdeHoXmX,keep-title-spotify
+s-the-most-beautiful-girl--charlie-rich,s-the-mot-beautiful-girl--charlie-rich,The Most Beautiful Girl,The Mot Beautiful Girl,Charlie Rich,542C7PqR1oEfl63hlhQO4V,keep-title-spotify
+s-alone-again-naturally--gilbert-osullivan,s-alone-again-natually--gilbert-osullivan,"Alone Again, Naturally","Alone Again, Natually",Gilbert O'Sullivan,54pvEYFocTlvIAQOfXSjqV,keep-title-spotify
+s-southern-nights--glen-campbell,s-southern-nigths--glen-campbell,Southern Nights,Southern Nigths,Glen Campbell,7kv7zBjMtVf0eIJle2VZxn,keep-title-spotify
+s-you-and-me-against-the-world--helen-reddy,s-you-and-me-agianst-the-world--helen-reddy,You And Me Against The World,You And Me Agianst The World,Helen Reddy,26WupilYCvGn1OEX2CqKjN,keep-title-spotify
+s-things-can-only-get-better--howard-jones,s-thnigs-can-only-get-better--howard-jones,Things Can Only Get Better,Thnigs Can Only Get Better,Howard Jones,1Lm5JXlRt90S8dzk1ZqzmA,keep-title-spotify
+s-here-comes-the-hotstepper--ini-kamoze,s-here-comes-the-hotsteppers--ini-kamoze,Here Comes The Hotstepper,Here Comes The Hotsteppers,Ini Kamoze,1G88BbuMts7HC0nHGoHmhv,keep-title-spotify
+s-aint-no-sunshine--bill-withers,s-aint-no-sunsine--bill-withers,Ain't No Sunshine,Ain't No Sunsine,Bill Withers,1k1Bqnv2R0uJXQN4u6LKYt,keep-title-spotify
+s-rhythm-of-the-night--debarge,s-rhyhtm-of-the-night--debarge,Rhythm Of The Night,Rhyhtm Of The Night,DeBarge,5yGTQzYbEdY6B9RFZJypgt,keep-title-spotify
+s-enjoy-the-silence--depeche-mode,s-enjoy-the-silene--depeche-mode,Enjoy The Silence,Enjoy The Silene,Depeche Mode,0yp3TvJNlG50Q4tAHWNCRm,keep-title-spotify
+s-midnight-train-to-georgia--gladys-knight-the-pips,s-midnight-trainto-georgia--gladys-knight-the-pips,Midnight Train To Georgia,Midnight TrainTo Georgia,Gladys Knight & The Pips,7MF7QAodbGzNYav5ZfIhAY,keep-title-spotify
+s-need-you-tonight--inxs,s-i-need-you-tonight--inxs,Need You Tonight,I Need You Tonight,INXS,5eU8qMd0TpaLqTGDZJaLDs,keep-title-spotify
+s-i-think-im-in-love-with-you--jessica-simpson,s-i-think-im-in-loive-with-you--jessica-simpson,I Think I'm In Love With You,I Think I'm In Loive With You,Jessica Simpson,34PsixEmIceg39NpaYxBsH,keep-title-spotify
+s-all-i-need-is-a-miracle--mike-the-mechanics,s-all-i-need-is-a-mircale--mike-the-mechanics,All I Need Is A Miracle,All I Need Is A Mircale,Mike & The Mechanics,1VKXBgsRK7lWDSVbfANlf3,keep-title-spotify
+s-you-get-what-you-give--new-radicals,s-you-get-waht-you-give--new-radicals,You Get What You Give,You Get Waht You Give,New Radicals,1Cwsd5xI8CajJz795oy4XF,keep-title-spotify
+s-champagne-supernova--oasis,s-chamagne-supernova--oasis,Champagne Supernova,Chamagne Supernova,Oasis,6EMynpZ10GVcwVqiLZj6Ye,keep-title-spotify
+s-cruisin--smokey-robinson,s-crusin--smokey-robinson,Cruisin',Crusin',Smokey Robinson,2gliw3L0oa4w8LqaHploje,keep-title-spotify
+s-obsession--animotion,s-obsessions--animotion,Obsession,Obsessions,Animotion,3N7GqZMpZJW69Te1bfUTc3,keep-title-spotify
+s-on-our-own--bobby-brown,s-on-your-own--bobby-brown,On Our Own,On Your Own,Bobby Brown,3ojDU1HhKEfdExIN6QsK8q,keep-title-spotify
+s-jump-jive-an-wail--brian-setzer-orchestra,s-jump-jive-and-wail--brian-setzer-orchestra,Jump Jive An' Wail,Jump Jive And Wail,Brian Setzer Orchestra,7FuRjlwyTY9uTAUgGpZtJU,keep-title-spotify
+s-bootylicious--destinys-child,s-boottylicious--destinys-child,Bootylicious,Boottylicious,Destiny's Child,41nT1Sp6ChR65FbsdLlFHW,keep-title-spotify
+s-can-i-get-a--jay-z-featuring-amil-ja,s-cant-i-get-a--jay-z-featuring-amil-ja,Can I Get A,Cant I Get A,Jay-Z Featuring Amil & Ja,4LGMSdeKOUoy5Wf75Je0Hl,keep-title-spotify
+s-the-first-night--monica,s-the-frist-night--monica,The First Night,The Frist Night,Monica,5rWzxloNXvbRPhlC1O2b6T,keep-title-spotify
+s-starry-eyed-surprise--paul-oakenfold,s-starrry-eyed-surprise--paul-oakenfold,Starry Eyed Surprise,Starrry Eyed Surprise,Paul Oakenfold,7uRPUuUJpqMLvl785x4Een,keep-title-spotify
+s-swing-swing--all-american-rejects,s-swing-siwng--all-american-rejects,Swing Swing,Swing Siwng,All-American Rejects,003FTlCpBTM4eSqYSWPv4H,keep-title-spotify
+s-night-moves--bob-seger,s-nigth-moves--bob-seger,Night Moves,Nigth Moves,Bob Seger,6UBjSnyP1O5W5ndJoO9vUk,keep-title-spotify
+s-nightshift--commodores,s-nigthshift--commodores,Nightshift,Nigthshift,Commodores,23IK8TF2MSiLnuEjaYPfVV,keep-title-spotify
+s-heartache-tonight--eagles,s-heartache-tonigth--eagles,Heartache Tonight,Heartache Tonigth,Eagles,2bzgKuK3pVez40qUvo8sYr,keep-title-spotify
+s-living-inside-myself--gino-vannelli,s-liivng-inside-myself--gino-vannelli,Living Inside Myself,Liivng Inside Myself,Gino Vannelli,6IAh4MjV3GRkvIHrCbUFWY,keep-title-spotify
+s-the-breakup-song--greg-kihn-band,s-the-brekup-song--greg-kihn-band,The Breakup Song,The Brekup Song,Greg Kihn Band,5J9sCTakcfbaO3Ez4ykjQJ,keep-title-spotify
+s-everything--jody-watley,s-everythnig--jody-watley,Everything,Everythnig,Jody Watley,5p4xF15jnsw1rfi55Gv1lU,keep-title-spotify
+s-lonely-ol-night--john-cougar-mellencamp,s-lonley-ol-night--john-cougar-mellencamp,Lonely 'Ol Night,Lonley 'Ol Night,John Cougar Mellencamp,0TBMx8wWJkwSEVSOJUn21e,keep-title-spotify
+s-neutron-dance--pointer-sisters,s-neurtron-dance--pointer-sisters,Neutron Dance,Neurtron Dance,Pointer Sisters,3Uyxe1fbF4zWSEwy38qgMw,keep-title-spotify
+s-the-worlds-greatest--r-kelly,s-the-worlds-grteatest--r-kelly,The World's Greatest,The World's Grteatest,R. Kelly,6QeMRyd3BmSfJbaNay3dpe,keep-title-spotify
+s-swing-swing--all-american-rejects,s-swing-sawing--all-american-rejects,Swing Swing,Swing SAwing,All-American Rejects,003FTlCpBTM4eSqYSWPv4H,keep-title-spotify
+s-price-of-love--bad-english,s-prince-of-love--bad-english,Price Of Love,Prince Of Love,Bad English,56y9EmjGAAejQ6QX9blIGI,keep-title-spotify
+s-what-about-us--brandy,s-what-abotu-us--brandy,What About Us,What Abotu Us,Brandy,5L10F9RikmCvAVOsNmFslE,keep-title-spotify
+s-the-loco-motion--grand-funk,s-the-locomotion--grand-funk,The Loco-Motion,The Locomotion,Grand Funk,6saMwrHYHbgSm8WiAbH5RV,keep-title-spotify
+s-blaze-of-glory--jon-bon-jovi,s-5-blaze-of-glory--jon-bon-jovi,Blaze Of Glory,5 -Blaze Of Glory,Jon Bon Jovi,0XwjdpwvEwukcg3XU4Ibzt,keep-title-spotify
+s-roll-out-my-business--ludacris,s-roll-out-my-buisness--ludacris,Roll Out (My Business),Roll Out (My Buisness),Ludacris,4SyadrABZJIjeND1HPJS31,keep-title-spotify
+s-99-luftballons--nena,s-99-luftballoons--nena,99 Luftballons,99 Luftballoons,Nena,2IJftBfq7pJ43tfnOR0RB3,keep-title-spotify
+s-something-happened-on-the-way-to-heaven--phil-collins,s-something-happend-on-the-way-to-heaven--phil-collins,Something Happened On The Way To Heaven,Something Happend On The Way To Heaven,Phil Collins,4ziqqoW1o3P5EhNqK6CPb1,keep-title-spotify
+s-renegade--styx,s-rengade--styx,Renegade,Rengade,Styx,1CQqupcyMg7176PPmIVmSj,keep-title-spotify
+s-pillow-talk--sylvia,s-pillow-tak--sylvia,Pillow Talk,Pillow Tak,Sylvia,2BEeIp5vfO4rR2Qs5vkTLL,keep-title-spotify
+s-free-fallin--tom-petty,s-free-falling--tom-petty,Free Fallin',Free Falling,Tom Petty,5tVA6TkbaAH9QMITTQRrNv,keep-title-spotify
+s-the-night-the-lights-went-out-in-georgia--vicki-lawrence,s-the-nigth-the-lights-went-out-in-georgia--vicki-lawrence,The Night The Lights Went Out In Georgia,The Nigth The Lights Went Out In Georgia,Vicki Lawrence,4ZObql2ASJn1bvasBzjlyI,keep-title-spotify
+s-start-the-commotion--wiseguys,s-start-the-commostion--wiseguys,Start The Commotion,Start The Commostion,Wiseguys,0twRGRH1uG8XGH99X5R9V3,keep-title-spotify
+s-thank-you-for-loving-me--bon-jovi,s-thank-you-for-loing-me--bon-jovi,Thank You For Loving Me,Thank You For Loing Me,Bon Jovi,577MNC3o3L0lNIzx9abqOk,keep-title-spotify
+s-thank-you-for-loving-me--bon-jovi,s-thank-you-for-lovign-me--bon-jovi,Thank You For Loving Me,Thank You For Lovign Me,Bon Jovi,577MNC3o3L0lNIzx9abqOk,keep-title-spotify
+s-i-still-believe--brenda-k-starr,s-i-still-believes--brenda-k-starr,I Still Believe,I Still Believes,Brenda K. Starr,0tqFmacDPH8pSg2bBONMEc,keep-title-spotify
+s-thought-id-died-and-gone-to-heaven--bryan-adams,s-thought-id-died-and-gone-to-heven--bryan-adams,Thought I'd Died And Gone To Heaven,Thought I'd Died And Gone To Heven,Bryan Adams,68Qv4S2uJ0nLvdtWPrlOVt,keep-title-spotify
+s-old-fashion-love--commodores,s-old-fashioned-love--commodores,Old Fashion Love,Old Fashioned Love,Commodores,4uCZ87lJrOyc1L38MpaA08,keep-title-spotify
+s-two-occasions--deele,s-two-occassions--deele,Two Occasions,Two Occassions,Deele,0mt80ksFAwPHXyAlArU5Yc,keep-title-spotify
+s-stranded--heart,s-standed--heart,Stranded,Standed,Heart,5KwYd278TmyAkLs686tsyw,keep-title-spotify
+s-i-will-wait--hootie-the-blowfish,s-i-will-wiat--hootie-the-blowfish,I Will Wait,I Will Wiat,Hootie & The Blowfish,6dRx62IYTmySqYLVeLLMgo,keep-title-spotify
+s-naughty-girls-need-love-too--samantha-fox,s-naughty-girls-need-lovetoo--samantha-fox,Naughty Girls (Need Love Too),Naughty Girls (Need LoveToo),Samantha Fox,4FGAOmf2vxT7FF8w2vL6R6,keep-title-spotify
+s-help-me-make-it-through-the-night--sammi-smith,s-help-me-make-it-throughthe-night--sammi-smith,Help Me Make It Through The Night,Help Me Make It ThroughThe Night,Sammi Smith,2XWmbwp9FBAaFcSE9BLQzc,keep-title-spotify
+s-fortress-around-your-heart--sting,s-foretress-around-your-heart--sting,Fortress Around Your Heart,Foretress Around Your Heart,Sting,06IsyJksK6vgJX66rU77Ij,keep-title-spotify
+s-heart-of-stone--taylor-dayne,s-hearts-of-stone--taylor-dayne,Heart Of Stone,Hearts Of Stone,Taylor Dayne,3V1NOgRn1eTshgG7OiavSl,keep-title-spotify
+s-it-never-rains-in-southern-california--albert-hammond,s-8-it-never-rains-in-southern-california--albert-hammond,It Never Rains In Southern California,8 -It Never Rains In Southern California,Albert Hammond,6tunhVGD8C05MZNjSVIsjw,keep-title-spotify
+s-only-yesterday--carpenters,s-only-yestereday--carpenters,Only Yesterday,Only Yestereday,Carpenters,6pVLgwDRTCORcbn5czge5R,keep-title-spotify
+s-love-can-move-mountains--celine-dion,s-love-can-moove-mountains--celine-dion,Love Can Move Mountains,Love Can Moove Mountains,Celine Dion,38XUHcIwtJoiEXTyrC8pF9,keep-title-spotify
+s-new-sensation--inxs,s-new-sensations--inxs,New Sensation,New Sensations,INXS,2bxY1baYlyXNzmjOkFvqId,keep-title-spotify
+s-grease-megamix--john-travolta-olivia-newton-john,s-greae-megamix--john-travolta-olivia-newton-john,Grease Megamix,Greae Megamix,John Travolta & Olivia Newton-John,43KwxH3woD4qfsKFqvnLPe,keep-title-spotify
+s-aint-no-stoppin-us-now--mcfadden-whitehead,s-aint-no-stopping-us-now--mcfadden-whitehead,Ain't No Stoppin' Us Now,Ain't No Stopping Us Now,McFadden & Whitehead,4Ymk3pqpkGx19gyxxUj5LK,keep-title-spotify
+s-we-fit-together--o-town,s-we-fitr-together--o-town,We Fit Together,We Fitr Together,O-Town,0BCZ70H45ADTjY0VmhcMwk,keep-title-spotify
+s-use-ta-be-my-girl--ojays,s-used-ta-be-my-girl--ojays,Use Ta Be My Girl,Used Ta Be My Girl,O'Jays,5K3aLetDYAPtX1q0PTR1a5,keep-title-spotify
+s-native-new-yorker--odyssey,s-naitve-new-yorker--odyssey,Native New Yorker,Naitve New Yorker,Odyssey,0PVgef4kvggErf7OS2oktc,keep-title-spotify
+s-angelia--richard-marx,s-angelina--richard-marx,Angelia,Angelina,Richard Marx,2cG2bZy32qIxWVbFrobSQ1,keep-title-spotify
+s-hold-on-to-the-nights--richard-marx,s-hold-on-to-the-nigths--richard-marx,Hold On To The Nights,Hold On To The Nigths,Richard Marx,3F2YXxSOC9dPmxXdrh6mYl,keep-title-spotify
+s-some-guys-have-all-the-luck--rod-stewart,s-some-guys-hae-all-the-luck--rod-stewart,Some Guys Have All The Luck,Some Guys Hae All The Luck,Rod Stewart,53Eqyg5eFqyuUCaSwozq4f,keep-title-spotify
+s-undercover-of-the-night--rolling-stones,s-under-cover-of-the-night--rolling-stones,Undercover Of The Night,Under Cover Of The Night,Rolling Stones,051D5qOJnz0uPpEMjO2sp9,keep-title-spotify
+s-sweet-surrender--sarah-mclachlan,s-swet-surrender--sarah-mclachlan,Sweet Surrender,Swet Surrender,Sarah McLachlan,46ShsS3tyqJAJdxUjPezdI,keep-title-spotify
+s-whoomp-there-it-is--tag-team,s-whoomp-threre-it-is--tag-team,Whoomp! (There It Is),Whoomp! (Threre It Is),Tag Team,0SuYcbenEg2MdkZunyqtwN,keep-title-spotify
+s-piece-of-my-heart--tara-kemp,s-pieces-of-my-heart--tara-kemp,Piece Of My Heart,Pieces Of My Heart,Tara Kemp,1jRAg7uqdsm5VYKKeEVKVd,keep-title-spotify
+s-tryin-to-live-my-life-without-you--bob-seger,s-tryin-to-live-my-life-witout-you--bob-seger,Tryin' To Live My Life Without You,Tryin' To Live My Life Witout You,Bob Seger,5Pu79RyycysHxtXtSMFhbH,keep-title-spotify
+s-tryin-to-live-my-life-without-you--bob-seger,s-trying-to-live-my-life-without-you--bob-seger,Tryin' To Live My Life Without You,Trying To Live My Life Without You,Bob Seger,5Pu79RyycysHxtXtSMFhbH,keep-title-spotify
+s-feelin-stronger-every-day--chicago,s-feelin-stronger-everyday--chicago,Feelin' Stronger Every Day,Feelin' Stronger Everyday,Chicago,0tOCULBiOd2RcRSM2kJNhr,keep-title-spotify
+s-swearin-to-god--frankie-valli,s-swaerin-to-god--frankie-valli,Swearin' To God,Swaerin' To God,Frankie Valli,0acb2keXDYa5HA2n7pYhk6,keep-title-spotify
+s-wasted-days-and-wasted-nights--freddy-fender,s-wasted-days-and-wasted-nigths--freddy-fender,Wasted Days And Wasted Nights,Wasted Days And Wasted Nigths,Freddy Fender,3xPer22ZLDCRQtb6Z03ykt,keep-title-spotify
+s-tonight-tonight-tonight--genesis,s-tonight-tonight-tonigth--genesis,"Tonight, Tonight, Tonight","Tonight, Tonight Tonigth",Genesis,5Djof0IgvGDl5RN0TZnNgT,keep-title-spotify
+s-keep-it-comin--keith-sweat,s-keep-it-coming--keith-sweat,Keep It Comin',Keep It Coming,Keith Sweat,5DcIkTnThkzh1fTnF6juFx,keep-title-spotify
+s-justify-my-love--madonna,s-justfiy-my-love--madonna,Justify My Love,Justfiy My Love,Madonna,6NBGabiAuQklrfkufcOqlN,keep-title-spotify
+s-money-dont-matter-2-night--prince-the-npg,s-money-doesnt-matter-2-night--prince-the-npg,Money Don't Matter 2 Night,Money Doesn't Matter 2 Night,Prince & The N.P.G.,1E4ekAsxHLzZlNGYHipj9N,keep-title-spotify
+s-love-and-emotion--stevie-b,s-love-and-emotions--stevie-b,Love And Emotion,Love And Emotions,Stevie B,56rYhvhUO242hSlVzUrNVW,keep-title-spotify
+s-beautiful-girl--inxs,s-beatiful-girl--inxs,Beautiful Girl,Beatiful Girl,INXS,6N81xlWzMaEYhjHry55OSI,keep-title-spotify
+s-trying-to-hold-on-to-my-woman--lamont-dozier,s-trying-to-hold-onto-my-woman--lamont-dozier,Trying To Hold On To My Woman,Trying To Hold Onto My Woman,Lamont Dozier,1p6fvUjZpBIR0LLYc90ez1,keep-title-spotify
+s-this-night-wont-last-forever--michael-johnson,s-this-nigth-wont-last-forever--michael-johnson,This Night Won't Last Forever,This Nigth Won't Last Forever,Michael Johnson,3u9g38eyqu5eJxU4Mhhzam,keep-title-spotify
+s-bop-til-you-drop--rick-springfield,s-bop-till-you-drop--rick-springfield,Bop 'Til You Drop,Bop 'Till You Drop,Rick Springfield,4Eu7V4TvsYTPgqE2U4vmuV,keep-title-spotify
+s-object-of-my-desire--starpoint,s-object-of-my-desires--starpoint,Object Of My Desire,Object Of My Desires,Starpoint,63Ql2zSLiBryLRPihaUToK,keep-title-spotify
+s-how-you-gonna-act-like-that--tyrese,s-how-you-gonna-act-likethat--tyrese,How You Gonna Act Like That,How You Gonna Act LikeThat,Tyrese,3OUApyz3jDB3syGUNGqB1d,keep-title-spotify
+s-miracle--whitney-houston,s-miracles--whitney-houston,Miracle,Miracles,Whitney Houston,6LuRPg5tHDwcyXvEvrtVxP,keep-title-spotify
+s-down-so-long--jewel,s-down-so-loing--jewel,Down So Long,Down So Loing,Jewel,47f5nT8JIRG43AH0hYbQCJ,keep-title-spotify

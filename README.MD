@@ -11,5 +11,6 @@ There may be mistakes so please feel free to contibute to help clean it up.
 - `shows.json` — one record per show date
 - `artists.csv` / `artist_aliases.csv` — one row per artist after mechanical clustering (case, spacing, punctuation, apostrophes, initials). Aliases map raw MP3 spellings to that artist
 - `songs.csv` / `song_aliases.csv` — one row per song after the same clustering. Aliases map raw title+artist strings to that song
+- `song_merges.csv` — reviewed merges (Spotify-confirmed typos). Applied when the catalog is rebuilt; `allSongs.csv` is left as tagged
 
-Canonical names are the spelling that appears on the most weeks. Artist credits that appear as both `&` and `and` are one artist (`&` preferred). Leading `The`, `&` vs `and` in song titles, featured-credit wording, and letter-level typos are not merged yet.
+Canonical names are the spelling that appears on the most weeks. Artist credits that appear as both `&` and `and` are one artist (`&` preferred). Leading `The`, `&` vs `and` in song titles, featured-credit wording, and remaining letter-level typos are not merged yet.
