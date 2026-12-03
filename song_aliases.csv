@@ -24,7 +24,7 @@ s-19--paul-hardcastle,19,Paul Hardcastle,9,1985-06-22,1987-02-07,true
 s-19-2000--gorillaz,19-2000,Gorillaz,7,2002-02-16,2002-03-30,true
 s-1900-yesterday--liz-damons-orient-express,1900 Yesterday,Liz Damon's Orient Express,3,1971-01-30,1971-02-13,true
 s-1979--smashing-pumpkins,1979,Smashing Pumpkins,24,1996-02-03,1999-08-14,true
-s-1999--prince,1999,Prince,9,1983-06-18,1999-09-04,true
+s-1999--prince,1999,Prince,10,1983-06-18,1999-09-04,true
 s-2-become-1--spice-girls,2 Become 1,Spice Girls,1,1998-01-03,1998-01-03,true
 s-2-legit-2-quit--mc-hammer,2 Legit 2 Quit,MC Hammer,5,1991-11-30,1992-01-11,true
 s-2-to-make-it-right--seduction,2 To Make It Right,Seduction,12,1989-12-02,1990-12-29,true
@@ -178,7 +178,7 @@ s-after-all--cher-peter-cetera,After All,Peter Cetera & Cher,6,1989-04-01,2001-1
 s-after-all--cher-peter-cetera,After All,Cher and Peter Cetera,2,1990-09-15,1991-08-03,false
 s-after-all-this-time--cher-peter-cetera,After All This Time,Cher & Peter Cetera,1,1989-05-13,1989-05-13,true
 s-after-midnight--eric-clapton,After Midnight,Eric Clapton,7,1970-11-14,1970-12-26,true
-s-after-the-fall--journey,After The Fall,Journey,7,1983-07-23,1983-09-10,true
+s-after-the-fall--journey,After The Fall,Journey,8,1983-07-23,1983-09-10,true
 s-after-the-glitter-fades--stevie-nicks,After The Glitter Fades,Stevie Nicks,4,1982-06-12,1982-07-03,true
 s-after-the-gold-rush--prelude,After The Gold Rush,Prelude,5,1974-11-02,1974-11-30,true
 s-after-the-love-has-gone--earth-wind-fire,After The Love Has Gone,"Earth, Wind & Fire",13,1979-07-28,1979-12-29,true
@@ -338,7 +338,7 @@ s-all-the-things-she-said--simple-minds,All The Things She Said,Simple Minds,6,1
 s-all-the-things-she-said--tatu,All The Things She Said,T.A.T.U.,19,2003-01-04,2003-12-27,true
 s-all-the-things-she-said--tatu,All Th eThings She Said,T.A.T.U.,1,2003-03-22,2003-03-22,false
 s-all-the-young-dudes--mott-the-hoople,All The Young Dudes,Mott The Hoople,3,1972-11-04,1972-11-18,true
-s-all-this-love--debarge,All This Love,DeBarge,7,1983-05-28,1983-07-23,true
+s-all-this-love--debarge,All This Love,DeBarge,8,1983-05-28,1983-07-30,true
 s-all-this-love--debarge,All That Love,DeBarge,1,1983-06-18,1983-06-18,false
 s-all-this-time--sting,All This Time,Sting,11,1991-01-26,1991-12-21,true
 s-all-this-time--tiffany,All This Time,Tiffany,9,1989-01-21,1990-03-31,true
@@ -643,7 +643,7 @@ s-baby-im-burnin--dolly-parton,Baby I'm Burnin',Dolly Parton,7,1979-01-13,1979-0
 s-baby-im-yours--shai,Baby I'm Yours,Shai,20,1993-06-19,1994-01-01,true
 s-baby-its-tonight--jude-cole,Baby It's Tonight,Jude Cole,10,1990-04-21,1990-12-22,true
 s-baby-its-tonight--jude-cole,"Baby, It's Tonight",Jude Cole,3,1990-04-28,1990-06-09,false
-s-baby-jane--rod-stewart,Baby Jane,Rod Stewart,7,1983-06-11,1983-08-06,true
+s-baby-jane--rod-stewart,Baby Jane,Rod Stewart,8,1983-06-11,1983-08-06,true
 s-baby-let-me-kiss-you--king-floyd,Baby Let Me Kiss You,King Floyd,6,1971-04-03,1971-05-15,true
 s-baby-let-me-take-you-in-my-arms--detroit-emeralds,Baby Let Me Take You (In My Arms),Detroit Emeralds,3,1972-08-19,1972-09-09,true
 s-baby-let-me-take-you-in-my-arms--detroit-emeralds,Baby Let Me Take You,Detroit Emeralds,2,1972-07-29,1972-08-12,false
@@ -1003,7 +1003,7 @@ s-bootylicious--destinys-child,Bootylicious,Destiny's Child,14,2001-06-16,2001-1
 s-bootylicious--destinys-child,Boottylicious,Destiny's Child,1,2001-06-09,2001-06-09,false
 s-bop-til-you-drop--rick-springfield,Bop 'Til You Drop,Rick Springfield,8,1984-09-08,1984-11-03,true
 s-bop-til-you-drop--rick-springfield,Bop 'Till You Drop,Rick Springfield,1,1984-10-06,1984-10-06,false
-s-border--america,The Border,America,5,1983-07-16,1983-08-20,true
+s-border--america,The Border,America,6,1983-07-16,1983-08-20,true
 s-border-song--aretha-franklin,Border Song,Aretha Franklin,2,1970-12-19,1970-12-26,true
 s-borderline--madonna,Borderline,Madonna,16,1984-04-14,1984-12-29,true
 s-borderlines--jeffrey-osborne,The Borderlines,Jeffrey Osborne,2,1985-03-02,1985-03-09,true
@@ -1391,7 +1391,7 @@ s-chick-a-boom--daddy-dewdrop,Chick-A-Boom,Daddy Dewdrop,14,1971-04-10,1975-04-0
 s-child-inside--qkumba-zoo,The Child (Inside),Qkumba Zoo,3,1996-10-19,1996-11-02,true
 s-children--robert-miles,Children,Robert Miles,15,1996-05-18,1996-12-28,true
 s-children-of-the-night--richard-marx,Children Of The Night,Richard Marx,13,1990-05-05,1990-12-22,true
-s-china-girl--david-bowie,China Girl,David Bowie,11,1983-07-09,1983-12-31,true
+s-china-girl--david-bowie,China Girl,David Bowie,12,1983-07-09,1983-12-31,true
 s-china-grove--doobie-brothers,China Grove,Doobie Brothers,7,1973-09-15,1973-11-03,true
 s-chipmunk-song--david-seville-the-chipmunks,The Chipmunk Song,David Seville & The Chipmunks,3,1971-12-25,1976-12-24,true
 s-chipmunk-song--david-seville-the-chipmunks,Chipmunk Song,David Seville,1,1980-07-05,1980-07-05,false
@@ -1488,7 +1488,7 @@ s-come-back--j-geils-band,Come Back,J. Geils Band,5,1980-03-08,1980-04-05,true
 s-come-back--londonbeat,Come Back,Londonbeat,11,1995-02-18,1995-12-23,true
 s-come-back-stay--paul-young,Come Back And Stay,Paul Young,8,1984-03-03,1984-04-21,true
 s-come-back-to-me--janet-jackson,Come Back To Me,Janet Jackson,18,1990-07-07,1994-08-06,true
-s-come-dancing--kinks,Come Dancing,Kinks,12,1983-05-28,1988-07-04,true
+s-come-dancing--kinks,Come Dancing,Kinks,13,1983-05-28,1988-07-04,true
 s-come-get-it--badfinger,Come And Get It,Badfinger,1,1971-01-02,1971-01-02,true
 s-come-get-to-this--marvin-gaye,Come Get To This,Marvin Gaye,6,1973-11-17,1974-01-05,true
 s-come-get-your-love--badfinger,Come And Get Your Love,Badfinger,1,1974-03-23,1974-03-23,true
@@ -1688,7 +1688,7 @@ s-cupid-ive-loved-you-for-a-long-time--spinners,Cupid/I've Loved You For A Long 
 s-curly-shuffle--jump-n-the-saddle,The Curly Shuffle,Jump 'N The Saddle,5,1984-01-07,1984-02-04,true
 s-curly-shuffle--jump-n-the-saddle,The Curly Shuffle,Jump 'n The Saddle,1,1983-12-24,1983-12-24,false
 s-cut-the-cake--average-white-band,Cut The Cake,Average White Band,12,1975-04-26,1975-12-27,true
-s-cuts-like-a-knife--bryan-adams,Cuts Like A Knife,Bryan Adams,6,1983-06-25,1983-08-13,true
+s-cuts-like-a-knife--bryan-adams,Cuts Like A Knife,Bryan Adams,7,1983-06-25,1983-08-13,true
 s-da-dip--freak-nasty,Da Dip,Freak Nasty,2,1997-06-21,1997-06-28,true
 s-da-doo-doo-ron-ron--shaun-cassidy,Da Doo Doo Ron Ron,Shaun Cassidy,1,1977-07-23,1977-07-23,true
 s-da-doo-ron-ron--shaun-cassidy,Da Doo Ron Ron,Shaun Cassidy,11,1977-06-04,1977-12-24,true
@@ -2333,7 +2333,7 @@ s-el-condor-pasa--simon-garfunkel,El Condor Pasa,Simon & Garfunkel,7,1970-09-26,
 s-el-paso--marty-robbins,El Paso,Marty Robbins,1,1980-06-28,1980-06-28,true
 s-elected--alice-cooper,Elected,Alice Cooper,6,1972-10-21,1972-11-25,true
 s-election-day--arcadia,Election Day,Arcadia,12,1985-11-02,1987-01-03,true
-s-electric-avenue--eddy-grant,Electric Avenue,Eddy Grant,13,1983-05-21,1983-12-31,true
+s-electric-avenue--eddy-grant,Electric Avenue,Eddy Grant,14,1983-05-21,1983-12-31,true
 s-electric-avenue--eddy-grant,Electric Avenue,Eddie Grant,1,1983-07-09,1983-07-09,false
 s-electric-barbarella--duran-duran,Electric Barbarella,Duran Duran,5,1997-10-18,1997-11-15,true
 s-electric-blue--icehouse,Electric Blue,Icehouse,13,1988-03-19,1988-06-11,true
@@ -2406,7 +2406,7 @@ s-everlasting-love--howard-john,Everlasting Love,Howard John,1,1989-04-01,1989-0
 s-everlasting-love--howard-jones,Everlasting Love,Howard Jones,11,1989-04-08,1989-06-17,true
 s-everlasting-love--rex-smith-rachel-sweet,Everlasting Love,Rex Smith & Rachel Sweet,4,1981-08-08,1981-08-29,true
 s-every-1s-a-winner--hot-chocolate,Every 1's A Winner,Hot Chocolate,1,1979-01-27,1979-01-27,true
-s-every-breath-you-take--police,Every Breath You Take,Police,33,1983-06-04,2002-01-26,true
+s-every-breath-you-take--police,Every Breath You Take,Police,34,1983-06-04,2002-01-26,true
 s-every-day-of-my-life--bobby-vinton,Every Day Of My Life,Bobby Vinton,8,1972-03-18,1972-05-06,true
 s-every-day-of-the-week--jade,Every Day Of The Week,Jade,25,1994-11-12,1995-12-30,true
 s-every-heartbeat--amy-grant,Every Heartbeat,Amy Grant,16,1991-06-22,1991-12-28,true
@@ -2528,7 +2528,7 @@ s-faithful--go-west,Faithful,Go West,13,1992-11-14,1993-12-25,true
 s-faithfully--journey,Faithfully,Journey,22,1983-04-30,2000-07-29,true
 s-faithfully--journey,Faithfully,Jouney,1,1985-11-09,1985-11-09,false
 s-fake--alexander-oneal,Fake,Alexander O'Neal,6,1987-09-05,1987-10-10,true
-s-fake-friends--joan-jett-the-blackhearts,Fake Friends,Joan Jett & The Blackhearts,3,1983-08-06,1983-08-20,true
+s-fake-friends--joan-jett-the-blackhearts,Fake Friends,Joan Jett & The Blackhearts,4,1983-07-30,1983-08-20,true
 s-fall-down--toad-the-wet-sprocket,Fall Down,Toad The Wet Sprocket,9,1994-06-25,1994-08-20,true
 s-fall-from-grace--amanda-marshall,Fall From Grace,Amanda Marshall,1,1997-02-22,1997-02-22,true
 s-fall-in-love-again--eddie-money,Fall In Love Again,Eddie Money,4,1992-06-06,1992-06-27,true
@@ -2672,7 +2672,7 @@ s-flagpole-sitta--harvey-danger,Flagpole Sitta,Harvey Danger,11,1998-08-08,1998-
 s-flame--cheap-trick,The Flame,Cheap Trick,17,1988-05-21,2002-06-22,true
 s-flames-of-paradise--jennifer-rush-elton-john,Flames Of Paradise,Jennifer Rush with Elton John,3,1987-07-04,1987-07-18,true
 s-flash-light--parliament,Flash Light,Parliament,1,1978-12-23,1978-12-23,true
-s-flashdancewhat-a-feeling--irene-cara,Flashdance...What A Feeling,Irene Cara,25,1983-04-16,1990-03-19,true
+s-flashdancewhat-a-feeling--irene-cara,Flashdance...What A Feeling,Irene Cara,26,1983-04-16,1990-03-19,true
 s-flashlight--parliament,Flashlight,Parliament,10,1978-02-25,1978-05-13,true
 s-flavor-of-the-weak--american-hi-fi,Flavor Of The Weak,American Hi-Fi,17,2001-04-14,2001-12-29,true
 s-flavor-of-the-weak--american-hi-fi,Flavor Of The Weak,American Hi- Fi,3,2001-06-09,2001-08-11,false
@@ -3689,7 +3689,7 @@ s-horse-with-no-name--america,Horse With No Name,America,1,1972-12-30,1972-12-30
 s-hosannah-song--jesus-christ-superstar-cast,The Hosannah Song,Jesus Christ Superstar Cast,1,1971-05-08,1971-05-08,true
 s-hot-blooded--foreigner,Hot Blooded,Foreigner,15,1978-07-08,1978-12-30,true
 s-hot-child-in-the-city--nick-gilder,Hot Child In The City,Nick Gilder,22,1978-08-05,1980-07-05,true
-s-hot-girls-in-love--loverboy,Hot Girls In Love,Loverboy,10,1983-07-09,1983-12-31,true
+s-hot-girls-in-love--loverboy,Hot Girls In Love,Loverboy,11,1983-07-09,1983-12-31,true
 s-hot-in-herre--nelly,Hot In Herre,Nelly,22,2002-05-11,2002-12-28,true
 s-hot-in-the-city--billy-idol,Hot In The City,Billy Idol,9,1982-08-07,1982-10-02,true
 s-hot-legs--rod-stewart,Hot Legs,Rod Stewart,2,1978-03-11,1978-03-25,true
@@ -3770,9 +3770,9 @@ s-how-you-remind-me--nickelback,How YoU Remind Me,Nickelback,2,2001-10-27,2002-0
 s-hows-it-going-to-be--third-eye-blind,How's It Going To Be,Third Eye Blind,30,1997-11-22,2000-08-05,true
 s-human--human-league,Human,Human League,17,1986-09-27,1989-03-04,true
 s-human-nature--madonna,Human Nature,Madonna,4,1995-07-15,1995-08-05,true
-s-human-nature--michael-jackson,Human Nature,Michael Jackson,12,1983-08-06,1993-10-30,true
+s-human-nature--michael-jackson,Human Nature,Michael Jackson,13,1983-07-30,1993-10-30,true
 s-human-touch--bruce-springsteen,Human Touch,Bruce Springsteen,10,1992-03-21,1998-03-28,true
-s-human-touch--rick-springfield,Human Touch,Rick Springfield,10,1983-07-23,1983-10-01,true
+s-human-touch--rick-springfield,Human Touch,Rick Springfield,11,1983-07-23,1983-10-01,true
 s-human-wheels--john-mellencamp,Human Wheels,John Mellencamp,11,1993-09-25,1993-12-04,true
 s-hummingbird--seals-crofts,Hummingbird,Seals & Crofts,8,1973-02-17,1973-04-14,true
 s-humpin-around--bobby-brown,Humpin' Around,Bobby Brown,14,1992-08-08,1992-12-26,true
@@ -3788,7 +3788,7 @@ s-hurt-by-love--bodeans,Hurt By Love,Bodeans,4,1996-12-14,1997-01-18,true
 s-hurt-so-bad--lettermen,Hurt So Bad,Lettermen,1,1971-01-16,1971-01-16,true
 s-hurt-so-bad--linda-ronstadt,Hurt So Bad,Linda Ronstadt,12,1980-04-19,1980-12-27,true
 s-hurting-each-other--carpenters,Hurting Each Other,Carpenters,11,1972-01-22,1972-12-23,true
-s-hurts-so-good--john-cougar,Hurts So Good,John Cougar,24,1982-05-22,1987-02-07,true
+s-hurts-so-good--john-cougar,Hurts So Good,John Cougar,25,1982-05-22,1987-02-07,true
 s-hurts-so-good--john-cougar,Hurt So Good,John Cougar,1,1987-07-05,1987-07-05,false
 s-hurts-so-good--millie-jackson,Hurts So Good,Millie Jackson,2,1973-09-29,1973-10-20,true
 s-hustle--van-mccoy-soul-city-symphony,The Hustle,Van McCoy & Soul City Symphony,1,1979-09-29,1979-09-29,true
@@ -4525,7 +4525,7 @@ s-ill-still-be-loving-you--restless-heart,I'll Still Be Loving You,Restless Hear
 s-ill-take-you-there--general-public,I'll Take You There,General Public,15,1994-04-09,1994-12-31,true
 s-ill-take-you-there--general-public,I'll Take You There,General  Public,1,1994-06-04,1994-06-04,false
 s-ill-take-you-there--staple-singers,I'll Take You There,Staple Singers,16,1972-04-15,1980-07-12,true
-s-ill-tumble-4-ya--culture-club,I'll Tumble 4 Ya,Culture Club,12,1983-07-16,1983-12-31,true
+s-ill-tumble-4-ya--culture-club,I'll Tumble 4 Ya,Culture Club,13,1983-07-16,1983-12-31,true
 s-ill-wait--edwin-mccain,I'll Wait,Edwin McCain,1,1998-09-26,1998-09-26,true
 s-ill-wait--van-halen,I'll Wait,Van Halen,10,1984-04-21,1984-06-23,true
 s-im-a-believer--matchbox-20,I'm A Believer,Matchbox 20,1,2001-08-18,2001-08-18,true
@@ -4612,7 +4612,7 @@ s-im-sorry--john-denver,I'm Sorry,John Denver,9,1975-08-30,1980-03-01,true
 s-im-still-in-love-with-you--al-green,I'm Still In Love With You,Al Green,9,1972-07-15,1972-09-23,true
 s-im-still-in-love-with-you--new-edition,I'm Still In Love With You,New Edition,22,1996-10-12,1997-12-27,true
 s-im-still-searching--glass-tiger,I'm Still Searching,Glass Tiger,4,1988-05-14,1988-06-04,true
-s-im-still-standing--elton-john,I'm Still Standing,Elton John,12,1983-05-14,1985-02-16,true
+s-im-still-standing--elton-john,I'm Still Standing,Elton John,13,1983-05-14,1985-02-16,true
 s-im-still-standing--glass-tiger,I'm Still Standing,Glass Tiger,1,1988-05-07,1988-05-07,true
 s-im-stone-in-love-with-you--stylistics,I'm Stone In Love With You,Stylistics,6,1972-11-11,1972-12-16,true
 s-im-telling-you-im-not-going--jennifer-holliday,And I'm Telling You I'm Not Going,Jennifer Holliday,7,1982-07-31,1982-09-11,true
@@ -4742,7 +4742,7 @@ s-is-it-true--mr-mister,Is It True,Mr. Mister,1,1986-04-12,1986-04-12,true
 s-is-it-you--lee-ritenour,Is It You,Lee Ritenour,8,1981-05-23,1981-07-18,true
 s-is-she-really-going-out-with-him--joe-jackson,Is She Really Going Out With Him,Joe Jackson,4,1979-07-14,1979-08-18,true
 s-is-she-really-going-out-with-him--joe-jackson,Is She Really Going Out With Him-,Joe Jackson,3,1979-07-28,1979-08-25,false
-s-is-there-something-i-should-know--duran-duran,Is There Something I Should Know,Duran Duran,11,1983-06-18,1983-12-31,true
+s-is-there-something-i-should-know--duran-duran,Is There Something I Should Know,Duran Duran,12,1983-06-18,1983-12-31,true
 s-is-this-love--survivor,Is This Love,Survivor,12,1986-11-15,1988-01-02,true
 s-is-this-love--whitesnake,Is This Love,Whitesnake,12,1987-11-07,1988-01-30,true
 s-is-this-love--whitesnake,Is This Love,Whitensnake,1,1991-08-03,1991-08-03,false
@@ -4792,7 +4792,7 @@ s-its-a-love-thing--whispers,It's A Love Thing,Whispers,5,1981-03-28,1981-04-25,
 s-its-a-miracle--barry-manilow,It's A Miracle,Barry Manilow,7,1975-03-29,1975-05-17,true
 s-its-a-miracle--culture-club,It's A Miracle,Culture Club,9,1984-05-19,1984-07-14,true
 s-its-a-miracle--men-at-work,It's A Miracle,Men At Work,1,1983-07-16,1983-07-16,true
-s-its-a-mistake--men-at-work,It's A Mistake,Men At Work,11,1983-07-09,1983-12-31,true
+s-its-a-mistake--men-at-work,It's A Mistake,Men At Work,12,1983-07-09,1983-12-31,true
 s-its-a-shame--spinners,It's A Shame,Spinners,11,1970-08-22,1971-01-02,true
 s-its-a-shame-my-sister--monie-love,It's A Shame (My Sister),Monie Love,4,1991-05-04,1991-05-25,true
 s-its-a-sin--pet-shop-boys,It's A Sin,Pet Shop Boys,10,1987-09-26,1987-11-28,true
@@ -5099,7 +5099,7 @@ s-k-jee--nite-liters,K-Jee,Nite-Liters,1,1971-09-11,1971-09-11,true
 s-karma-chameleon--culture-club,Karma Chameleon,Culture Club,16,1983-12-10,1990-09-02,true
 s-karma-chameleon--culture-club,Karma Chameleon,Cultue Club,1,1984-03-03,1984-03-03,false
 s-keep-coming-back--richard-marx,Keep Coming Back,Richard Marx,11,1991-11-09,1992-02-01,true
-s-keep-feeling-fascination--human-league,(Keep Feeling) Fascination,Human League,12,1983-07-09,1983-12-31,true
+s-keep-feeling-fascination--human-league,(Keep Feeling) Fascination,Human League,13,1983-07-09,1983-12-31,true
 s-keep-givin-me-your-love--cece-peniston,Keep Givin' Me Your Love,CeCe Peniston,1,1995-02-18,1995-02-18,true
 s-keep-it-comin--keith-sweat,Keep It Comin',Keith Sweat,9,1992-01-04,1992-03-07,true
 s-keep-it-comin--keith-sweat,Keep It Coming,Keith Sweat,1,1992-01-25,1992-01-25,false
@@ -5255,7 +5255,7 @@ s-lately--divine,Lately,Divine,20,1998-11-14,1999-04-17,true
 s-lately--divine,Lately,Divin,1,1999-04-03,1999-04-03,false
 s-lately--jodeci,Lately,Jodeci,18,1993-07-10,1994-01-01,true
 s-laughter-in-the-rain--neil-sedaka,Laughter In The Rain,Neil Sedaka,16,1974-11-16,1979-08-11,true
-s-lawyers-in-love--jackson-browne,Lawyers In Love,Jackson Browne,12,1983-07-16,1983-12-31,true
+s-lawyers-in-love--jackson-browne,Lawyers In Love,Jackson Browne,13,1983-07-16,1983-12-31,true
 s-lay-a-little-lovin-on-me--robin-mcnamara,Lay A Little Lovin' On Me,Robin McNamara,8,1970-07-18,1970-09-05,true
 s-lay-down-candles-in-the-rain--melanie,Lay Down (Candles In The Rain),Melanie,8,1970-07-11,1975-07-05,true
 s-lay-down-sally--eric-clapton,Lay Down Sally,Eric Clapton,17,1978-02-04,1978-12-30,true
@@ -5940,7 +5940,7 @@ s-manassas-rock-roll-crazies--stephen-stills,Manassas - Rock And Roll Crazies,St
 s-mandolin-rain--bruce-hornsby-the-range,Mandolin Rain,Bruce Hornsby & The Range,14,1987-01-31,1988-06-04,true
 s-mandy--barry-manilow,Mandy,Barry Manilow,15,1974-12-07,1979-08-11,true
 s-maneater--daryl-hall-john-oates,Maneater,Daryl Hall & John Oates,18,1982-11-06,1989-11-20,true
-s-maniac--michael-sembello,Maniac,Michael Sembello,18,1983-07-09,1990-07-04,true
+s-maniac--michael-sembello,Maniac,Michael Sembello,19,1983-07-09,1990-07-04,true
 s-manic-monday--bangles,Manic Monday,Bangles,16,1986-02-22,1988-05-30,true
 s-margaritaville--jimmy-buffett,Margaritaville,Jimmy Buffett,16,1977-05-07,1982-04-24,true
 s-maria-maria--santana-g-b,"Maria, Maria",Santana Featuring G&B,2,2000-01-29,2000-03-25,true
@@ -6434,7 +6434,7 @@ s-never-gonna-fall-in-love-again--eric-carmen,Never Gonna Fall In Love,Eric Carm
 s-never-gonna-give-you-up--barry-white,Never Gonna Give You Up,Barry White,1,1974-12-21,1974-12-21,true
 s-never-gonna-give-you-up--rick-astley,Never Gonna Give You Up,Rick Astley,15,1988-01-23,1990-09-02,true
 s-never-gonna-let-you-down--surface,Never Gonna Let You Down,Surface,9,1991-05-25,1991-07-20,true
-s-never-gonna-let-you-go--sergio-mendes,Never Gonna Let You Go,Sergio Mendes,16,1983-05-14,1986-06-14,true
+s-never-gonna-let-you-go--sergio-mendes,Never Gonna Let You Go,Sergio Mendes,17,1983-05-14,1986-06-14,true
 s-never-had-a-dream-come-true--s-club-7,Never Had A Dream Come True,S Club 7,19,2001-02-17,2003-11-08,true
 s-never-had-a-dream-come-true--s-club-7,Never Had A  Dream Come True,S Club 7,1,2002-07-20,2002-07-20,false
 s-never-keeping-secrets--babyface,Never Keeping Secrets,Babyface,10,1993-11-27,1994-02-12,true
@@ -6908,7 +6908,7 @@ s-our-day-will-come--frankie-valli,Our Day Will Come,Frankie Valli,7,1975-11-08,
 s-our-day-will-come--ruby-the-romantics,Our Day Will Come,Ruby & The Romantics,1,1980-11-29,1980-11-29,true
 s-our-feelings--babyface,And Our Feelings,Babyface,11,1994-03-05,1994-12-24,true
 s-our-house--crosby-stills-nash,Our House,"Crosby, Stills & Nash",6,1970-10-10,1970-11-14,true
-s-our-house--madness,Our House,Madness,12,1983-05-28,1983-12-31,true
+s-our-house--madness,Our House,Madness,13,1983-05-28,1983-12-31,true
 s-our-lips-are-sealed--go-gos,Our Lips Are Sealed,Go-Go's,12,1981-10-24,1982-12-25,true
 s-our-love--natalie-cole,Our Love,Natalie Cole,15,1978-02-11,1978-12-30,true
 s-our-love-dont-throw-it-all-away--andy-gibb,(Our Love) Don't Throw It All Away,Andy Gibb,9,1978-11-04,1979-01-27,true
@@ -7054,7 +7054,7 @@ s-piece-of-my-heart--tara-kemp,Piece Of My Heart,Tara Kemp,9,1991-06-08,1991-12-
 s-piece-of-my-heart--tara-kemp,Pieces Of My Heart,Tara Kemp,2,1991-07-06,1991-07-20,false
 s-pieces-of-april--three-dog-night,Pieces Of April,Three Dog Night,6,1972-12-09,1973-02-03,true
 s-pieces-of-april--three-dog-night,Piece Of April,Three Dog Night,1,1973-01-27,1973-01-27,false
-s-pieces-of-ice--diana-ross,Pieces Of Ice,Diana Ross,3,1983-07-23,1983-08-13,true
+s-pieces-of-ice--diana-ross,Pieces Of Ice,Diana Ross,4,1983-07-23,1983-08-13,true
 s-pillow-talk--sylvia,Pillow Talk,Sylvia,12,1973-04-28,1973-12-29,true
 s-pillow-talk--sylvia,Pillow Tak,Sylvia,1,1973-04-21,1973-04-21,false
 s-pilot-of-the-airwaves--charlie-dore,Pilot Of The Airwaves,Charlie Dore,11,1980-03-22,1981-07-18,true
@@ -7252,7 +7252,7 @@ s-put-it-on-me--ja-rule,Put it On Me,Ja Rule,1,2001-04-21,2001-04-21,false
 s-put-your-hand-in-the-hand--ocean,Put Your Hand In The Hand,Ocean,13,1971-03-27,1972-01-01,true
 s-put-your-hands-together--ojays,Put Your Hands Together,O'Jays,12,1974-01-12,1974-12-21,true
 s-put-your-mouth-on-me--eddie-murphy,Put Your Mouth On Me,Eddie Murphy,2,1989-08-26,1989-09-02,true
-s-puttin-on-the-ritz--taco,Puttin' On The Ritz,Taco,14,1983-07-23,1983-12-31,true
+s-puttin-on-the-ritz--taco,Puttin' On The Ritz,Taco,15,1983-07-23,1983-12-31,true
 s-pyt-pretty-young-thing--michael-jackson,P.Y.T. (Pretty Young Thing),Michael Jackson,9,1983-10-22,1983-12-17,true
 s-quarter-to-three--gary-us-bonds,Quarter To Three,Gary U.S. Bonds,4,1971-06-19,1981-03-07,true
 s-queen-of-broken-hearts--loverboy,Queen Of Broken Hearts,Loverboy,1,1983-10-29,1983-10-29,true
@@ -7485,10 +7485,10 @@ s-rock-n-roll-fantasy--kinks,Rock 'N Roll Fantasy,Kinks,1,1978-09-16,1978-09-16,
 s-rock-n-roll-i-gave-you-the-best-years-of-my-life--mac-davis,Rock 'N Roll (I Gave You The Best Years Of My Life),Mac Davis,5,1975-01-04,1975-02-08,true
 s-rock-n-roll-i-gave-you-the-best-years-of-my-life--mac-davis,Rock 'N Roll ( I Gave You The Best Years Of My Life),Mac Davis,1,1975-01-11,1975-01-11,false
 s-rock-n-roll-is-king--electric-light-orchestra,Rock 'N' Roll Is King,Electric Light Orchestra,4,1983-07-09,1983-08-27,true
-s-rock-n-roll-is-king--elo,Rock 'N' Roll Is King,ELO,4,1983-07-16,1983-09-03,true
+s-rock-n-roll-is-king--elo,Rock 'N' Roll Is King,ELO,5,1983-07-16,1983-09-03,true
 s-rock-n-roll-soul--grand-funk-railroad,Rock 'N Roll Soul,Grand Funk Railroad,5,1972-11-04,1972-12-09,true
 s-rock-n-roll-soul--grand-funk-railroad,Rock 'N Roll Soul,Grand Funk,1,1972-11-25,1972-11-25,false
-s-rock-of-ages--def-leppard,Rock Of Ages,Def Leppard,8,1983-07-09,1983-09-03,true
+s-rock-of-ages--def-leppard,Rock Of Ages,Def Leppard,9,1983-07-09,1983-09-03,true
 s-rock-of-life--rick-springfield,Rock Of Life,Rick Springfield,6,1988-03-05,1988-04-09,true
 s-rock-on--david-essex,Rock On,David Essex,14,1974-01-12,1974-12-28,true
 s-rock-on--michael-damian,Rock On,Michael Damian,15,1989-04-08,1990-03-19,true
@@ -7677,7 +7677,7 @@ s-sadeness-part-1--enigma,Sadeness Part 1,Enigma,4,1991-04-06,1991-05-11,true
 s-sadeness-part-1--enigma,"Sadeness, Part 1",Enigma,1,1991-03-16,1991-03-16,false
 s-sadness-part-1--enigma,"Sadness, Part 1",Enigma,3,1991-03-09,1991-03-30,true
 s-sadness-part-1--enigma,Sadness Part 1,Enigma,2,1991-03-02,1991-04-20,false
-s-safety-dance--men-without-hats,The Safety Dance,Men Without Hats,16,1983-08-06,1983-12-31,true
+s-safety-dance--men-without-hats,The Safety Dance,Men Without Hats,17,1983-07-30,1983-12-31,true
 s-said-i-loved-youbut-i-lied--michael-bolton,Said I Loved You...But I Lied,Michael Bolton,16,1993-11-13,1995-04-08,true
 s-said-i-loved-youbut-i-lied--michael-bolton,Said I Loved you But I Lied,Michael Bolton,1,1998-05-30,1998-05-30,false
 s-said-i-loved-youbut-i-lied--michael-bolton,Said I Loved You But I Lied,Michael Bolton,1,2000-04-01,2000-04-01,false
@@ -7686,7 +7686,7 @@ s-sailing--christopher-cross,Sailing,Christopher Cross,17,1980-07-12,1995-07-08,
 s-sall-go-round-the-roses--jaynetts,"Sall, Go 'Round The Roses",Jaynetts,1,1975-04-05,1975-04-05,true
 s-sall-go-round-the-roses--jaynetts,"Sally, Go Round The Roses",Jaynetts,1,1973-07-07,1973-07-07,false
 s-sally-g--paul-mccartney-wings,Sally G,Paul McCartney & Wings,2,1975-01-11,1975-02-22,true
-s-salt-in-my-tears--martin-briley,The Salt In My Tears,Martin Briley,2,1983-07-16,1983-07-23,true
+s-salt-in-my-tears--martin-briley,The Salt In My Tears,Martin Briley,3,1983-07-16,1983-07-30,true
 s-salvation--cranberries,Salvation,Cranberries,5,1996-05-18,1996-06-15,true
 s-salvation--elton-john,Salvation,Elton John,1,1972-07-22,1972-07-22,true
 s-sam--olivia-newton-john,Sam,Olivia Newton-John,10,1977-02-19,1983-10-01,true
@@ -7747,7 +7747,7 @@ s-save-tonight--eagle-eye-cherry,Save Tonight,Eagle-Eye Cherry,40,1998-08-22,199
 s-save-up-all-your-tears--cher,Save Up All Your Tears,Cher,6,1991-11-23,1992-01-18,true
 s-save-up-all-your-tears--cher,Save Up All Your Years,Cher,1,1991-12-07,1991-12-07,false
 s-save-your-kisses-for-me--brotherhood-of-man,Save Your Kisses For Me,Brotherhood Of Man,3,1976-06-19,1976-07-10,true
-s-saved-by-zero--fixx,Saved By Zero,Fixx,7,1983-07-09,1983-08-27,true
+s-saved-by-zero--fixx,Saved By Zero,Fixx,8,1983-07-09,1983-08-27,true
 s-saving-all-my-love-for-you--whitney-houston,Saving All My Love For You,Whitney Houston,15,1985-08-24,1986-01-04,true
 s-saving-forever-for-you--shanice,Saving Forever For You,Shanice,19,1992-11-07,1994-01-01,true
 s-say-a-little-prayer--breathe,Say A Little Prayer,Breathe,1,2000-04-08,2000-04-08,true
@@ -7952,7 +7952,7 @@ s-she-loves-you--beatles,She Loves You,Beatles,4,1974-04-06,1981-07-04,false
 s-she-talks-to-angels--black-crowes,She Talks To Angels,Black Crowes,6,1991-04-20,1991-06-01,true
 s-she-wants-to-dance-with-me--rick-astley,She Wants To Dance With Me,Rick Astley,8,1989-01-21,1989-03-11,true
 s-she-wont-talk-to-me--luther-vandross,She Won't Talk To Me,Luther Vandross,5,1989-02-25,1989-03-25,true
-s-she-works-hard-for-the-money--donna-summer,She Works Hard For The Money,Donna Summer,19,1983-06-18,1992-05-16,true
+s-she-works-hard-for-the-money--donna-summer,She Works Hard For The Money,Donna Summer,20,1983-06-18,1992-05-16,true
 s-sheila--tommy-roe,Sheila,Tommy Roe,2,1977-07-02,1980-11-08,true
 s-shelter-me--cinderella,Shelter Me,Cinderella,3,1991-01-26,1991-02-09,true
 s-sherry--four-seasons,Sherry,Four Seasons,3,1971-05-01,1980-11-08,true
@@ -8129,6 +8129,7 @@ s-slide--slave,Slide,Slave,6,1977-07-23,1977-08-27,true
 s-slip-slidin-away--paul-simon,Slip Slidin' Away,Paul Simon,13,1977-11-05,1978-12-30,true
 s-slippery-when-wet--commodores,Slippery When Wet,Commodores,6,1975-06-28,1975-08-09,true
 s-slippin-into-darkness--war,Slippin' Into Darkness,War,11,1972-04-01,1972-12-30,true
+s-slipping-away--dave-edmunds,Slipping Away,Dave Edmunds,1,1983-07-30,1983-07-30,true
 s-sloop-john-b--beach-boys,Sloop John B,Beach Boys,1,1978-11-11,1978-11-11,false
 s-slow-dancin--addrisi-brothers,Slow Dancin',Addrisi Brothers,6,1977-05-21,1977-06-25,true
 s-slow-dancin--andy-gibb,Slow Dancin',Andy Gibb,1,1977-05-14,1977-05-14,true
@@ -8229,7 +8230,7 @@ s-somebody-love-me--michael-w-smith,Somebody Love Me,Michael W. Smith,5,1993-03-
 s-somebody-love-me--michael-w-smith,Somebody Loves Me,Michael W. Smith,1,1993-03-20,1993-03-20,false
 s-somebody-to-love--george-michael-queen,Somebody To Love,George Michael & Queen,8,1993-05-01,1993-06-19,true
 s-somebody-to-love--queen,Somebody To Love,Queen,11,1976-12-04,1977-12-24,true
-s-somebodys-baby--jackson-browne,Somebody's Baby,Jackson Browne,13,1982-08-21,1983-01-29,true
+s-somebodys-baby--jackson-browne,Somebody's Baby,Jackson Browne,14,1982-08-21,1983-07-30,true
 s-somebodys-baby--jackson-browne,Somrbody's Baby,Jackson Browne,1,1982-09-18,1982-09-18,false
 s-somebodys-been-sleeping--100-proof-aged-in-soul,Somebody's Been Sleeping,100 Proof Aged In Soul,10,1970-10-03,1970-12-05,true
 s-somebodys-crying--chris-isaak,Somebody's Crying,Chris Isaak,7,1995-07-08,1999-04-03,true
@@ -8410,7 +8411,7 @@ s-stairway-to-heaven--led-zeppelin,Stairway To Heaven,Led Zeppelin,2,1980-04-26,
 s-stan--eminem,Stan,Eminem,8,2000-11-18,2001-01-20,true
 s-stand--poison,Stand,Poison,7,1993-02-06,1993-03-20,true
 s-stand--rem,Stand,R.E.M.,12,1989-02-18,1989-05-06,true
-s-stand-back--stevie-nicks,Stand Back,Stevie Nicks,13,1983-06-18,1983-12-31,true
+s-stand-back--stevie-nicks,Stand Back,Stevie Nicks,14,1983-06-18,1983-12-31,true
 s-stand-by-me--ben-e-king,Stand By Me,Ben E. King,20,1986-11-01,1998-10-10,true
 s-stand-by-me--cassius-clay,Stand By Me,Cassius Clay,2,1981-06-13,1985-04-20,true
 s-stand-by-me--john-lennon,Stand By Me,John Lennon,4,1975-04-12,1975-05-03,true
@@ -8547,7 +8548,7 @@ s-stop--spice-girls,Stop,Spice Girls,6,1998-05-23,1998-06-27,true
 s-stop-draggin-my-heart-around--stevie-nicks-tom-petty,Stop Draggin' My Heart Around,Stevie Nicks with Tom Petty,12,1981-08-01,1981-11-07,false
 s-stop-draggin-my-heart-around--stevie-nicks-tom-petty,Stop Draggin' My Heart Around,Steve Nicks with Tom Petty,2,1981-10-03,1981-10-17,false
 s-stop-draggin-my-heart-around--stevie-nicks-tom-petty,Stop Draggin' My Heart Around,Stevie Nicks & Tom Petty,2,1981-08-08,1982-01-02,true
-s-stop-in-the-name-of-love--hollies,Stop In The Name Of Love,Hollies,4,1983-07-09,1983-08-06,true
+s-stop-in-the-name-of-love--hollies,Stop In The Name Of Love,Hollies,5,1983-07-09,1983-08-06,true
 s-stop-in-the-name-of-love--supremes,Stop In The Name Of Love,Supremes,1,1975-03-29,1975-03-29,true
 s-stop-in-the-name-of-love--supremes,Stop! In The Name Of Love,Supremes,1,1981-04-11,1981-04-11,false
 s-stop-look-listen--stylistics,"Stop, Look And Listen",Stylistics,1,1971-07-17,1971-07-17,true
@@ -8751,7 +8752,7 @@ s-sweet-city-woman--stampeders,Sweet City Woman,Stampeders,10,1971-09-11,1971-11
 s-sweet-dreams--air-supply,Sweet Dreams,Air Supply,18,1982-01-09,1983-03-12,true
 s-sweet-dreams--eurythmics,Sweet Dreams,Eurythmics,1,1983-08-20,1983-08-20,true
 s-sweet-dreams--la-bouche,Sweet Dreams,La Bouche,27,1996-04-20,1997-01-04,true
-s-sweet-dreams-are-made-of-this--eurythmics,Sweet Dreams (Are Made Of This),Eurythmics,16,1983-06-25,2002-08-24,true
+s-sweet-dreams-are-made-of-this--eurythmics,Sweet Dreams (Are Made Of This),Eurythmics,17,1983-06-25,2002-08-24,true
 s-sweet-dreams-are-made-of-this--eurythmics,Sweet Dreams Are Made Of This,Eurythmics,1,1983-06-18,1983-06-18,false
 s-sweet-emotion--aerosmith,Sweet Emotion,Aerosmith,3,1975-07-12,1975-07-26,true
 s-sweet-freedom-theme-from-running-scared--michael-mcdonald,Sweet Freedom (Theme From 'Running Scared'),Michael McDonald,14,1986-07-12,1987-01-03,true
@@ -8835,7 +8836,7 @@ s-take-me-in-your-arms-rock-me--doobie-brothers,Take Me In Your Arms (Rock Me),D
 s-take-me-in-your-arms-rock-me--doobie-brothers,Take Me In Your Arms,Doobie Brothers,3,1975-06-14,1975-07-12,false
 s-take-me-there--blackstreet-mya-featureing-mase,Take Me There,Blackstreet & Mya Featureing Mase,1,1999-02-13,1999-02-13,true
 s-take-me-there--blackstreet-mya-mase,Take Me There,Blackstreet & Mya Featuring Mase,15,1998-12-05,1999-04-03,true
-s-take-me-to-heart--quarterflash,Take Me To Heart,Quarterflash,9,1983-07-09,1983-09-10,true
+s-take-me-to-heart--quarterflash,Take Me To Heart,Quarterflash,10,1983-07-09,1983-09-10,true
 s-take-me-to-the-river--talking-heads,Take Me To The River,Talking Heads,7,1979-01-06,1979-02-17,true
 s-take-me-with-u--prince-the-revolution-apollonia,Take Me With U,Prince & The Revolution with Apollonia,3,1985-03-16,1985-04-06,true
 s-take-me-with-u--prince-the-revolution-apollonia,Take Me With U,Prince & The Revolution,1,1985-03-09,1985-03-09,false
@@ -8906,7 +8907,7 @@ s-telefone-long-distance-love-affair--sheena-easton,Telefone (Long Distance Long
 s-telefone-long-distance-love-affair--sheena-easton,Telefone Long Distance Love Affair,Sheena Easton,1,1983-09-24,1983-09-24,false
 s-telephone-line--electric-light-orchestra,Telephone Line,Electric Light Orchestra,17,1977-07-09,1977-12-31,true
 s-telephone-man--meri-wilson,Telephone Man,Meri Wilson,9,1977-07-09,1977-09-03,true
-s-tell-her-about-it--billy-joel,Tell Her About It,Billy Joel,15,1983-08-06,1983-12-31,true
+s-tell-her-about-it--billy-joel,Tell Her About It,Billy Joel,16,1983-07-30,1983-12-31,true
 s-tell-her-no--juice-newton,Tell Her No,Juice Newton,5,1983-09-03,1983-10-01,true
 s-tell-him-no--travis-bob,Tell Him No,Travis And Bob,1,1973-07-07,1973-07-07,true
 s-tell-it-all-brother--kenny-rogers-the-first-edition,Tell It All Brother,Kenny Rogers & The First Edition,8,1970-07-25,1970-09-12,true
@@ -9345,7 +9346,7 @@ s-too-much-passion--smithereens,Too Much Passion,Smithereens,10,1992-02-15,1992-
 s-too-much-time-on-my-hands--styx,Too Much Time On My Hands,Styx,14,1981-03-28,1981-12-26,true
 s-too-much-too-little-too-late--johnny-mathis-deniece-williams,"Too Much, Too Little, Too Late",Johnny Mathis & Deniece Williams,12,1978-04-22,1980-07-05,true
 s-too-much-too-little-too-late--johnny-mathis-deniece-williams,"Too Much, Too Little, Too Late",Johnny Mathis & Deneice Williams,1,1978-06-03,1978-06-03,false
-s-too-shy--kajagoogoo,Too Shy,Kajagoogoo,11,1983-05-21,1983-12-31,true
+s-too-shy--kajagoogoo,Too Shy,Kajagoogoo,12,1983-05-21,1983-12-31,true
 s-too-tight--con-funk-shun,Too Tight,Con Funk Shun,1,1981-02-28,1981-02-28,true
 s-too-young--donny-osmond,Too Young,Donny Osmond,6,1972-06-17,1972-07-29,true
 s-too-young--nat-king-cole,Too Young,Nat King Cole,2,1971-06-26,1976-07-03,true
@@ -9691,7 +9692,7 @@ s-walls--tom-petty-the-heartbreakers,Walls,Tom Petty & The Heartbreakers,8,1996-
 s-waltzing-matilda--jimmie-rodgers,Waltzing Matilda,Jimmie Rodgers,1,1984-09-08,1984-09-08,true
 s-waltzing-matilda--jimmy-rogers,Waltzing Matilda,Jimmy Rogers,1,1976-05-29,1976-05-29,true
 s-wanderer--donna-summer,The Wanderer,Donna Summer,15,1980-09-27,1981-12-26,true
-s-wanna-be-startin-somethin--michael-jackson,Wanna Be Startin' Somethin',Michael Jackson,11,1983-06-04,1988-07-04,true
+s-wanna-be-startin-somethin--michael-jackson,Wanna Be Startin' Somethin',Michael Jackson,12,1983-06-04,1988-07-04,true
 s-wannabe--spice-girls,Wannabe,Spice Girls,26,1997-01-18,1998-01-03,true
 s-wannagirl--jeremy-jordan,Wannagirl,Jeremy Jordan,13,1993-05-08,1993-12-25,true
 s-want-ads--honey-cone,Want Ads,Honey Cone,15,1971-05-01,1978-12-09,true
